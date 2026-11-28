@@ -401,17 +401,27 @@ if __name__ == "__main__":
         proofpath=Path(__file__).with_name("order37-certificate.json")
         if "--replay" in sys.argv:
             receipt=json.loads(proofpath.read_text(encoding="utf-8"))
+            if not isinstance(receipt, dict):
+                raise SystemExit("Certificate must be a JSON object mapping row names to integer weights.")
+            mass_key = repr("mass")
+            if mass_key not in receipt:
+                raise SystemExit("Certificate has no root-mass weight.")
             names={repr(k):k for k in rows}
-            assert not (set(receipt)-set(names))
             residual=[0]*variables
             for name,value in receipt.items():
-                assert type(value) is int
+                if name not in names:
+                    raise SystemExit(f"Certificate contains an unknown row {name!r}.")
+                if type(value) is not int:
+                    raise SystemExit(f"Certificate weight for row {name!r} must be an integer.")
                 for j,coeff in rows[names[name]].items():
                     residual[j]+=value*coeff
-            mass=receipt[repr("mass")]
-            assert mass>336*max(0,max(residual))
+            mass = receipt[mass_key]
+            max_column = max(residual)
+            bound = 336 * max(0, max_column)
+            if mass <= bound:
+                raise SystemExit(f"Certificate fails the strict bound. Root-mass weight {mass} must exceed {bound}.")
             print("integer replay",len(receipt),"rows used",variables,"columns checked",
-                  "maximum column",max(residual),"mass",mass)
+                  "maximum column",max_column,"mass",mass)
             sys.exit(0)
         from scipy.sparse import coo_matrix
         from scipy.optimize import linprog

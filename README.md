@@ -22,7 +22,7 @@ For orders 31 and 33, the larger research project established necessary conditio
 
 ## Reproduce the finite checks
 
-Run these commands from the repository root with Python 3 and Node.js. The Python replay only uses the standard library and performs exact integer arithmetic. It reconstructs all 14,167 columns before checking the saved multipliers.
+Run these commands from the repository root with Python 3.10 or newer and Node.js. The Python replay only uses the standard library and performs exact integer arithmetic. It reconstructs all 14,167 columns before checking the saved multipliers.
 
 ```sh
 python -S sail/balanced-root.py --replay
@@ -38,6 +38,7 @@ node sail/check.cjs
 With Lean 4.8.0, the following files check the stated arithmetic steps and a finite quotient count.
 
 ```sh
+lean -s 65536 sail/Bounds.lean
 lean -s 65536 sail/Order39.lean
 lean -s 65536 sail/Order37Balance.lean
 lean -s 65536 sail/Order37Certificate.lean

@@ -6,7 +6,7 @@ Snapshot dated 28 November 2026. The investigation of orders 31 and 33 is paused
 
 A counterexample at order 31 must have red block degree seven or eight at at least 26 points. The remaining points must have degree six or nine. The necessary-condition calculations leave at most 44 degree distributions up to exchanging colors. At order 33 the only possible red degrees are seven, eight, and nine, and at least three points must have degree different from eight. The corresponding upper bound is 26 distributions. Each distribution specifies only how many points have each degree. Its survival leaves the existence of a system and coloring with those degrees undecided.
 
-There are also local results at both orders. Choose seven red blocks through a point. Their other fourteen points contain at most sixteen blue blocks. For eight red blocks the corresponding bound is twenty-three blue blocks on sixteen points. These statements concern selections of blocks through the center even when the center lies on additional red blocks. The source project contains the associated enumerations and certificates. This release archives the primary upper and lower bounds and their reproduction files.
+At either order, suppose the red–blue coloring contains no monochromatic sail. For any seven red blocks through a common point, their other fourteen points contain at most sixteen blue blocks. For any eight red blocks through a common point, their other sixteen points contain at most twenty-three blue blocks. Both bounds apply even when the center lies on additional red blocks. The source project contains the associated enumerations and certificates. This release archives the primary upper and lower bounds and their reproduction files.
 
 ## Literature and quantifiers
 
