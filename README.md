@@ -1,5 +1,7 @@
 # Finite bounds for monochromatic sails in Steiner triple systems
 
+[中文说明](#中文说明)
+
 > [!IMPORTANT]
 > **AI-assisted research draft · AI 辅助研究草稿**
 >
@@ -52,3 +54,15 @@ The combinatorial reductions are in the written proofs. The 37-point matrix and 
 Granath, Gyárfás, Hardee, Watson, and Wu isolated the two-color sail question, and Gyárfás restated it as Question 2.8. The reference repository published a positive answer for sufficiently large systems on 26 November 2026, using witness parity and a double count. Its formalization gives a sufficient bound of 84, whose first admissible order is 85. This release develops a finite improvement and an affine density calculation. [Original paper](https://doi.org/10.1002/jcd.21585) · [Gyárfás, §2.4](https://real.mtak.hu/162708/1/ejc40.pdf) · [Upstream proof and review](https://github.com/1337isnot1337/solved-conjectures/pull/818) · [Upstream formalization history](https://github.com/1337isnot1337/solved-conjectures/blob/main/HISTORY.md#2026-11-26--the-steiner-triple-system-sail-problem)
 
 The affine example uses the classical six-point blocking set obtained by removing the three vertices of a triangle in PG(2,3). Gyárfás's problem sheet already proposed studying affine triple systems. The bounded literature search found no earlier unrestricted order-37 theorem or the same affine density formula. Worldwide priority remains open. [Blocking-set precedent](https://doi.org/10.1016/S0012-365X(99)00082-5) · [Affine problem sheet](https://www.bsmath.hu/17summer/res2017summer.pdf) · [Additional provenance](STATUS.md)
+
+## 中文说明
+
+Steiner 三元系由称为「块」的三点集合组成，每一对点恰好属于一个块。帆（sail）由经过同一中心的三个块和一个横截块组成。横截块不经过中心，分别与前三个块相交。给所有块染红或蓝，若组成一个帆的四个块同色，就得到一个单色帆。
+
+**主要结论。** 对每个可容许阶 $n\ge37$，任意 Steiner 三元系的任意红蓝块染色都含有单色帆。27 阶有一个无单色帆的显式仿射染色。因此，精确阈值只可能是 **31、33 或 37**。这里的阈值指最小的可容许阶，从这一阶起，所有可容许阶都保证出现单色帆。[39 阶及以上的中文证明](sail/ORDER39.md) · [37 阶证明](sail/ORDER37.md) · [27 阶构造](sail/UPPER.md)
+
+**渐近密度。** 在每个可容许阶上，对所有三元系及其红蓝块染色取最小单色帆比例。这个最小比例的下极限至少为 $3/[2(19+\sqrt{397})]$，约为 3.85%，至多为 $49/729$，约为 6.72%。上界来自仿射构造，并且在文中指定的投影染色类内最优。[密度下界](sail/RESULT.md) · [仿射构造与密度上界](sail/UPPER.md)
+
+**31、33 阶的进展。** 两阶仍未解决。在假想的无单色帆染色中，31 阶每点经过六个、七个、八个或九个红块，其中经过七个或八个红块的点至少有 26 个。33 阶每点经过七个、八个或九个红块，且至少三个点经过的红块数不同于八。把红蓝互换视为同类后，必要条件分别留下至多 44 种和 26 种度数分布。每种分布能否由完整的三元系及其无单色帆染色实现，仍待判定。[研究状态](STATUS.md#orders-31-and-33)
+
+**如何复现。** 从仓库根目录用 Python 3.10 或更新版本重放 37 阶证书。脚本只用标准库，以整数算术重新生成 14,167 列并检查存档权重。两个 Node.js 脚本分别核对仿射例子的计数和样本染色的逐点恒等式。Lean 4.8.0 检查算术推论和有限商空间计数，组合归约见书面证明。[运行命令](#reproduce-the-finite-checks) · [核验记录](VERIFICATION.md)
