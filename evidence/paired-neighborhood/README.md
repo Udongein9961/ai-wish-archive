@@ -1,12 +1,12 @@
 # Paired neighborhoods and the unresolved orders
 
-This is an AI-assisted research supplement for independent checking. The finite proofs below concern neighborhoods of a point in a block-bicolored Steiner triple system with no monochromatic sail. The conclusion for eight red blocks here assumes the absence of a red six-clique through the center in the graph of red pairs.
+This is an AI-assisted research supplement for independent checking. The finite proofs below concern neighborhoods of a point in a block-bicolored Steiner triple system with no monochromatic sail. The seven-pair bound of 17 and the eight-pair bound of 23 apply at every order.
 
 ## Three statements checked by the supplement
 
 1. Select any seven red blocks through a point. There are at most **17** blue blocks contained in their fourteen other points. If there are 17, their complete paired neighborhood is among the 24 diagrams in the catalog. If the center belongs to another red block, there is a red six-clique through the center.
 2. Every collection of 16 blue blocks on the fourteen leaves of seven selected red blocks has maximum internal block degree exactly four.
-3. Select any eight red blocks through a point. If the center belongs to no red six-clique of the associated pair graph, their sixteen other points contain at most **23** blue blocks. Consequently, a collection of 24 such blocks forces a red six-clique through the center.
+3. Select any eight red blocks through a point. Their sixteen other points contain at most **23** blue blocks. If seven of the pairs already support 17 blue blocks, all eight pairs together support at most **19**.
 
 The pair color of two points is the color of their unique block. If a point outside a block sees all its vertices in the block color, it gives a monochromatic sail. This observation gives all observer constraints below. A red six-clique is six points with all fifteen pairs red.
 
@@ -38,7 +38,15 @@ Sixteen catalog diagrams already have a red five-clique on the fourteen leaves, 
 
 With sixteen blue blocks on fourteen paired leaves the maximum degree is at least four. The same one-remaining-point argument rules out degree six. For degree five, fix a leaf of that degree. Its five blue pairs form a matching disjoint from the seven marked red pairs. Their union consists of alternating paths and even cycles. The path starting at the internal root consists of its single red mate edge. The remaining paths start and end in red and can be numbered by the lengths of their blue portions. Ordering these lengths and the cycle lengths yields seven cases. The formula fixes those matchings, chooses the remaining blocks, and checks pair uniqueness and the observer conditions. The archived seven refutations rule out degree five. The bound of eight imposed on each leaf's number of internal red neighbors is automatic, since a leaf has its red mate and at most one red neighbor in each other pair.
 
-With 24 blue blocks on sixteen paired leaves the maximum degree is at least five. Degree six would give at most nineteen by the three-remaining-point bound. If a leaf has degree seven there is one remaining point off its star, giving at most fourteen blocks as before. Hence the maximum degree is five. The same two-matching decomposition yields eleven cases. The center now has eight designated red blocks. Deleting one red pair leaves seven pairs, and the extra red leaf argument applies to this selection. In the absence of a red six-clique, at most sixteen selected blue blocks survive every deletion. Whenever sixteen survive, their maximum degree is four by the preceding check. Those restrictions extend the packing formulas. Every one of the eleven extended formulas has a checked RUP refutation. An original packing of more than 24 blocks would contain a 24-block subfamily, so this proves the upper bound of 23.
+With 24 selected blue blocks on sixteen paired leaves the maximum degree is at least five. Degree six would give at most nineteen by the three-remaining-point bound. If a leaf has degree seven there is one remaining point off its star, giving at most fourteen blocks. Degree eight would require seventeen leaves. Hence the maximum degree is five. The same two-matching decomposition yields eleven cases. If every deletion of one red pair leaves at most sixteen selected blue blocks, each deletion leaving sixteen has maximum degree four by the preceding check. Those restrictions extend the eleven packing formulas, and each has a checked RUP refutation. Thus a collection of 24 blocks would have a deletion leaving at least seventeen, and the unconditional seven-pair bound makes that exactly seventeen.
+
+## Adding the eighth pair to an equality diagram
+
+Fix a seventeen-block packing on fourteen leaves from the complete catalog. Let $z,z'$ be the added pair through the center. For each of them the set of its red neighbors among the original leaves is a partial transversal and must meet every blue block of the packing. These two red sets are disjoint, since an original leaf red to both $z,z'$ would center a red sail on their block with the center. There are exactly 33 eligible sets in each diagram before enforcing disjointness.
+
+A new blue block must involve one added leaf, say $z$, and two original leaves $u,v$. The red pair $zz'$ prevents both from being in it, and the original leaves already support the maximum of seventeen blocks. Its old pair $uv$ must be unused and blue. Both $u,v$ must be outside the red signature of $z$. An old leaf $w$ outside the pair must belong to the red signature or be red to at least one of $u,v$, since otherwise it would see all of the new block in blue. The center and the other added leaf already see $z$ in red. These rules give an explicit list of eligible pairs for each red signature.
+
+For a fixed signature, the old pairs used by new blocks at $z$ form a matching, by pair coverage on the pairs through $z$. The old pairs chosen at the two added leaves must also be distinct. The verifier checks all 24 diagrams, their 792 signatures, all pairs of disjoint signatures, and the matchings of their eligible old pairs. Their combined size is at most two. Therefore a deletion leaving seventeen can come from a neighborhood with at most nineteen blue blocks. This contradicts the necessary seventeen-block deletion in a collection of 24. The exclusion holds for a selected subfamily of 24 in a larger packing as well. This proves the upper bound of 23 at arbitrary order.
 
 ## Reproduce
 
@@ -48,10 +56,11 @@ Run from this directory using Python 3.10 or newer. The verifier reconstructs th
 python -m pip install -r requirements.txt
 python seven_pair_catalog.py
 python verify_packing.py
+python verify_extra_pair.py
 python -I -S verify_degree_separations.py
 ```
 
-The catalog reports **54 signs and 24 equality diagrams** and verifies the red six-clique obstruction. The packing replay checks **seven degree-five cases and eleven eight-pair cases**. Each proof ends with the empty clause. The last command checks eleven integer separations in the supplied degree-model projections and requires only the Python standard library.
+The catalog reports **54 signs and 24 equality diagrams**. The packing replay checks **seven degree-five cases** with 40,645 additions and **eleven eight-pair cases** with 433,840 additions. Each proof ends with the empty clause. The extra-pair replay reports `24 equality diagrams, 792 extra-leaf signatures, at most 2 additional blue blocks`. The last command checks eleven integer separations in the supplied degree-model projections and requires only the Python standard library.
 
 ## How the four historical figures were obtained
 
@@ -63,7 +72,7 @@ For the historical bound of 16 at both orders, the 24 equality diagrams were als
 
 During this review, both ambient-extension input catalogs were regenerated from the archived premises. All 24 diagrams were replayed at each order. At order 31 sixteen diagrams are removed by local restrictions and eight by exterior integer certificates. At order 33 all 24 exterior systems carry integer certificates. These checks assume the earlier degree and packing restrictions used to build the two catalogs. The public replay above verifies the local catalog and extra-leaf argument independently of those order-specific antecedents.
 
-The arithmetic on the historical candidate tables was checked again during this review. The complete order-specific population and host-extension proofs are outside this supplement. The four historical claims therefore remain pending public verification as unconditional statements at orders 31 and 33. The unrestricted threshold is still one of 31, 33, and 37. [Main results and verification scope](../../README.md)
+The arithmetic on the historical candidate tables was checked again during this review. The complete order-specific population and host-extension proofs are outside this supplement. The degree population bounds and the seven-pair bound of sixteen remain pending public verification. The eight-pair bound of 23 is recovered by the order-independent proof above. The unrestricted threshold is still one of 31, 33, and 37. [Main results and verification scope](../../README.md)
 
 ### Checking the last integer separations
 
@@ -77,6 +86,6 @@ With nonnegative variables $x$ for a supplied model, equality rows can have eith
 
 ## 中文核验范围
 
-本补充材料重建了七组情形的 54 个符号类和 24 个极值构型。任意选七个同心红块，其 14 个叶点至多有 **17** 个蓝块。若取到 17 且中心还经过一个红块，中心必属于一个六点红团。因而在中心没有六点红团时，选八个同心红块所得的 16 个叶点至多有 **23** 个蓝块。
+本补充材料重建了七组情形的 54 个符号类和 24 个极值构型。在无单色帆的染色里，任意选七个同心红块，其 14 个叶点至多有 **17** 个蓝块。如果某七组取到 17，加入第八组至多新增两个蓝块。十一份局部反证又说明，若八组能放入 24 个蓝块，必有一次删去一组后留下 17 个。两者矛盾，因此在任意阶选八个同心红块所得的 16 个叶点至多有 **23** 个蓝块。
 
 31 阶的 44 行来自 $53-1-7-1$，33 阶的 26 行来自经九组缺边约束筛选的 27 行再排除全体八度。补充材料可以逐列复算其中十一份整数分离证书。完整的阶数专属归约，包括恰好七个红块时的外部延拓排除和最后的分布排除，仍待公开核验。一般阈值的候选仍为 31、33、37。
