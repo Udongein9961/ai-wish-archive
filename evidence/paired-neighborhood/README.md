@@ -2,6 +2,8 @@
 
 This is an AI-assisted research supplement for independent checking. The finite proofs below concern neighborhoods of a point in a block-bicolored Steiner triple system with no monochromatic sail. The seven-pair bound of 17 and the eight-pair bound of 23 apply at every order.
 
+At orders 31 and 33, the seven-pair upper bound improves to 16 for any selection at the center. [Order-specific proof and replay](SEVEN-PAIR-ORDERS-31-33.md)
+
 ## Three statements checked by the supplement
 
 1. Select any seven red blocks through a point. There are at most **17** blue blocks contained in their fourteen other points. If there are 17, their complete paired neighborhood is among the 24 diagrams in the catalog. If the center belongs to another red block, there is a red six-clique through the center.
@@ -72,7 +74,7 @@ For the historical bound of 16 at both orders, the 24 equality diagrams were als
 
 During this review, both ambient-extension input catalogs were regenerated from the archived premises. All 24 diagrams were replayed at each order. At order 31 sixteen diagrams are removed by local restrictions and eight by exterior integer certificates. At order 33 all 24 exterior systems carry integer certificates. These checks assume the earlier degree and packing restrictions used to build the two catalogs. The public replay above verifies the local catalog and extra-leaf argument independently of those order-specific antecedents.
 
-The arithmetic on the historical candidate tables was checked again during this review. The complete order-specific population and host-extension proofs are outside this supplement. The degree population bounds and the seven-pair bound of sixteen remain pending public verification. The eight-pair bound of 23 is recovered by the order-independent proof above. The unrestricted threshold is still one of 31, 33, and 37. [Main results and verification scope](../../README.md)
+The arithmetic on the historical candidate tables was checked again during this review. The two degree-population bounds remain pending complete public verification. A new proof recovers the seven-pair bound of 16 independently of the historical population tables. The eight-pair bound of 23 is recovered by the order-independent proof above. The unrestricted threshold is still one of 31, 33, and 37. [Seven-pair proof at orders 31 and 33](SEVEN-PAIR-ORDERS-31-33.md) · [Main results and verification scope](../../README.md)
 
 ### Checking the last integer separations
 
@@ -88,4 +90,6 @@ With nonnegative variables $x$ for a supplied model, equality rows can have eith
 
 本补充材料重建了七组情形的 54 个符号类和 24 个极值构型。在无单色帆的染色里，任意选七个同心红块，其 14 个叶点至多有 **17** 个蓝块。如果某七组取到 17，加入第八组至多新增两个蓝块。十一份局部反证又说明，若八组能放入 24 个蓝块，必有一次删去一组后留下 17 个。两者矛盾，因此在任意阶选八个同心红块所得的 16 个叶点至多有 **23** 个蓝块。
 
-31 阶的 44 行来自 $53-1-7-1$，33 阶的 26 行来自经九组缺边约束筛选的 27 行再排除全体八度。补充材料可以逐列复算其中十一份整数分离证书。完整的阶数专属归约，包括恰好七个红块时的外部延拓排除和最后的分布排除，仍待公开核验。一般阈值的候选仍为 31、33、37。
+在 31、33 阶，新的延拓证明把七组上界收紧到 16，覆盖中心还经过其他红块的情形。[证明与 80 份整数反证](SEVEN-PAIR-ORDERS-31-33.md)
+
+31 阶的 44 行来自 $53-1-7-1$，33 阶的 26 行来自经九组缺边约束筛选的 27 行再排除全体八度。补充材料可以逐列复算其中十一份整数分离证书。两项度数分布上界仍待完整公开核验。一般阈值的候选仍为 31、33、37。

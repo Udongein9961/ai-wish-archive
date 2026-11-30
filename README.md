@@ -20,7 +20,7 @@ A Steiner triple system consists of triples called blocks. Each pair of points b
 | Order-27 coloring and an asymptotic upper bound of $49/729$ | A direction coloring on ternary affine spaces, an exact count, and optimality within the specified projection family. [Construction](sail/UPPER.md) |
 | General asymptotic lower bound of $3/[2(19+\sqrt{397})]$ | Counts disjoint pairs of opposite-color blocks with weights that depend on the point degrees. [Density proof](sail/RESULT.md) |
 
-The two open orders have a separate reproducible supplement on paired neighborhoods. In a sail-free coloring, the upper bounds of 17 blue blocks on seven red pairs and 23 blue blocks on eight red pairs hold at every order. The two degree-population claims and the sharper order-specific seven-pair bound remain pending public verification. [Supplement](evidence/paired-neighborhood/README.md) · [Research status](STATUS.md#orders-31-and-33)
+The two open orders have a separate reproducible supplement on paired neighborhoods. In a sail-free coloring, the upper bounds of 17 blue blocks on seven red pairs and 23 blue blocks on eight red pairs hold at every order. The seven-pair bound improves to 16 at orders 31 and 33. The two degree-population claims remain pending public verification. [Supplement](evidence/paired-neighborhood/README.md) · [Seven-pair proof at both orders](evidence/paired-neighborhood/SEVEN-PAIR-ORDERS-31-33.md) · [Research status](STATUS.md#orders-31-and-33)
 
 ## Reproduce the finite checks
 
@@ -63,6 +63,6 @@ Steiner 三元系由称为「块」的三点集合组成，每一对点恰好属
 
 **渐近密度。** 在每个可容许阶上，对所有三元系及其红蓝块染色取最小单色帆比例。这个最小比例的下极限至少为 $3/[2(19+\sqrt{397})]$，约为 3.85%，至多为 $49/729$，约为 6.72%。上界来自仿射构造，并且在文中指定的投影染色类内最优。[密度下界](sail/RESULT.md) · [仿射构造与密度上界](sail/UPPER.md)
 
-**31、33 阶的进展。** 两阶仍未解决。补充材料给出了任意阶可复算的七组上界 17 和八组上界 23。两项度数分布上界和七组的更强上界 16 仍待完整公开核验。[补充材料](evidence/paired-neighborhood/README.md#中文核验范围) · [研究状态](STATUS.md#orders-31-and-33)
+**31、33 阶的进展。** 两阶仍未解决。任意选七个同心红块，其 14 个叶点至多包含 16 个蓝块。任意阶通用的七组上界是 17，八组上界是 23。两项度数分布上界仍待完整公开核验。[七组上界 16 的证明与复算](evidence/paired-neighborhood/SEVEN-PAIR-ORDERS-31-33.md) · [补充材料](evidence/paired-neighborhood/README.md#中文核验范围) · [研究状态](STATUS.md#orders-31-and-33)
 
 **如何复现。** 从仓库根目录用 Python 3.10 或更新版本重放 37 阶证书。脚本只用标准库，以整数算术重新生成 14,167 列并检查存档权重。两个 Node.js 脚本分别核对仿射例子的计数和样本染色的逐点恒等式。Lean 4.8.0 检查算术推论和有限商空间计数，组合归约见书面证明。[运行命令](#reproduce-the-finite-checks) · [核验记录](VERIFICATION.md)
