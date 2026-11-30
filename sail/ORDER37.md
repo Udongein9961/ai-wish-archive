@@ -35,11 +35,13 @@ For two intersecting opposite blocks, on the two-by-two array away from their co
 
 These equalities form a matrix M with one column for each count. If a counterexample existed, its normalized count vector v would satisfy Mv=e, where only the root-mass coordinate of e is one. The sum of v is exactly 336. It consists of one unit of root mass, six ordered inside-root choices, 221 other blocks, 102 outside-point/root-vertex labels and six ordered edges per root on average.
 
-The saved integer row weights y give y·e=1,000,000,000. Direct integer evaluation over all **14,167** columns gives max(yM)=140. Nonnegativity then gives 1,000,000,000 ≤ 336×140 = 47,040, a contradiction. The multiplier vector was found numerically and rounded. Its stored integer values and the integer matrix suffice for the proof. The 1,913 nonzero stored rows regenerate the bound with standard-library Python and all third-party packages disabled.
+The saved integer row weights y give y·e=1,000,000,000. Direct integer evaluation over all **14,167** columns gives max(yM)=140. Nonnegativity then gives 1,000,000,000 ≤ 336×140 = 47,040, a contradiction. The multiplier vector was found numerically and rounded. Its stored integer values and the integer matrix suffice for the proof. Replay reconstructs the matrix and evaluates the 1,913 saved row weights with the Python standard library and exact integer arithmetic. Optional search modes use NumPy and SciPy and can add `.sail-sat` and `.sail-deps` to the import path.
 
 ```powershell
-python -S sail/balanced-root.py --replay
+python -I -S sail/balanced-root.py --replay
 ```
+
+Run this command from the repository root. The flags isolate the replay from local import paths and `PYTHON*` environment settings and skip site initialization. [Expected output and additional replay checks](../VERIFICATION.md#current-reproduction)
 
 [Integer multipliers](order37-certificate.json) · [Matrix generation and exact replay](balanced-root.py) · [Lean verification of the weighted-sum implication](Order37Certificate.lean) · [Lean verification of the degree reduction](Order37Balance.lean)
 

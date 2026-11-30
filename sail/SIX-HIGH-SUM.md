@@ -1,0 +1,35 @@
+# The high degree-sum cases for a monochromatic six-clique
+
+**Theorem.** In every sail-free block-bicolored Steiner triple system of order 33, the sum of the six block degrees in a monochromatic six-clique's own color is at most **46**. In particular every such clique either contains a point of own-color degree six or contains at least two points of own-color degree seven. The host may be unbalanced.
+
+Let $K$ be a red six-clique in the pair graph of a sail-free block-bicolored Steiner triple system of order 33. Write $d_1\ge\cdots\ge d_6$ for the red block degrees of its vertices. The same-color [edge reduction](CLIQUE-SIX-EDGE.md) gives $d_1\le9$, $d_2\le8$, and $d_4\le7$ if $d_1=9$. Consequently $\sum_i d_i\ge47$ implies that the first five degrees equal eight and the last is seven or eight. There are no restrictions on the degrees of the 27 exterior points beyond the general sail-free host conditions. Lean verifies this arithmetic reduction and the four-signature count below. [Lean module](SixDegreeSum.lean)
+
+## Exact signature cover
+
+Let $p_{ab}$ be the red block mate of $a,b\in K$. These fifteen points lie outside $K$ and each sees exactly its defining pair in red. Write $F$ for the other twelve exterior points. For each $v\in F$ record its red neighbors in $K$ as a six-bit mask $S_v$. Root $i$ is present in $2d_i-10$ masks. If a pair $i,j$ is present in $h$ masks, its full red codegree is $h+5$, bounded by $\min(d_i,d_j)$. Each triple is present in at most two masks, each four-set in at most one, and no five-set occurs. These bounds follow by counting the other clique vertices already supplying red common neighbors and using the [triangle](TRIANGLE-COMMON-SIX.md) and [clique](CLIQUE-SIX.md) bounds. For each $i$ the masks containing $i$ have a perfect matching in which matched masks intersect in precisely $\{i\}$, because they are paired by the remaining red blocks through $i$.
+
+Applying those tests after each of the first five degree-eight rows gives 1, 4, 13, 53, 115 representatives. The last row gives 29 final representatives at degree eight, or 1,009 at degree seven. Two independent enumerators return exactly the same sets. The first splits multiplicities of equal partial signatures. The second chooses labeled subsets of the twelve free points before sorting their masks. Both quotient by permutations of equal-degree rows and forget the labels of the twelve free points. These permutations rename the chosen root and impose no automorphisms on the host. [Multiplicity enumeration](six-high-sum.py) · [Labeled-subset audit](six-high-sum-cover.py)
+
+For the row sums $(8,8,8,8,8,7)$ one can discard an additional 313 representatives by considering any $v\in F$ with $|S_v|=4$. The six pair mates $p_{ab}$ for $a,b\in S_v$ are blue to $v$. Their six blue edges to $v$ need six distinct mates. At most two mates lie in $K$, as only its two omitted roots are blue to $v$. Every other mate must see both omitted roots in red, since both are blue to $v$ and to $p_{ab}$. There is just one such marked mate, that of the omitted pair. At least three free points must therefore see both omitted roots in red. This leaves 696 representatives. [Four-signature argument](SIX-SEVEN-BLUE.md) · [Filtered catalog](six-high-sum-47-four.json)
+
+When all roots have degree at most eight, the indicated three free points are the only possibilities, since the full codegree of the omitted pair is at most eight and five common neighbors already come from the clique and its marked mate. Thus **all** six candidate completions must occur, and the four-signature point is blue to its omitted pair's marked mate and to the three free points seeing the omitted pair. If four-signature points $f,g$ omit disjoint pairs $A,B$, both need their common blue edge to lie on a block through a marked pair contained in their own signature. Its marked mate is forced to be $p_C$ where $C=K\setminus(A\cup B)$. Both $f,g$ are blue to $p_A,p_B$, forcing $p_C$ to be red to both $p_A,p_B$. Moreover, a third four-signature point omitting $C$ would see $f,g,p_C$ all in blue. Consequently the graph of omitted pairs of four-signature points has matching number at most two. This is a structural consequence independent of the host extension tests.
+
+## Full host test
+
+The host encoding fixes the 90 root-to-marked pair colors, the fifteen defining blocks and the 72 root-to-free colors of one representative. Every host point outside $K$ may have any degree consistent with an admissible unrestricted [signed degree profile](NEIGHBOR-TYPES.md). The initial exterior interval is obtained by removing the six prescribed roots from every compatible profile and taking the minimum and maximum remaining degree over all profiles. The solver enforces pair uniqueness, block monochromaticity and the absence of a same-colored point seeing a block. Matching propagation on known neighborhoods, degree-profile capacities and clique common-neighbor caps were used throughout. [Host extension](six-balanced-stars.py)
+
+For the six degree-eight roots, two representatives failed by pair-codegree propagation. CaDiCaL refuted the other 27 using at most 107 conflicts per instance. Glucose independently produced refutations with 510 RUP additions in total, all checked by MiniSat unit propagation. This excludes a locally degree-eight six-clique even when exterior points have different red degrees. [Unrestricted proof archive](six-high-sum-48.jsonl.gz)
+
+For five degree-eight roots and one degree-seven root the direct run on all 1,009 representatives had 628 propagation or matching contradictions. CaDiCaL refuted the other 381, using at most 224 conflicts per instance. For the independent certificate run on the 696 representatives passing the four-signature test, 301 had an uncovered pair, 62 had contradictory pair colors, 10 failed a pair codegree bound, one had a completed color neighborhood with no perfect matching, and one failed the exterior-block matching bound. These account for 375 cases. Glucose refuted all 321 remaining formulas, with 3,505 checked RUP additions. The two complete high-sum proof archives together occupy 41,244 bytes. All 1,009 direct outcomes · [Filtered proof archive](six-high-sum-47.jsonl.gz)
+
+The partial Lean formalization includes a kernel computation of the two sorted high-sum degree patterns that depends on no axioms. The combinatorial signature coverage, SAT construction and RUP checks run externally.
+
+~~~sh
+python sail/six-high-sum.py sail/six-high-sum-48.json --sum 48
+python sail/six-high-sum.py sail/six-high-sum-47.json --sum 47
+python sail/six-high-sum-cover.py sail/six-high-sum-48.json sail/six-high-sum-47.json
+python sail/six-high-sum.py sail/six-high-sum-47-four.json --sum 47 --four-signature
+python sail/six-clique-proofbook.py sail/six-high-sum-48.json sail/six-high-sum-48.jsonl.gz --replay
+python sail/six-clique-proofbook.py sail/six-high-sum-47-four.json sail/six-high-sum-47.jsonl.gz --replay
+python sail/six-balanced-stars.py --input sail/six-high-sum-47.json --unrestricted 33 --extend --matching-cuts --matching-support --budget 20000
+~~~

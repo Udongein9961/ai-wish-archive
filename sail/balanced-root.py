@@ -6,10 +6,9 @@ import sys
 
 if "--replay" in sys.argv:
     sys.argv[1:]=["--global","--links","--marked","--meet-only","--all-types","--replay"]
-
-for directory in (".sail-sat", ".sail-deps"):
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / directory))
-if "--replay" not in sys.argv:
+else:
+    for directory in (".sail-sat", ".sail-deps"):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / directory))
     import numpy as np
 from fractions import Fraction
 import math

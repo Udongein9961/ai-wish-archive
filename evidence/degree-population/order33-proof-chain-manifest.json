@@ -1,0 +1,864 @@
+{
+  "asset": "order33-proof-chain.zip",
+  "sha256": "dcf190f360aa62a55eac4d42c9fb3b6a89d0fc789a52dcb1aed5ec52b8a3da5c",
+  "bytes": 921891235,
+  "members": 1072,
+  "files": [
+    {
+      "path": "evidence/degree-population/ORDER33-FINAL-PROFILE.md",
+      "sha256": "5cae2d16b5f9fc7b8ad4a00e0016bd0123f2d531f3dcf23e35e150f5f6c142c8",
+      "bytes": 12650
+    },
+    {
+      "path": "evidence/degree-population/ORDER33-PROOF.md",
+      "sha256": "2b3826cf9f3cf075b9af322701b3e68ae19e287e786a31c405ad82c81904719f",
+      "bytes": 6266
+    },
+    {
+      "path": "evidence/degree-population/ORDER33-REPLAY.md",
+      "sha256": "c113a2ad6108daf627f9327ac6cdda6d1f19f90e673b01f830939ef8306e6e15",
+      "bytes": 14031
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/EIGHT-PROFIT-CHAIN.md",
+      "sha256": "afe6fd5bd25f4ac05ec25fa7c66abbbdfadac1e48abe58d9f21c1901ca6c10fb",
+      "bytes": 13564
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/PREREQUISITES.md",
+      "sha256": "a67dceeb9998a0f8563eb03941d6bfe00821b95b1e715a27ee566e11af00e4c2",
+      "bytes": 9177
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/UNIVERSAL-NINE.md",
+      "sha256": "7213835c97ac1642c80c2c3fffb4eae4b6ea24d3af2cfb4dc90b84d464473ac1",
+      "bytes": 4243
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/UNIVERSAL-TEN.md",
+      "sha256": "81adb51bcb5d88e10c09688f95c34a0d1b5dc03a19e6921f0db8c0dbcad97308",
+      "bytes": 3216
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/check_eight_profit_chain.py",
+      "sha256": "3e86071e2e28015e47c33e0e47115811b5fc34b86720c8ae6496464f67e7df72",
+      "bytes": 10927
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/check_ten_six_populations.py",
+      "sha256": "ba493c8f21b53b0025e76015281785a35f6aa6889db6bc06152d4610f60414d2",
+      "bytes": 1384
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/rebuild_diamond_edge.py",
+      "sha256": "3062f970ffa61c83e57605ed83c6ea6e7ad6c09a0c64e445a656e4141228fc86",
+      "bytes": 5730
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/rebuild_low_degree_groups.py",
+      "sha256": "c63919133a964016b19410ea4594296449a4787561a68999c00da916222f34ef",
+      "bytes": 6373
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/rebuild_nine_four_roots.py",
+      "sha256": "a9f8d90ea0fb133117dba5aed4d147e8c07ddb285aa246b8a2523cf3fce3807b",
+      "bytes": 5703
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/rebuild_point_group.py",
+      "sha256": "d9a7f75c0edd6451323e4b1fbaff0738784d8d7f41d1530fa1f02583f2ca9525",
+      "bytes": 2471
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/rebuild_triangle_cycle.py",
+      "sha256": "2c414ed23420642b5e355b771d1ec82e9d3ce5f69630c136a19a4bd830f31660",
+      "bytes": 5384
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/recover_seven_terminal.py",
+      "sha256": "a06ef2945d63e832fd651ca1c3a61a9fa9e3a4e4aea7dc70125a1c7ef69c7384",
+      "bytes": 3739
+    },
+    {
+      "path": "evidence/degree-population/atlas33_prereq/six_eight_recovery.py",
+      "sha256": "464812c939d9e7284e19e31bababa138d4cc700e5fb9e4ad685bfaba510070e1",
+      "bytes": 7121
+    },
+    {
+      "path": "evidence/degree-population/catalog_seven_profit10.py",
+      "sha256": "a5db8bba9e9fd6ef7a9deda986498f662bc745f29b472753417788c1371351ef",
+      "bytes": 5449
+    },
+    {
+      "path": "evidence/degree-population/check_seven_profit33_anchored.py",
+      "sha256": "e734fb897cb33207596e49717cc1b5559647d2b9c080c2ff83efbb1e1fc5eb3c",
+      "bytes": 13154
+    },
+    {
+      "path": "evidence/degree-population/rebuild_clique_bounds.py",
+      "sha256": "a8831257d7c9a70a3d0c392238b5dd4bf92106e0ba49f073270e30051fb6012d",
+      "bytes": 4336
+    },
+    {
+      "path": "evidence/degree-population/rebuild_codegree33.py",
+      "sha256": "17c84cff087e2c318784748ad7268aac621cf6f88cda3fe7ca88439a1684fd1e",
+      "bytes": 11349
+    },
+    {
+      "path": "evidence/degree-population/rebuild_seven_profit33_from140.py",
+      "sha256": "9a2d9c8658cc3878a5b828435157a68ee26d57723b5c90f78d603c973c11fd5f",
+      "bytes": 9571
+    },
+    {
+      "path": "evidence/degree-population/replay_balanced_hosts.py",
+      "sha256": "9428e5942bc3ef86e6c96754e3c2f87b1f405806154064b4ceb6557f17cc1c59",
+      "bytes": 2371
+    },
+    {
+      "path": "evidence/degree-population/replay_codegree8_31.py",
+      "sha256": "98202379fab8e14134d6f8a4b34576c9e8b7a129770b2c8dd86201f385c854bf",
+      "bytes": 12774
+    },
+    {
+      "path": "evidence/degree-population/replay_order33_seven_first.py",
+      "sha256": "29aba2dab40ee6a20632f13fba8c08aeef97812d190c7c3864bb96420385abd0",
+      "bytes": 1643
+    },
+    {
+      "path": "evidence/degree-population/replay_population33_without_deficits.py",
+      "sha256": "c13ef52027986dece0ad7e9e3e51af67dc0b1d6a6a4cd350fa25024ada3b629c",
+      "bytes": 9069
+    },
+    {
+      "path": "evidence/degree-population/replay_refined_seven33.py",
+      "sha256": "5a45b213ebe68fc36ee05a8d924de69cc5b63b7ab66754d83c9184d0ffc6d0b7",
+      "bytes": 2603
+    },
+    {
+      "path": "evidence/degree-population/replay_target33_tight_b_cover.py",
+      "sha256": "63ef1a1d1519a079d62ea8e439b1f0d55d75155e9ebe49b4b01c0c3d0eee4525",
+      "bytes": 3307
+    },
+    {
+      "path": "evidence/degree-population/target33_nine_cert.py",
+      "sha256": "b69b5e7ef3023ef2f8a6c5fc153729a4bfd42d4b5ea3720c29a3bc497ff028e6",
+      "bytes": 10273
+    },
+    {
+      "path": "evidence/degree-population/target33_nine_local.py",
+      "sha256": "55976ede43e80d4f14d9680de2cab2e04ccb7f44bddb300fff00aeeb51e2573b",
+      "bytes": 12637
+    },
+    {
+      "path": "evidence/degree-population/target33_nine_signs.py",
+      "sha256": "4e68fd7b9a4060c615d0028e1bd64ee11b8865edc04205990b86ae7552fa5977",
+      "bytes": 9855
+    },
+    {
+      "path": "evidence/degree-population/target33_saturation_bounds.py",
+      "sha256": "10fe87d8bc055adf360a2d160b7612162d471072a4a231156a1d5981d034bcb8",
+      "bytes": 2056
+    },
+    {
+      "path": "evidence/degree-population/target33_tight_b_cert.py",
+      "sha256": "797713d6a9a72b5cee5365f7223d4ea8b22a5c718716e3e2b058049e4cf37a10",
+      "bytes": 22267
+    },
+    {
+      "path": "evidence/degree-population/target33_tight_b_cross.py",
+      "sha256": "4ff674e1bc89124ea46576a30b4be40ecf43dada07098f466b2333b25fcd8175",
+      "bytes": 13093
+    },
+    {
+      "path": "evidence/degree-population/target33_tight_b_general_rows.py",
+      "sha256": "3bec9a8db33b288daadbf9256d06d65a9d201a134e07da04b640fcfe5dc9b354",
+      "bytes": 13449
+    },
+    {
+      "path": "evidence/degree-population/target33_tight_b_packing.py",
+      "sha256": "f6ee730388ae179957381597e0825d76725a9f72c1b9a0f828720ad2f72d1db6",
+      "bytes": 6154
+    },
+    {
+      "path": "evidence/degree-population/target33_tight_b_rows.py",
+      "sha256": "abefabbaf9084d310668754bc471a70a78ee0c1acd7b6cef3a6b5f280b645189",
+      "bytes": 8689
+    },
+    {
+      "path": "evidence/paired-neighborhood/check_rup.py",
+      "sha256": "716282d08d5f023db1e6e4ec67d3ed64e2b2b8c9325284e3f2a0fee958a85a83",
+      "bytes": 873
+    },
+    {
+      "path": "evidence/paired-neighborhood/seven_pair_catalog.py",
+      "sha256": "5ee4e4b442d672a4b586cfc689e72343bb3baec71de2164042692f7a3198807f",
+      "bytes": 10106
+    },
+    {
+      "path": "sail/BALANCED-FOURTEEN.md",
+      "sha256": "83d29bf1c13f419fe77b200995647fb3307dae00f8d1f5758e919b277e509d8b",
+      "bytes": 5850
+    },
+    {
+      "path": "sail/BalancedNeighborhoods.lean",
+      "sha256": "fa7ec865cdeabae03cc405364c5248866d55265d9e86f119a7500cfb44ab2e29",
+      "bytes": 3166
+    },
+    {
+      "path": "sail/CLIQUE-SEVEN.md",
+      "sha256": "2878a6cc2d84f0d0b1d908234f58167396bc8d626b7d868c66bfb5a9e2d7c0e5",
+      "bytes": 4132
+    },
+    {
+      "path": "sail/CLIQUE-SIX-EDGE.md",
+      "sha256": "bf2e9269939a0313dc2f8ed601bedd1139d5d791d7a95b290fc941fda7ba1ead",
+      "bytes": 15960
+    },
+    {
+      "path": "sail/CLIQUE-SIX.md",
+      "sha256": "72e91195fde78678a609619e3933744d35ddb83d262a9fcce9cb0dedd3bac497",
+      "bytes": 6724
+    },
+    {
+      "path": "sail/CliqueSeven.lean",
+      "sha256": "aebd23ae3a0d564655102cfef29d3c98a137353296c5800f00606cb74bb056c9",
+      "bytes": 1227
+    },
+    {
+      "path": "sail/CliqueSix.lean",
+      "sha256": "bcfa278315b74a8c0fca00b775f42248e130089927ab10d1a51792e32bf37a7b",
+      "bytes": 3249
+    },
+    {
+      "path": "sail/DEFICIT-MATRIX.md",
+      "sha256": "3733d327975bd0ded506b003c8a78fdcf1c1502bbe845c5612056231329643e9",
+      "bytes": 3588
+    },
+    {
+      "path": "sail/NEIGHBOR-DEGREES.md",
+      "sha256": "235fc10a3503b120f251d78259505b82de078e4fb2b06443f73bdd8c0be27707",
+      "bytes": 5398
+    },
+    {
+      "path": "sail/NEIGHBOR-TYPES.md",
+      "sha256": "84d6deb8c97c0175aff6600a4a542e556fcb390073d25c70ed6bed3ffe4a5886",
+      "bytes": 6299
+    },
+    {
+      "path": "sail/ORDER33-MOMENTS.md",
+      "sha256": "4cecaac9ed056a8648a6b9a63dff42fea0fa3fb4d013d0e0afa4cb59c01aa5a9",
+      "bytes": 2757
+    },
+    {
+      "path": "sail/ORDER33-SPECTRAL.md",
+      "sha256": "2f64288fbb7be1b23afe84c7d32f020597d3323c2c93d56299f353863bd175fc",
+      "bytes": 4555
+    },
+    {
+      "path": "sail/SIX-33-PROJECTED-SPECTRA.md",
+      "sha256": "024ad29981fa0470f0a4f284290ec7d2b99206aaba312bed8d10338e07195b2b",
+      "bytes": 8863
+    },
+    {
+      "path": "sail/SIX-EIGHT-VIEWS.md",
+      "sha256": "0b195eab151724d7c6b580b8424bb099decdb5b2fd5a74f9cd43b901fb502c9d",
+      "bytes": 8056
+    },
+    {
+      "path": "sail/SIX-HIGH-SUM.md",
+      "sha256": "c9cb273652e979a518c6172be4c442a5b733454e0b4fcd188e8fd392396aa102",
+      "bytes": 7114
+    },
+    {
+      "path": "sail/SIX-NINE-FORTYSIX.md",
+      "sha256": "ba7e5d72939ac4b8ab004603d13742195153fe3cf964160dcc7908958e405754",
+      "bytes": 2193
+    },
+    {
+      "path": "sail/SIX-SEVEN-BLUE.md",
+      "sha256": "1fedf298074c918d42021bf186f82618760bc2e074decbc437f518ec8d900d59",
+      "bytes": 17176
+    },
+    {
+      "path": "sail/SixDegreeSum.lean",
+      "sha256": "27725473295bb736ee5a25aaf497b049aa15c5f6f487a99b58c3b12b6ce9e1f6",
+      "bytes": 1810
+    },
+    {
+      "path": "sail/SixEightViews.lean",
+      "sha256": "982cd4fb25481f9490ab8209d937e7a9245f6ab3e608ff887f738f1a6042dc16",
+      "bytes": 1821
+    },
+    {
+      "path": "sail/SixNineUnitCore.lean",
+      "sha256": "d313ba935b3d2f134fad8680e7f3658c92f55376b824f2fdad4f1be2d2dcb530",
+      "bytes": 12722
+    },
+    {
+      "path": "sail/SixSevenBlue.lean",
+      "sha256": "aa9a21082a49b285337d957ecaeb38c485300248801a97223d520f1a44077411",
+      "bytes": 2690
+    },
+    {
+      "path": "sail/TRANSVERSAL-OBSTRUCTION.md",
+      "sha256": "61d688b80d227a626e7495f11d51f9d6268dafd667d5b836979e09241e993dc4",
+      "bytes": 892
+    },
+    {
+      "path": "sail/TRIANGLE-COMMON-SIX.md",
+      "sha256": "bc633d1d81c3153285274a142751827477a078f30d9b8b81fedea25ff095364f",
+      "bytes": 7858
+    },
+    {
+      "path": "sail/TWO-NEIGHBORHOODS.md",
+      "sha256": "e48497e2a48d5430e56c8ecf61811a81a990529357f890ae0f6dfb3a5913ddd0",
+      "bytes": 3162
+    },
+    {
+      "path": "sail/TriangleCommonSix.lean",
+      "sha256": "1fb292c60e30a81d9048cbd9801ef21901239afe20831b5e0f8a80d1f95c710e",
+      "bytes": 767
+    },
+    {
+      "path": "sail/balanced-dense-stars.py",
+      "sha256": "f5b862831ee4a469862f635b5123bfa4ddf59070cb73684fdd57bbe922af2e29",
+      "bytes": 6228
+    },
+    {
+      "path": "sail/balanced-neighborhood-count.py",
+      "sha256": "cab71e964a460b3019c07912697d86c044f93e116d8f9a06ceb8dc0fe07212fc",
+      "bytes": 1402
+    },
+    {
+      "path": "sail/balanced-profit-types33.py",
+      "sha256": "a8976618c6fd712c956aecf27f7872f18d148fac6506e100c1c7b28b11ff4d36",
+      "bytes": 2970
+    },
+    {
+      "path": "sail/balanced-profit33.py",
+      "sha256": "d933c92664b0b6c15303476fa05cd6b0927e39d68857ffd036d897945f111d96",
+      "bytes": 8575
+    },
+    {
+      "path": "sail/clique-six-edge-book.py",
+      "sha256": "ccc48f68e6959288d9923aa7bee83e247b254e49bb3114a30631f196648486b1",
+      "bytes": 4493
+    },
+    {
+      "path": "sail/clique-six-edge.py",
+      "sha256": "e0510974e026a24fdd80a6bb0ab2254b1771325cdaf51cae119dab832ac6fb26",
+      "bytes": 7733
+    },
+    {
+      "path": "sail/clique-six-overlap.py",
+      "sha256": "993eaba2dd7b978dca615fdc04d00575b3c49c359101f7cee4f6db568730301e",
+      "bytes": 12271
+    },
+    {
+      "path": "sail/common-cycle-audit.py",
+      "sha256": "3327d41bf70509c774676b4208230fe33630e3f6a769d0b7ed77ebc8d8a0455b",
+      "bytes": 2065
+    },
+    {
+      "path": "sail/common-cycle-closure.py",
+      "sha256": "a552276081100fc2b2fa1e0c5e9ea789e2892c8b942e2ad8da532990a47f5201",
+      "bytes": 4680
+    },
+    {
+      "path": "sail/common-cycle-cubes.py",
+      "sha256": "0b7875131f099879b3ab1f7a1b4b7a69f3a1796287cffe1cd4a0e245469fd522",
+      "bytes": 5195
+    },
+    {
+      "path": "sail/common-edge-anchors.py",
+      "sha256": "8865407d54750624aee8b3a77ff8ecd3f04c719ae1af40b800b6acd9c230bd64",
+      "bytes": 3664
+    },
+    {
+      "path": "sail/common-edge-forest.py",
+      "sha256": "18d5382f71c7ed2777df092d4928025edcef3dbb2ab62f46650acbfd8d60f6fa",
+      "bytes": 3229
+    },
+    {
+      "path": "sail/common-edge-lifts.py",
+      "sha256": "ea5935010f1b72b9f3ae351d8888a02ff1b97c3c12e02dd2b3b51e5da66a7753",
+      "bytes": 6264
+    },
+    {
+      "path": "sail/common-eight-absence.py",
+      "sha256": "44d19d133ceb66b459987a03c36b826d791cbf35de2c8f0004cb9dff9e770378",
+      "bytes": 2337
+    },
+    {
+      "path": "sail/common-eight-spokes.py",
+      "sha256": "29cae1bd62e51fa89b8688c4c7166e27b48e1ecda1158b0d0ef64a211fe83ae0",
+      "bytes": 1931
+    },
+    {
+      "path": "sail/common-five-cycle.py",
+      "sha256": "93c1832fac226feadaa95eda36259f422880c816d8f9b5771e7922e04c6a1ab8",
+      "bytes": 4529
+    },
+    {
+      "path": "sail/core-extension-sat.py",
+      "sha256": "f420d3f7501f0864e504619a92fe3d50901af177cbae420da00909b470a1392b",
+      "bytes": 35604
+    },
+    {
+      "path": "sail/core-extension-sieve.py",
+      "sha256": "cfaa14078655b8d74cb1c252d39c59d9ef2918d66a1b87b924972ff2676e7d5e",
+      "bytes": 6005
+    },
+    {
+      "path": "sail/core-matching-types.py",
+      "sha256": "30705497796dd01f5671b7e580a485d628d445e70fc526fdb7bb83e121a832ea",
+      "bytes": 3131
+    },
+    {
+      "path": "sail/degree-block-views.py",
+      "sha256": "09b7026c296bf4207fbf10a8d8f61b9165b3fe3416d281b4a34a7194447d5b6b",
+      "bytes": 4786
+    },
+    {
+      "path": "sail/degree-triangle-transport.py",
+      "sha256": "8a5364b89d146f740dbc79bd575117bba163eae381bcdba9cacdc7d0810696fb",
+      "bytes": 3736
+    },
+    {
+      "path": "sail/degree33-blocks.py",
+      "sha256": "50c6c00b3b2b74d15469cbd3093df1e2b6c61ed9639b5c93a201c60c8b031fb2",
+      "bytes": 6946
+    },
+    {
+      "path": "sail/diamond-maxedge31.py",
+      "sha256": "dbbd8b48c92fa8c21bd3dd1fa930495802c09dd614c026e4a4dfe2d607ecbf87",
+      "bytes": 10042
+    },
+    {
+      "path": "sail/diamond-moving-side.py",
+      "sha256": "3ddf679d02e7e6f2919bc09b2fc9ad4084fa7e6f264bf1f57f6a5f525dfac68c",
+      "bytes": 3480
+    },
+    {
+      "path": "sail/diamond-neighbor-triangles.py",
+      "sha256": "1aa532eb906e457e5d1e4b09975c65a0e520d4371059506b368ebc6431ef3b41",
+      "bytes": 1981
+    },
+    {
+      "path": "sail/diamond-pivot.py",
+      "sha256": "2078cdf97f61322935d362aa682d56d469a647ebd999c83c7a39b51b9ab44a3f",
+      "bytes": 7534
+    },
+    {
+      "path": "sail/diamond-root-matchings.py",
+      "sha256": "3482af0846939de3860379637646c32d52dd9a4e343b6ab9af8f84506c226e20",
+      "bytes": 6340
+    },
+    {
+      "path": "sail/diamond-root-types.py",
+      "sha256": "68f833c95c2d9af625fb09ea462dd6bf7e933f2ed39aa0e2528d0cd2d3cfc9a2",
+      "bytes": 10104
+    },
+    {
+      "path": "sail/diamond-seven-center31.py",
+      "sha256": "97f62329b63a3e9cf38701a501c730b9c0f01f7577f40d94db2ee4c46056f006",
+      "bytes": 5149
+    },
+    {
+      "path": "sail/diamond-signature-hall.py",
+      "sha256": "fe168dc2ff0dc2d22bd62a4301b9c868a93d62b7c29234c7fa6596f6ab11d2c4",
+      "bytes": 5123
+    },
+    {
+      "path": "sail/diamond-tip-support.py",
+      "sha256": "a614e4dea73da824b3cfd50c5fb9aee3dd69d29c1cd301d82b165f0d98cd6165",
+      "bytes": 4474
+    },
+    {
+      "path": "sail/edge-codegree-nine.py",
+      "sha256": "6fe930db792741f872701f17ce986d3be4d25956ffaae53657363120e1a5336d",
+      "bytes": 7707
+    },
+    {
+      "path": "sail/edge-common-spectrum.py",
+      "sha256": "cb84f69db63d7096b8beac25d6b656ce3d159db0b185dea26644ea652100f5a9",
+      "bytes": 9799
+    },
+    {
+      "path": "sail/exact-codegree-transport.py",
+      "sha256": "00021df1dfe1a5e5d15b3b504893362d12514ea2add39e6ef0835da04f08d0b2",
+      "bytes": 3148
+    },
+    {
+      "path": "sail/exterior-clique-rows.py",
+      "sha256": "875fa842bf1191b60e6e54504767b16b52a32b290e431b468240b2ba9a6ef6c9",
+      "bytes": 2366
+    },
+    {
+      "path": "sail/exterior-fixed-pack-orbits.py",
+      "sha256": "68152f520ccfd2f3dd549f7dbc895beb16b1b0380f6e946e86c952ce7daf4df1",
+      "bytes": 2317
+    },
+    {
+      "path": "sail/exterior-landmark-pairs.py",
+      "sha256": "97febcef66d89390b58fcba9766b4194bb1880bbb16aabe9f64b8cee5009b7bf",
+      "bytes": 2909
+    },
+    {
+      "path": "sail/exterior-mate-transport.py",
+      "sha256": "7e4ccf870c086860ca19b677664cfe89f6a554dadef9f22027d5c1800021d22b",
+      "bytes": 2274
+    },
+    {
+      "path": "sail/fourteen-signature-audit.py",
+      "sha256": "7ce4bef943fe66beb00af36b825427d1d6c2597c70185c4856394055a222035c",
+      "bytes": 5142
+    },
+    {
+      "path": "sail/matching-deficit-census33.py",
+      "sha256": "48e5db462a0df8d82592e736efbe8f2bbc0ece09c8507f37d867eb1688d978bc",
+      "bytes": 5023
+    },
+    {
+      "path": "sail/maximum-eight-companions.py",
+      "sha256": "dad85655ef7d307973699590bf92fa3e77817661e6e125533c8e558575687717",
+      "bytes": 2942
+    },
+    {
+      "path": "sail/maximum-eight-one-deletion.py",
+      "sha256": "2ee125002dd6414b54354a197e92d2cdce9b1d7c372c87a50c0a84b77e393b14",
+      "bytes": 3587
+    },
+    {
+      "path": "sail/maximum-eight-perfect-host.py",
+      "sha256": "ea344339194710c75a4ee94a7ee7c54b76975ae60f35b1c4a9e72a2fdc1db915",
+      "bytes": 3480
+    },
+    {
+      "path": "sail/maximum-eight-perfect-side.py",
+      "sha256": "b3e426a1a37f9756f60c905aac62e29cfaf3424b30ab0250e42bd1f6bad93d54",
+      "bytes": 2230
+    },
+    {
+      "path": "sail/maximum-seven-dense-edge.py",
+      "sha256": "60e5cab4cf776ac7263b8d55efdc8a8000cc93e1e744024d3bf817aa6c49c916",
+      "bytes": 3314
+    },
+    {
+      "path": "sail/maximum-seven-incidences.py",
+      "sha256": "294bc1aa1c4f3d6acd699f9cf81bbe3d8dcbf1fef2eba95525e3d5d6ce849c44",
+      "bytes": 3019
+    },
+    {
+      "path": "sail/maximum-seven-local.py",
+      "sha256": "b5225c857d0ac77d58d274422417ad307f5b25679df5272ed0eca44a1bb4662b",
+      "bytes": 8683
+    },
+    {
+      "path": "sail/near-clique-edge.py",
+      "sha256": "54a463711bb6408a93782649e4205eff9fcf992b074e8f400c56aad2b6e4e45a",
+      "bytes": 3998
+    },
+    {
+      "path": "sail/near31-partition.py",
+      "sha256": "4f326f9daa7f921866cfed3e5061710e85c47449012bdb2878a7a6bac3182dcb",
+      "bytes": 1656
+    },
+    {
+      "path": "sail/neighbor-types.py",
+      "sha256": "f8194dc5d4459d8b95c3ceef0ab548e3951214bc0f63f5284076f9bbe0f53619",
+      "bytes": 27693
+    },
+    {
+      "path": "sail/neighborhood-cover-certificate.py",
+      "sha256": "a6969be86d31d2214a8270c8b143c2e2cfc523818b0ea94a30b6a818051078dd",
+      "bytes": 3193
+    },
+    {
+      "path": "sail/neighborhood-packing.py",
+      "sha256": "438ab30a3803ff34cc234506c8b91a49c9457f1d4423b6374fb51f40de4308c3",
+      "bytes": 11426
+    },
+    {
+      "path": "sail/neighborhood-zero-blocks.py",
+      "sha256": "f7fbc161bef159c9ed34ebd974c4f22e65e117bfab5186e5e10de05d90fde8bb",
+      "bytes": 2046
+    },
+    {
+      "path": "sail/nine-extension.py",
+      "sha256": "99af769ff5f83b8a6dcc988853365b0036e847a562fe43e196161e9bd14fa9e7",
+      "bytes": 3548
+    },
+    {
+      "path": "sail/one-deletion-host33.py",
+      "sha256": "36088409480fd6903f55fa153c82208724a14ec9501c65b103f856bd767df77c",
+      "bytes": 4942
+    },
+    {
+      "path": "sail/orbit-search.py",
+      "sha256": "1f6359895c1a211aa1168817d4b7adf9069b529ca7e47f1a88d8b149d1b1f3b5",
+      "bytes": 12170
+    },
+    {
+      "path": "sail/order31-neighbors.cjs",
+      "sha256": "51695eb463aaadd074224460ffb2cb736b72f2b67d44a49ba847177c6e20b896",
+      "bytes": 3048
+    },
+    {
+      "path": "sail/order33-moments.cjs",
+      "sha256": "a1359490c20ce8d5d26f0d6a2e576f46f44ebb8b3ad33416faf5d5a56c6b3cf8",
+      "bytes": 1081
+    },
+    {
+      "path": "sail/order37-local.md",
+      "sha256": "4acf0392fce9cba7f23621f0952a54a8a4d3171cf7e60beab833a38bdd2fe0cf",
+      "bytes": 1782
+    },
+    {
+      "path": "sail/packing-family-exterior.py",
+      "sha256": "17488f39c306778d7662e7924b47ace43ef7bfee1e57232cd1050ddba7953cbb",
+      "bytes": 4747
+    },
+    {
+      "path": "sail/perfect-side-extension33.py",
+      "sha256": "f16ec071c7354ffb05567c5f736e4c734a8d28e15ac40978b646c4fab9d9984a",
+      "bytes": 3158
+    },
+    {
+      "path": "sail/profit-deletion-orbits33.py",
+      "sha256": "553d0a61efd8d540719c7df4d31c558eb1610eac66a8e7e7933dc45ea506754d",
+      "bytes": 7248
+    },
+    {
+      "path": "sail/profit-leaf-support33.py",
+      "sha256": "b346c9979895236c060941bd7a9971319f21064212f240dfb4148e6d792b9844",
+      "bytes": 3236
+    },
+    {
+      "path": "sail/profit-local-cuts33.py",
+      "sha256": "56e3de9195e5c26243713d5ff0441ca3f4a36edc7743f87f4ed4dae5c48bab3a",
+      "bytes": 3483
+    },
+    {
+      "path": "sail/profit-pattern-host33.py",
+      "sha256": "32ed7be389f4cc389ff9fda41e678383b04e49b29cb5cdca4c66f047e44437c3",
+      "bytes": 13764
+    },
+    {
+      "path": "sail/profit-shape33.py",
+      "sha256": "a08b57304edf71cea341ce0f6aae453d06b1e0ce0d3cb456dcc6677cc0fa83f3",
+      "bytes": 4260
+    },
+    {
+      "path": "sail/root-link-support.py",
+      "sha256": "1955ec36b07221b6c57dc925246a19ceecb7bdcd2b067903722bd1882838d632",
+      "bytes": 3406
+    },
+    {
+      "path": "sail/rooted-core-orders.py",
+      "sha256": "9b24ddb0308a2ef5cc888a141f6c5023419b8ec72d60d6bfaae43a14da75406d",
+      "bytes": 4301
+    },
+    {
+      "path": "sail/seven-edge-subgraphs31.py",
+      "sha256": "5aace3001b0d30825e2346bede20856aa4294e2974f839aa0d7c42117b63e9ae",
+      "bytes": 4320
+    },
+    {
+      "path": "sail/seven-exterior-diamonds31.py",
+      "sha256": "c98fe150fc55969f1d50d1dca9247363c6a9db058ea04418f1d0b1dd044cf954",
+      "bytes": 2155
+    },
+    {
+      "path": "sail/seven-exterior-master31.py",
+      "sha256": "57684e0ae0ecf675700dc8d6e055498fbb88af2596ad4214c56e289229dd228f",
+      "bytes": 19331
+    },
+    {
+      "path": "sail/seven-exterior-pairbounds31.py",
+      "sha256": "fbd491e1fdfa2b783a695e9c8394e588e2c7e93028b0179aecaa9ae70af7d0d0",
+      "bytes": 3139
+    },
+    {
+      "path": "sail/seven-exterior-rows31.py",
+      "sha256": "dd33b7acfaad98a3d64e2e99405b4450a8d81c2fd5484fc1ee889ef0b07cec23",
+      "bytes": 4095
+    },
+    {
+      "path": "sail/seven-nineteen.py",
+      "sha256": "0eef5ed3a42316749424b0d92556ea6b1b69892622e7a6ac376b07c3a0c50c65",
+      "bytes": 4086
+    },
+    {
+      "path": "sail/seven-perfect-host31.py",
+      "sha256": "54b33a58e6d4668d696ed936c72cf66b518103fe85b0ba488e74e49e5ea1b7a3",
+      "bytes": 5873
+    },
+    {
+      "path": "sail/seven-perfect-orbits31.py",
+      "sha256": "bff096b56be7372f38eb05e29e12e7d86279717bd9934c470517e1c8a9996f00",
+      "bytes": 3598
+    },
+    {
+      "path": "sail/seven-perfect-pair31.py",
+      "sha256": "99b19e4bcf9da03d9c303c786d580764a88ffd96b965b04334fff44affa3ff28",
+      "bytes": 5551
+    },
+    {
+      "path": "sail/seven-perfect-strong31.py",
+      "sha256": "bba5532b7859654c0cd099ac9f607b173a5ed527df74af9f28a5982cf47d27e4",
+      "bytes": 9563
+    },
+    {
+      "path": "sail/seven-side-deficit31.py",
+      "sha256": "48552243524042b6ad3cb8b4ef7806f127955b427e2337ad54cab172bc945ad6",
+      "bytes": 5437
+    },
+    {
+      "path": "sail/seven-side-pair-lists31.py",
+      "sha256": "4896fec08d595abaf85a7e6db22f7cd03775fb008e8a8f8ee242afb5d22aff06",
+      "bytes": 3950
+    },
+    {
+      "path": "sail/seven-weak-graph31.py",
+      "sha256": "5e0789fd171ba7498cdacc61836b710e97b52bcc4ffa21ded77866d807215442",
+      "bytes": 2987
+    },
+    {
+      "path": "sail/six-balanced-stars.py",
+      "sha256": "18ec407868c2509b69918ec070113f5ad9e423d35fce48d02963b4710e6e1a4f",
+      "bytes": 12472
+    },
+    {
+      "path": "sail/six-clique-proofbook.py",
+      "sha256": "a86daa6577737d038165c3a5b9a87c2b689379e3717e4f8686219b6b8057dc49",
+      "bytes": 4348
+    },
+    {
+      "path": "sail/six-eight-certify.py",
+      "sha256": "d684204a5491f1064945856dd21d241af18402b1e4fa59535c6b38db6eb6518a",
+      "bytes": 2904
+    },
+    {
+      "path": "sail/six-eight-cross.py",
+      "sha256": "178fc24c122d59077bc53c4cbb77ac410a4d62be9bff1ee738a7b547eff59663",
+      "bytes": 3513
+    },
+    {
+      "path": "sail/six-eight-four.py",
+      "sha256": "f4c5b88fef8c000b95339336dd6a2509822be96f3d7454c7aff6b9f6e0d69627",
+      "bytes": 5393
+    },
+    {
+      "path": "sail/six-eight-group-audit.py",
+      "sha256": "f6b9a96783bbde83a13945a01fa087c220bac4eed277e4509a7d9e8efe2e7d76",
+      "bytes": 3085
+    },
+    {
+      "path": "sail/six-eight-group-proof.py",
+      "sha256": "9e1c45530af7ac883708b2fb5f1ab94ea93595d4f852cba69960097183946a79",
+      "bytes": 3061
+    },
+    {
+      "path": "sail/six-eight-refine.py",
+      "sha256": "8863ef3733890e26a1d351ccc2258932f41f71deaabd279d51ca58e5422af4e2",
+      "bytes": 2642
+    },
+    {
+      "path": "sail/six-eight-spectrum.py",
+      "sha256": "0a8720a74e172b9559f11d01a1d4ee95df6fdc2a45595888601e709a7b91aee0",
+      "bytes": 5251
+    },
+    {
+      "path": "sail/six-eight-views.py",
+      "sha256": "574063e9299915f796f5e3e264b102ed87bccc0bb61d1bfa49c4f3b3bfebecf9",
+      "bytes": 5122
+    },
+    {
+      "path": "sail/six-high-sum-cover.py",
+      "sha256": "973188196d49d3dce2ac17f95464bea2f72588d102b947f3f0ca4674b7f0d2ce",
+      "bytes": 2612
+    },
+    {
+      "path": "sail/six-high-sum.py",
+      "sha256": "79350f0ad1d3dbe21dc6d6ad3d67dec851039a82c44988ff35fd0a597e781ca5",
+      "bytes": 1316
+    },
+    {
+      "path": "sail/six-nine-audit.py",
+      "sha256": "f8e8aa6280608857988e6ba14561056337d30ac5fc2d0bae267fac2dc374d141",
+      "bytes": 3312
+    },
+    {
+      "path": "sail/six-nine-fortysix.py",
+      "sha256": "1daa36aa088665777b1b9c09a153bc9fb5fe761f727651525922288404468ada",
+      "bytes": 1156
+    },
+    {
+      "path": "sail/six-seven-blue-cnf.py",
+      "sha256": "4106722a7ccfffe2af2d8d433ba520017fd0918f65bf5fb26339a0810f1d78a3",
+      "bytes": 14110
+    },
+    {
+      "path": "sail/six-seven-blue-lp.py",
+      "sha256": "f15eba4de659ae913cd4e911e3e556cb8d8970fc37482a501fe402cc1075458d",
+      "bytes": 11890
+    },
+    {
+      "path": "sail/six-seven-blue.cjs",
+      "sha256": "de0525ac883f13bae7dbe2f16986247bcb46bc2b177cd4868e59eafd761d1f54",
+      "bytes": 6422
+    },
+    {
+      "path": "sail/six-seven-final.py",
+      "sha256": "2ff8b428910718eac30d66ff0303aeadf18781290de0d7c2981fbcb6c239fa6d",
+      "bytes": 4528
+    },
+    {
+      "path": "sail/six-seven-ledger.py",
+      "sha256": "34fa63a5aa01fff0ca81b62072256da4de841ae0afa51cfd7285e5b0c4d6413a",
+      "bytes": 2038
+    },
+    {
+      "path": "sail/six-seven-two-hidden.py",
+      "sha256": "e963de75ff1a4fe0b9d7782e4b422e5d73598d2b20f9e805c0f1418882d93672",
+      "bytes": 4546
+    },
+    {
+      "path": "sail/three-defect-compact33.py",
+      "sha256": "59a3254a7758671fae97b3bd74ac7691ad4047b8ce3c353dceef7b21e0a14c01",
+      "bytes": 5438
+    },
+    {
+      "path": "sail/three-defect-host33.py",
+      "sha256": "9e6f9a927c536359fe26da54efae769b1eae5a1a2d902c27124476e65d37332c",
+      "bytes": 8069
+    },
+    {
+      "path": "sail/triangle-common-six.py",
+      "sha256": "06111b5b587cdecc639437536480caaf3b2e3b5a6f182494a6bdb1468e952693",
+      "bytes": 4250
+    },
+    {
+      "path": "sail/triangle-six-rup.py",
+      "sha256": "5e89e04fac28443221bdacd89c761fe3a9f692bb28a2bbcfe7ce93f88a89ab9b",
+      "bytes": 1658
+    },
+    {
+      "path": "sail/two-deletion-host33.py",
+      "sha256": "a1a82a61c8de34d16ad2488747d5f69158f74dc33c15020dd072dfc2e506f29c",
+      "bytes": 4388
+    },
+    {
+      "path": "sail/two-deletion-signatures33.py",
+      "sha256": "70b818e2f989c668221a7d51173bb70f37e8f25f7da6ad4601a0b21ecf60d8e3",
+      "bytes": 3955
+    },
+    {
+      "path": "sail/two-neighborhoods.py",
+      "sha256": "2a01ece402e217265a9784fc2eed625d2144628eec191a1ca9c8d559abcc94aa",
+      "bytes": 6784
+    }
+  ],
+  "sourceNewlines": "LF"
+}
