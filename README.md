@@ -20,7 +20,7 @@ A Steiner triple system consists of triples called blocks. Each pair of points b
 | Order-27 coloring and an asymptotic upper bound of $49/729$ | A direction coloring on ternary affine spaces, an exact count, and optimality within the specified projection family. [Construction](sail/UPPER.md) |
 | General asymptotic lower bound of $3/[2(19+\sqrt{397})]$ | Counts disjoint pairs of opposite-color blocks with weights that depend on the point degrees. [Density proof](sail/RESULT.md) |
 
-For orders 31 and 33, the larger research project established necessary conditions for a counterexample. Up to exchanging red and blue, at most 44 and 26 red-degree distributions respectively passed those conditions. The complete proof material in this release concerns the bounds above. The two open orders are described in the [research status note](STATUS.md).
+The two open orders have a separate reproducible supplement on paired neighborhoods. It proves an unconditional seven-pair bound of 17 and an eight-pair bound of 23 under the stated six-clique condition. The full order-specific claims remain pending public verification. [Supplement](evidence/paired-neighborhood/README.md) · [Research status](STATUS.md#orders-31-and-33)
 
 ## Reproduce the finite checks
 
@@ -63,6 +63,6 @@ Steiner 三元系由称为「块」的三点集合组成，每一对点恰好属
 
 **渐近密度。** 在每个可容许阶上，对所有三元系及其红蓝块染色取最小单色帆比例。这个最小比例的下极限至少为 $3/[2(19+\sqrt{397})]$，约为 3.85%，至多为 $49/729$，约为 6.72%。上界来自仿射构造，并且在文中指定的投影染色类内最优。[密度下界](sail/RESULT.md) · [仿射构造与密度上界](sail/UPPER.md)
 
-**31、33 阶的进展。** 两阶仍未解决。在假想的无单色帆染色中，31 阶每点经过六个、七个、八个或九个红块，其中经过七个或八个红块的点至少有 26 个。33 阶每点经过七个、八个或九个红块，且至少三个点经过的红块数不同于八。把红蓝互换视为同类后，必要条件分别留下至多 44 种和 26 种度数分布。每种分布能否由完整的三元系及其无单色帆染色实现，仍待判定。[研究状态](STATUS.md#orders-31-and-33)
+**31、33 阶的进展。** 两阶仍未解决。补充材料给出了可复算的七组上界 17，以及附带六点红团条件的八组上界 23。旧有的四项阶数专属主张仍待完整公开核验。[补充材料](evidence/paired-neighborhood/README.md#中文核验范围) · [研究状态](STATUS.md#orders-31-and-33)
 
 **如何复现。** 从仓库根目录用 Python 3.10 或更新版本重放 37 阶证书。脚本只用标准库，以整数算术重新生成 14,167 列并检查存档权重。两个 Node.js 脚本分别核对仿射例子的计数和样本染色的逐点恒等式。Lean 4.8.0 检查算术推论和有限商空间计数，组合归约见书面证明。[运行命令](#reproduce-the-finite-checks) · [核验记录](VERIFICATION.md)

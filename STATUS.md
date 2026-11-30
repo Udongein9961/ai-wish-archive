@@ -1,12 +1,30 @@
 # Research status and provenance
 
-Snapshot dated 28 November 2026. The investigation of orders 31 and 33 is paused. The unrestricted threshold remains 31, 33, or 37.
+Research snapshot dated 28 November 2026, with the public evidence reviewed on 30 November 2026. The investigation of orders 31 and 33 is paused. The unrestricted threshold remains 31, 33, or 37.
 
 ## Orders 31 and 33
 
-A counterexample at order 31 must have red block degree seven or eight at at least 26 points. The remaining points must have degree six or nine. The necessary-condition calculations leave at most 44 degree distributions up to exchanging colors. At order 33 the only possible red degrees are seven, eight, and nine, and at least three points must have degree different from eight. The corresponding upper bound is 26 distributions. Each distribution specifies only how many points have each degree. Its survival leaves the existence of a system and coloring with those degrees undecided.
+**Provisional results pending public verification.** The following statements concern hypothetical sail-free red–blue colorings at orders 31 and 33. Red block degree counts the red blocks through a point. The supplement verifies the local paired-neighborhood theorems and integer separation in eleven supplied degree models. Further order-specific arguments are needed for the full claims below. [Supplement and replay](evidence/paired-neighborhood/README.md) · [Reviewed public snapshot](https://github.com/Udongein9961/steiner-sail-bounds/tree/3194671a96d5ccd037d75792ea80706a4eb53df5)
 
-At either order, suppose the red–blue coloring contains no monochromatic sail. For any seven red blocks through a common point, their other fourteen points contain at most sixteen blue blocks. For any eight red blocks through a common point, their other sixteen points contain at most twenty-three blue blocks. Both bounds apply even when the center lies on additional red blocks. The source project contains the associated enumerations and certificates. This release archives the primary upper and lower bounds and their reproduction files.
+| Provisional claim | Evidence needed for public verification |
+| --- | --- |
+| Order 31 permits at most 44 candidate red-degree distributions up to exchanging colors. At least 26 points have degree seven or eight and the rest have degree six or nine. | A complete enumeration of initial profiles, derivations of the constraints for every hypothetical counterexample, and replayable exclusions with a survivor count. |
+| Order 33 permits at most 26 such distributions. The degrees lie in seven through nine and at least three differ from eight. | A complete profile enumeration and replayable exclusions, including the separate exclusion of the all-degree-eight profile. |
+| At both orders, any seven red blocks through a common center have at most 16 blue blocks contained in their other 14 points. The center may lie on additional red blocks. | Public verification of the host reductions needed to exclude equality when the center has exactly seven red blocks, and of six-clique exclusion for a larger neighborhood. The local equality catalog and extra-leaf step are now replayable. |
+| At both orders, any eight red blocks through a common center have at most 23 blue blocks contained in their other 16 points. The center may lie on additional red blocks. | Public verification that the red six-clique through the center is excluded at these orders. The local step that forces this clique from 24 blue blocks is now replayable. |
+
+A surviving profile specifies counts of points of each degree. Whether any such profile can be realized by a complete system with a sail-free coloring remains open. The 27-point construction and the theorem for every admissible order from 37 onward give the threshold candidates **31, 33, and 37**. [Construction](sail/UPPER.md) · [Upper bound](sail/ORDER37.md)
+
+**有待公开核验的阶段性结果。** 下表针对 31、33 阶假想的无单色帆红蓝染色。红度指经过一个点的红块数。补充材料已提供局部定理和十一份整数分离证书的公开复算。[补充材料与复算](evidence/paired-neighborhood/README.md#中文核验范围)
+
+| 阶段性主张 | 公开核验所需的证据 |
+| --- | --- |
+| 31 阶在红蓝互换下至多有 44 种候选红度分布。至少 26 个点的红度为七或八，其余为六或九。 | 完整的初始分布枚举、适用于所有假想反例的约束推导，以及可重放的排除证书和剩余分布计数。 |
+| 33 阶至多有 26 种此类候选分布。红度介于七和九之间，且至少三个点的红度异于八。 | 完整的分布枚举和可重放的排除证书，包括全体八度这一分布的单独排除。 |
+| 两阶均可任选经过同一中心的七个红块，其余 14 个点至多包含 16 个蓝块。中心还可以经过其他红块。 | 仍需公开补齐恰好七个红块时排除等号所依赖的宿主归约，以及从更多红块中任选七个时所需的六点红团排除。局部等号分类及额外红叶点的论证已可复算。 |
+| 两阶均可任选经过同一中心的八个红块，其余 16 个点至多包含 23 个蓝块。中心还可以经过其他红块。 | 仍需公开核验两阶中经过中心的六点红团排除。从 24 个蓝块推出这种红团的局部步骤已可复算。 |
+
+能否实现任何这样的无单色帆染色，31、33 阶都仍待判定。27 阶构造和从 37 阶起的定理将阈值候选限制在 **31、33、37**。[构造](sail/UPPER.md) · [上界](sail/ORDER37.md)
 
 ## Literature and quantifiers
 
