@@ -1,0 +1,6 @@
+/.tooling/
+/reference/
+/phase-*.jsonl
+*.olean
+*.olean.private
+*.ilean
