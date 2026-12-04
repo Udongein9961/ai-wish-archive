@@ -1,0 +1,108 @@
+{
+  "rules": [
+    "old",
+    "guarded"
+  ],
+  "drift": "111/12500",
+  "rows": [
+    {
+      "physicalWitness": {
+        "field": [
+          "173669/200000",
+          "1/2000"
+        ],
+        "sign": 0,
+        "lateBias": "-197/40000",
+        "longSign": 1,
+        "biasUpperPico": 4999998001,
+        "driftUpperPico": 8879996001
+      },
+      "independentCornerPico": [
+        [
+          50835496990,
+          50836100024
+        ],
+        [
+          50813635319,
+          50814238131
+        ]
+      ],
+      "physicalMidpointPico": [
+        [
+          49786726556,
+          49787329279
+        ],
+        [
+          49764802755,
+          49765405172
+        ]
+      ]
+    },
+    {
+      "physicalWitness": {
+        "field": [
+          "4273/5000",
+          "4273/5000"
+        ],
+        "sign": 1,
+        "lateBias": "197/40000",
+        "longSign": 1,
+        "biasUpperPico": 4999998001,
+        "driftUpperPico": 8879996001
+      },
+      "independentCornerPico": [
+        [
+          50846704392,
+          50847306100
+        ],
+        [
+          50780611472,
+          50781211946
+        ]
+      ],
+      "physicalMidpointPico": [
+        [
+          49788127523,
+          49788728908
+        ],
+        [
+          49733006918,
+          49733607122
+        ]
+      ]
+    },
+    {
+      "physicalWitness": {
+        "field": [
+          "173669/200000",
+          "173669/200000"
+        ],
+        "sign": 1,
+        "lateBias": "197/40000",
+        "longSign": 1,
+        "biasUpperPico": 4999998001,
+        "driftUpperPico": 8879996001
+      },
+      "independentCornerPico": [
+        [
+          50804795497,
+          50805396632
+        ],
+        [
+          50839414971,
+          50840015377
+        ]
+      ],
+      "physicalMidpointPico": [
+        [
+          49607479667,
+          49608080448
+        ],
+        [
+          49639510633,
+          49640110746
+        ]
+      ]
+    }
+  ]
+}

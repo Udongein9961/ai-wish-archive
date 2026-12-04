@@ -1,0 +1,732 @@
+{
+  "jets": {
+    "six": {
+      "leaves": [
+        {
+          "terms": {
+            "40": {
+              "firstTimePower": 42,
+              "firstTimeCoefficient": "-131072/30449646751826449808349609375",
+              "atT": [
+                -103,
+                -102
+              ],
+              "atTAtto": [
+                -102457701,
+                -102457700
+              ],
+              "window": [
+                -103,
+                1
+              ],
+              "shortestPath": 42
+            },
+            "22": {
+              "firstTimePower": 34,
+              "firstTimeCoefficient": "-16384/13446923061688913671875",
+              "atT": [
+                401,
+                402
+              ],
+              "atTAtto": [
+                401535038,
+                401535039
+              ],
+              "window": [
+                -247,
+                402
+              ],
+              "shortestPath": 34
+            },
+            "04": {
+              "firstTimePower": 42,
+              "firstTimeCoefficient": "-131072/30449646751826449808349609375",
+              "atT": [
+                -103,
+                -102
+              ],
+              "atTAtto": [
+                -102457701,
+                -102457700
+              ],
+              "window": [
+                -103,
+                1
+              ],
+              "shortestPath": 42
+            }
+          },
+          "degree": 196,
+          "visited": 26072,
+          "momentDigests": [
+            "097c6b67389417009a838e9a73e3db820baf60a7afa9129af31f652cb91c6c58",
+            "097c6b67389417009a838e9a73e3db820baf60a7afa9129af31f652cb91c6c58",
+            "4cb8cd17d01bc4eb41b02da6eda284702c03813b43bb4fb0d4eabaf3e4bed8e3"
+          ],
+          "physicalDigests": [
+            "097c6b67389417009a838e9a73e3db820baf60a7afa9129af31f652cb91c6c58",
+            "097c6b67389417009a838e9a73e3db820baf60a7afa9129af31f652cb91c6c58",
+            "4cb8cd17d01bc4eb41b02da6eda284702c03813b43bb4fb0d4eabaf3e4bed8e3"
+          ],
+          "integerJetMs": 1770.0625,
+          "modularAuditMs": 1883.2108
+        },
+        {
+          "terms": {
+            "40": {
+              "firstTimePower": 48,
+              "firstTimeCoefficient": "129089011712/1710737408258635738882798762855224609375",
+              "atT": [
+                0,
+                1
+              ],
+              "atTAtto": [
+                75729,
+                75730
+              ],
+              "window": [
+                -1,
+                1
+              ],
+              "shortestPath": 48
+            },
+            "22": {
+              "firstTimePower": 34,
+              "firstTimeCoefficient": "-16384/13446923061688913671875",
+              "atT": [
+                -287282,
+                -287281
+              ],
+              "atTAtto": [
+                -287281617208,
+                -287281617207
+              ],
+              "window": [
+                -287282,
+                1
+              ],
+              "shortestPath": 34
+            },
+            "04": {
+              "firstTimePower": 48,
+              "firstTimeCoefficient": "129089011712/1710737408258635738882798762855224609375",
+              "atT": [
+                0,
+                1
+              ],
+              "atTAtto": [
+                75729,
+                75730
+              ],
+              "window": [
+                -1,
+                1
+              ],
+              "shortestPath": 48
+            }
+          },
+          "degree": 196,
+          "visited": 25544,
+          "momentDigests": [
+            "05e4d077f9594ec4ba54335a3cfccc499a364b8eefb858bdd81ded68ae233f60",
+            "05e4d077f9594ec4ba54335a3cfccc499a364b8eefb858bdd81ded68ae233f60",
+            "9b7613af0fd9e5bd3791450c1cf7285b61ac45e95cd67b4c9189da9b6898e3fe"
+          ],
+          "physicalDigests": [
+            "05e4d077f9594ec4ba54335a3cfccc499a364b8eefb858bdd81ded68ae233f60",
+            "05e4d077f9594ec4ba54335a3cfccc499a364b8eefb858bdd81ded68ae233f60",
+            "9b7613af0fd9e5bd3791450c1cf7285b61ac45e95cd67b4c9189da9b6898e3fe"
+          ],
+          "integerJetMs": 1684.319,
+          "modularAuditMs": 1862.174
+        }
+      ],
+      "controlCaps": {
+        "singleA": [
+          608,
+          4471868528910
+        ],
+        "singleB": [
+          287284,
+          50493552272
+        ]
+      },
+      "box": {
+        "tick": 128,
+        "time": "9/4",
+        "T": "9/4",
+        "frozenGapLower": 21643034482,
+        "oldBestTimeMicros": 57726,
+        "fixedTimeMicros": {
+          "old": 57724,
+          "controlsOnly": 57724,
+          "magnitudes": 207540,
+          "signed": 213257
+        },
+        "atRadius": {
+          "gapLower": 10000004432,
+          "controls": {
+            "axisA": 9576208,
+            "axisB": 208416175,
+            "singleA": 420638288,
+            "singleB": 4750180
+          },
+          "thresholdPico": 2617546758,
+          "plusAbove": true,
+          "sufficientShots5pct": 1221832683861382268,
+          "works": true
+        },
+        "atOneTenth": {
+          "gapLower": 20907523722,
+          "controls": {
+            "axisA": 22386,
+            "axisB": 10076698,
+            "singleA": 4471869,
+            "singleB": 50523
+          },
+          "thresholdPico": 2883540756,
+          "plusAbove": true,
+          "sufficientShots5pct": 201725,
+          "works": true
+        },
+        "remainder4Pico": 5144507550541,
+        "controlPowersAndCaps": {
+          "axisA": [
+            8,
+            2238551895804
+          ],
+          "singleA": [
+            4,
+            5389983170986
+          ],
+          "axisB": [
+            4,
+            100766978841
+          ],
+          "singleB": [
+            4,
+            109339169749
+          ]
+        }
+      }
+    },
+    "square": {
+      "leaves": [
+        {
+          "terms": {
+            "40": {
+              "firstTimePower": 28,
+              "firstTimeCoefficient": "16384/435575525150390625",
+              "atT": [
+                8733747,
+                8733748
+              ],
+              "atTAtto": [
+                8733747315568,
+                8733747315569
+              ],
+              "window": [
+                -1,
+                8733748
+              ],
+              "shortestPath": 28
+            },
+            "22": {
+              "firstTimePower": 18,
+              "firstTimeCoefficient": "-4096/2259140625",
+              "atT": [
+                -38039908224,
+                -38039908223
+              ],
+              "atTAtto": [
+                -38039908223100154,
+                -38039908223100153
+              ],
+              "window": [
+                -38039908224,
+                1
+              ],
+              "shortestPath": 18
+            },
+            "04": {
+              "firstTimePower": 28,
+              "firstTimeCoefficient": "16384/435575525150390625",
+              "atT": [
+                8733747,
+                8733748
+              ],
+              "atTAtto": [
+                8733747315568,
+                8733747315569
+              ],
+              "window": [
+                -1,
+                8733748
+              ],
+              "shortestPath": 28
+            }
+          },
+          "degree": 146,
+          "visited": 1632,
+          "momentDigests": [
+            "d7d558ed9b0769dc59c3fa291e4a9d5650142b583410fbb5aa55a91755222804",
+            "d7d558ed9b0769dc59c3fa291e4a9d5650142b583410fbb5aa55a91755222804",
+            "f7465b3a43ce5f9728bdc25c9fc6d2151087d2a97dfe22a56fe785a0bc1d5f80"
+          ],
+          "physicalDigests": [
+            "d7d558ed9b0769dc59c3fa291e4a9d5650142b583410fbb5aa55a91755222804",
+            "d7d558ed9b0769dc59c3fa291e4a9d5650142b583410fbb5aa55a91755222804",
+            "f7465b3a43ce5f9728bdc25c9fc6d2151087d2a97dfe22a56fe785a0bc1d5f80"
+          ],
+          "integerJetMs": 73.9604,
+          "modularAuditMs": 32.1125
+        }
+      ],
+      "controlCaps": {
+        "singleA": [
+          38057375720,
+          4471868528910
+        ],
+        "singleB": [
+          38057375720,
+          4471868528910
+        ]
+      },
+      "box": {
+        "tick": 116,
+        "time": "261/128",
+        "T": "9/4",
+        "frozenGapLower": 1455478021896,
+        "oldBestTimeMicros": 79373,
+        "fixedTimeMicros": {
+          "old": 79373,
+          "controlsOnly": 207540,
+          "magnitudes": 207540,
+          "signed": 211820
+        },
+        "atRadius": {
+          "gapLower": 1378951190844,
+          "controls": {
+            "axisA": 9999947734,
+            "axisB": 9999947734,
+            "singleA": 480529515,
+            "singleB": 480529515
+          },
+          "thresholdPico": 911367950,
+          "plusAbove": true,
+          "sufficientShots5pct": 13,
+          "works": true
+        },
+        "atOneTenth": {
+          "gapLower": 1439930735560,
+          "controls": {
+            "axisA": 496740850,
+            "axisB": 496740850,
+            "singleA": 8277607,
+            "singleB": 8277607
+          },
+          "thresholdPico": 260099588,
+          "plusAbove": true,
+          "sufficientShots5pct": 12,
+          "works": true
+        },
+        "remainder4Pico": 4327936620419,
+        "controlPowersAndCaps": {
+          "axisA": [
+            4,
+            4967408490381
+          ],
+          "singleA": [
+            4,
+            5389983170986
+          ],
+          "axisB": [
+            4,
+            4967408490381
+          ],
+          "singleB": [
+            4,
+            5389983170986
+          ]
+        }
+      }
+    }
+  },
+  "finite": [
+    {
+      "e0": "1/8",
+      "e1": "1/8",
+      "leaf": 0,
+      "exact": {
+        "degree": 190,
+        "atTAtto": [
+          22693,
+          22694
+        ],
+        "window": [
+          -1,
+          1
+        ]
+      },
+      "spectrum": {
+        "atT": 2.2884094619257667e-14,
+        "samplePeak": 7.34836191895738e-14
+      },
+      "quarticAtto": [
+        48002,
+        48003
+      ]
+    },
+    {
+      "e0": "10377/50000",
+      "e1": "10377/50000",
+      "leaf": 0,
+      "exact": {
+        "degree": 192,
+        "atTAtto": [
+          -765700,
+          -765699
+        ],
+        "window": [
+          -1,
+          1
+        ]
+      },
+      "spectrum": {
+        "atT": -7.663597756391027e-13,
+        "samplePeak": 9.31087207334258e-13
+      },
+      "quarticAtto": [
+        364782,
+        364783
+      ]
+    },
+    {
+      "e0": "10377/50000",
+      "e1": "10377/50000",
+      "leaf": 1,
+      "exact": {
+        "degree": 192,
+        "atTAtto": [
+          -516742733,
+          -516742732
+        ],
+        "window": [
+          -517,
+          1
+        ]
+      },
+      "spectrum": {
+        "atT": -5.167431650576759e-10,
+        "samplePeak": 5.167431650576759e-10
+      },
+      "quarticAtto": [
+        -532984842,
+        -532984841
+      ]
+    },
+    {
+      "e0": "1/4",
+      "e1": "-1/8",
+      "leaf": 1,
+      "exact": {
+        "degree": 192,
+        "atTAtto": [
+          -272782162,
+          -272782161
+        ],
+        "window": [
+          -273,
+          1
+        ]
+      },
+      "spectrum": {
+        "atT": -2.727817739689442e-10,
+        "samplePeak": 2.727817739689442e-10
+      },
+      "quarticAtto": [
+        -280548140,
+        -280548139
+      ]
+    }
+  ],
+  "oldBoxSingles": {
+    "delta": "10377/50000",
+    "gridStep": "1/16",
+    "degree": 9,
+    "fieldNodePairs": 45,
+    "paramErrorPerMeanPico": 1960,
+    "nodeErrorPerMeanPico": 768,
+    "singleUpper": [
+      12086,
+      49528
+    ]
+  },
+  "largeBoxes": [
+    {
+      "delta": "1",
+      "gridStep": "1/8",
+      "degree": 9,
+      "fieldNodePairs": 91,
+      "paramErrorPerMeanPico": 2006342,
+      "nodeErrorPerMeanPico": 768,
+      "singleUpper": [
+        7462935,
+        4456434
+      ],
+      "axisUpper": [
+        3048605100,
+        3046598516
+      ],
+      "plusLower": 6401231916,
+      "minusUpper": -4056515446,
+      "separation": 10457747362,
+      "threshold": 1172358235,
+      "works": true,
+      "shots5pct": 114540624
+    },
+    {
+      "delta": "51/50",
+      "gridStep": "1/8",
+      "degree": 9,
+      "fieldNodePairs": 105,
+      "paramErrorPerMeanPico": 2006342,
+      "nodeErrorPerMeanPico": 768,
+      "singleUpper": [
+        9024573,
+        4480542
+      ],
+      "axisUpper": [
+        3049782774,
+        3046598516
+      ],
+      "plusLower": 6163857678,
+      "minusUpper": -3842360075,
+      "separation": 10006217752,
+      "threshold": 1160748802,
+      "works": true,
+      "shots5pct": 620789624777
+    },
+    {
+      "delta": "51/50",
+      "gridStep": "1/8",
+      "degree": 11,
+      "fieldNodePairs": 120,
+      "paramErrorPerMeanPico": 148487,
+      "nodeErrorPerMeanPico": 768,
+      "singleUpper": [
+        7760333,
+        1109166
+      ],
+      "axisUpper": [
+        3254699149,
+        3249664762
+      ],
+      "plusLower": 6165435523,
+      "minusUpper": -3843937919,
+      "separation": 10009373442,
+      "threshold": 1160748802,
+      "works": true,
+      "shots5pct": 273157449375
+    },
+    {
+      "delta": "2551/2500",
+      "gridStep": "1/8",
+      "degree": 11,
+      "fieldNodePairs": 120,
+      "paramErrorPerMeanPico": 148487,
+      "nodeErrorPerMeanPico": 768,
+      "singleUpper": [
+        7760333,
+        1109166
+      ],
+      "axisUpper": [
+        3254699149,
+        3249664762
+      ],
+      "plusLower": 6160681679,
+      "minusUpper": -3839546271,
+      "separation": 10000227950,
+      "threshold": 1160567704,
+      "works": true,
+      "shots5pct": 461883075165553
+    }
+  ],
+  "previousRadiusClass": {
+    "delta": "10377/50000",
+    "gridStep": "1/8",
+    "degree": 9,
+    "fieldNodePairs": 28,
+    "paramErrorPerMeanPico": 2006342,
+    "nodeErrorPerMeanPico": 768,
+    "singleUpper": [
+      3755484,
+      3865519
+    ],
+    "axisUpper": [
+      3046210324,
+      3045821686
+    ],
+    "plusLower": 13044711995,
+    "minusUpper": -7727602521,
+    "separation": 20772314516,
+    "threshold": 2658554737,
+    "works": true,
+    "shots5pct": 206821
+  },
+  "bilinearUnit": {
+    "delta": "1",
+    "gridStep": "1/8",
+    "fieldNodePairs": 45,
+    "perMeanPad": 67184640000,
+    "separationLower": -123908121980
+  },
+  "finiteShotBoxes": [
+    {
+      "budget": 1000000,
+      "delta": "771/1000",
+      "certifiedShots": 998402,
+      "separation": 14902900398,
+      "threshold": 1571307340
+    },
+    {
+      "budget": 10000000,
+      "delta": "949/1000",
+      "certifiedShots": 9866499,
+      "separation": 11559638988,
+      "threshold": 1222971382
+    }
+  ],
+  "obstruction": {
+    "delta": "20409/20000",
+    "fieldMultipliers": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "cellCount": 72,
+    "orientedSeparationUpper": [
+      9999732667,
+      1041
+    ],
+    "impossible": true
+  },
+  "cache": {
+    "uniqueNodes": 390
+  },
+  "spectralBoxAudit": {
+    "heldOut": [
+      {
+        "fields": [
+          "2551/2500",
+          "0"
+        ],
+        "jointAtT": [
+          0.00616080965,
+          -0.00669668811
+        ],
+        "controlSamplePeaks": [
+          8e-11,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "fields": [
+          "2551/2500",
+          "2551/2500"
+        ],
+        "jointAtT": [
+          0.01270029122,
+          -0.00383967424
+        ],
+        "controlSamplePeaks": [
+          1.5892e-07,
+          1.4666e-07,
+          1.3848e-07,
+          1.2775e-07
+        ]
+      },
+      {
+        "fields": [
+          "1/3",
+          "-7/8"
+        ],
+        "jointAtT": [
+          0.00836794101,
+          -0.00666064339
+        ],
+        "controlSamplePeaks": [
+          1.58e-09,
+          1.78e-08,
+          1.32e-09,
+          1.553e-08
+        ]
+      },
+      {
+        "fields": [
+          "-7/8",
+          "1/3"
+        ],
+        "jointAtT": [
+          0.00836794101,
+          -0.00666064339
+        ],
+        "controlSamplePeaks": [
+          1.58e-09,
+          1.78e-08,
+          1.32e-09,
+          1.553e-08
+        ]
+      }
+    ],
+    "obstructionSamplePeaks": [
+      0.00999934039,
+      -0.0
+    ]
+  },
+  "shotLowerBounds": [
+    {
+      "delta": "1",
+      "time": "9/4",
+      "postDriftGapUpperPico": 461159939,
+      "postDriftMeansPico": [
+        [
+          1402937421,
+          1402938049
+        ],
+        [
+          941778109,
+          941779362
+        ]
+      ],
+      "necessaryShots5pct": 12456143
+    },
+    {
+      "delta": "2551/2500",
+      "time": "9/4",
+      "postDriftGapUpperPico": 513931,
+      "postDriftMeansPico": [
+        [
+          1160799640,
+          1160819664
+        ],
+        [
+          1160305732,
+          1160345779
+        ]
+      ],
+      "necessaryShots5pct": 10029457149402
+    }
+  ]
+}

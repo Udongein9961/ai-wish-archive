@@ -1,0 +1,71 @@
+{
+  "delta": "433/500",
+  "budget": 1000000,
+  "tick": 72,
+  "rows": [
+    {
+      "h": 0,
+      "totalLogBonus": "7/50",
+      "momentPadding": "1/250000",
+      "proof": {
+        "correctRectangleMass": 4087344154,
+        "wrongRectangleMass": 191930402,
+        "denominator": 4294967296,
+        "longTailUpperPico": 26583922,
+        "boxes": 43822,
+        "lowerPico": 44660695112,
+        "upperPico": 48367613711
+      }
+    },
+    {
+      "h": 1,
+      "totalLogBonus": "17/100",
+      "momentPadding": "1/250000",
+      "proof": {
+        "correctRectangleMass": 4089536196,
+        "wrongRectangleMass": 186762792,
+        "denominator": 4294967296,
+        "longTailUpperPico": 26571473,
+        "boxes": 49174,
+        "lowerPico": 43457529599,
+        "upperPico": 47857226712
+      }
+    }
+  ],
+  "holdout": {
+    "h": 1,
+    "fields": [
+      "433/500",
+      "433/500"
+    ],
+    "bias": [
+      "1/200",
+      "1/200",
+      "0"
+    ],
+    "totalLogBonus": "3/20",
+    "proof": {
+      "correctRectangleMass": 4086480108,
+      "wrongRectangleMass": 195642360,
+      "denominator": 4294967296,
+      "longTailUpperPico": 26467653,
+      "boxes": 37770,
+      "lowerPico": 45525068952,
+      "upperPico": 48568673829
+    }
+  },
+  "positiveAt016": {
+    "correctRectangleMass": 4089819082,
+    "wrongRectangleMass": 189585778,
+    "denominator": 4294967296,
+    "longTailUpperPico": 26583922,
+    "boxes": 43610,
+    "lowerPico": 44114794797,
+    "upperPico": 47791374632
+  },
+  "optimalParity": {
+    "optimalCutForSeparatedPair": 500653,
+    "bayesLowerPico": 48360348415,
+    "separatedPairBayesUpperPico": 48360348416
+  }
+}

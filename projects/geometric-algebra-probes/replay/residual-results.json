@@ -1,0 +1,2234 @@
+{
+  "frontiers": [
+    {
+      "lengths": [
+        2,
+        2
+      ],
+      "on": "A",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        2
+      ],
+      "on": "A",
+      "rootOffset": 1,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        2
+      ],
+      "on": "B",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        2
+      ],
+      "on": "B",
+      "rootOffset": 1,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        4
+      ],
+      "on": "A",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        4
+      ],
+      "on": "A",
+      "rootOffset": 1,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        4
+      ],
+      "on": "B",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        4
+      ],
+      "on": "B",
+      "rootOffset": 1,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        4
+      ],
+      "on": "B",
+      "rootOffset": 2,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        4
+      ],
+      "on": "B",
+      "rootOffset": 2,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        2
+      ],
+      "on": "A",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        2
+      ],
+      "on": "A",
+      "rootOffset": 1,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        2
+      ],
+      "on": "A",
+      "rootOffset": 2,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        2
+      ],
+      "on": "A",
+      "rootOffset": 2,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        2
+      ],
+      "on": "B",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        2
+      ],
+      "on": "B",
+      "rootOffset": 1,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        4
+      ],
+      "on": "A",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        4
+      ],
+      "on": "A",
+      "rootOffset": 2,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        4
+      ],
+      "on": "B",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        4
+      ],
+      "on": "B",
+      "rootOffset": 2,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        6
+      ],
+      "on": "A",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          12
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          12,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        6
+      ],
+      "on": "B",
+      "rootOffset": 1,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        6
+      ],
+      "on": "B",
+      "rootOffset": 3,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        2
+      ],
+      "measured": "A",
+      "unreadLeafAttached": true,
+      "leafField": 0,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        2
+      ],
+      "measured": "A",
+      "unreadLeafAttached": true,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        4
+      ],
+      "measured": "A",
+      "unreadLeafAttached": true,
+      "leafField": 0,
+      "orders": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        4
+      ],
+      "measured": "A",
+      "unreadLeafAttached": true,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        4
+      ],
+      "measured": "A",
+      "unreadLeafAttached": true,
+      "leafField": 0,
+      "orders": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        4
+      ],
+      "measured": "A",
+      "unreadLeafAttached": true,
+      "leafField": 1,
+      "orders": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "switch": "A",
+      "residualPower": 2,
+      "through": 32,
+      "first": null
+    },
+    {
+      "switch": "A",
+      "residualPower": 4,
+      "through": 36,
+      "first": [
+        18,
+        "-64/32531625"
+      ]
+    },
+    {
+      "switch": "both",
+      "residualPower": 2,
+      "through": 32,
+      "first": [
+        14,
+        "-256/14175"
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "name": "square",
+      "arcs": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1
+          ],
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1
+          ],
+          1,
+          1,
+          0
+        ]
+      ],
+      "T": "9/4",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": 17050,
+        "local": 55202,
+        "combined": 81010
+      },
+      "exclusiveRadiusMicros": 79373,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        1455478021896,
+        1455964478608
+      ],
+      "atOneTwentieth": {
+        "tick": 116,
+        "time": "261/128",
+        "bothLower": 1446628932819,
+        "axisUpper": {
+          "A": 1451188224,
+          "B": 1451188224
+        },
+        "singleUpper": {
+          "A": 1574640000,
+          "B": 1574640000
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 73316942,
+        "midpointErrorPico": 151926,
+        "plusAbove": true,
+        "sufficientShots5pct": 12
+      },
+      "atOneThirtySecond": {
+        "tick": 116,
+        "time": "261/128",
+        "bothLower": 1452021346475,
+        "axisUpper": {
+          "A": 221433750,
+          "B": 221433750
+        },
+        "singleUpper": {
+          "A": 240270997,
+          "B": 240270997
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 73316942,
+        "midpointErrorPico": 151926,
+        "plusAbove": true,
+        "sufficientShots5pct": 12
+      },
+      "atCertifiedRadius": {
+        "tick": 116,
+        "time": "261/128",
+        "bothLower": 1432248737961,
+        "axisUpper": {
+          "A": 9999959864,
+          "B": 9999959864
+        },
+        "singleUpper": {
+          "A": 10850650895,
+          "B": 10850650895
+        },
+        "guaranteed": true,
+        "exclusive": false,
+        "midpointPico": 73316942,
+        "midpointErrorPico": 151926,
+        "plusAbove": true,
+        "sufficientShots5pct": 12
+      }
+    },
+    {
+      "name": "2+4",
+      "arcs": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1
+          ],
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          2,
+          1,
+          0
+        ]
+      ],
+      "T": "9/4",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": 17050,
+        "local": 55202,
+        "combined": 57726
+      },
+      "exclusiveRadiusMicros": 57726,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        21643034482,
+        22191752630
+      ],
+      "atOneTwentieth": {
+        "tick": 128,
+        "time": "9/4",
+        "bothLower": 12908288324,
+        "axisUpper": {
+          "A": 35422,
+          "B": 384400865
+        },
+        "singleUpper": {
+          "A": 1574640000,
+          "B": 417101634
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 2958513947,
+        "midpointErrorPico": 379826,
+        "plusAbove": true,
+        "sufficientShots5pct": 2838986
+      },
+      "atOneThirtySecond": {
+        "tick": 128,
+        "time": "9/4",
+        "bothLower": 18231024264,
+        "axisUpper": {
+          "A": 825,
+          "B": 150156588
+        },
+        "singleUpper": {
+          "A": 240270997,
+          "B": 162930326
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 2958513947,
+        "midpointErrorPico": 379826,
+        "plusAbove": true,
+        "sufficientShots5pct": 354311
+      },
+      "atCertifiedRadius": {
+        "tick": 128,
+        "time": "9/4",
+        "bothLower": 10000347813,
+        "axisUpper": {
+          "A": 111809,
+          "B": 512374229
+        },
+        "singleUpper": {
+          "A": 2797609683,
+          "B": 555961621
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 2958513947,
+        "midpointErrorPico": 379826,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      }
+    },
+    {
+      "name": "2+4-longer-window",
+      "arcs": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1
+          ],
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          2,
+          1,
+          0
+        ]
+      ],
+      "T": "3",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": 12787,
+        "local": 28472,
+        "combined": 61586
+      },
+      "exclusiveRadiusMicros": 59530,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        29755854680,
+        31634089544
+      ],
+      "atOneTwentieth": {
+        "tick": 103,
+        "time": "309/128",
+        "bothLower": 16246627268,
+        "axisUpper": {
+          "A": 353814,
+          "B": 4530064236
+        },
+        "singleUpper": {
+          "A": 4976640000,
+          "B": 4915434284
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 11556237340,
+        "midpointErrorPico": 379837,
+        "plusAbove": true,
+        "sufficientShots5pct": 615214
+      },
+      "atOneThirtySecond": {
+        "tick": 105,
+        "time": "315/128",
+        "bothLower": 24242814898,
+        "axisUpper": {
+          "A": 8238,
+          "B": 699840000
+        },
+        "singleUpper": {
+          "A": 759375000,
+          "B": 759375000
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 13992134261,
+        "midpointErrorPico": 379837,
+        "plusAbove": true,
+        "sufficientShots5pct": 118323
+      },
+      "atCertifiedRadius": {
+        "tick": 101,
+        "time": "303/128",
+        "bothLower": 10000179457,
+        "axisUpper": {
+          "A": 1874435,
+          "B": 6872715191
+        },
+        "singleUpper": {
+          "A": 11454712655,
+          "B": 7457373255
+        },
+        "guaranteed": true,
+        "exclusive": false,
+        "midpointPico": 8998137145,
+        "midpointErrorPico": 379837,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      }
+    },
+    {
+      "name": "centred-short",
+      "arcs": [
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          2,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          2,
+          1,
+          0
+        ]
+      ],
+      "T": "9/4",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": null,
+        "local": null,
+        "combined": null
+      },
+      "exclusiveRadiusMicros": null,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        382583383,
+        390537874
+      ],
+      "atOneTwentieth": {
+        "tick": 0,
+        "time": "0",
+        "bothLower": 0,
+        "axisUpper": {
+          "A": 35422,
+          "B": 35422
+        },
+        "singleUpper": {
+          "A": 417101634,
+          "B": 417101634
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 849346560000,
+        "midpointErrorPico": 607726,
+        "plusAbove": false,
+        "sufficientShots5pct": null
+      },
+      "atOneThirtySecond": {
+        "tick": 128,
+        "time": "9/4",
+        "bothLower": 83427916,
+        "axisUpper": {
+          "A": 825,
+          "B": 825
+        },
+        "singleUpper": {
+          "A": 162930326,
+          "B": 162930326
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 461767618,
+        "midpointErrorPico": 607726,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      },
+      "atCertifiedRadius": null
+    },
+    {
+      "name": "centred",
+      "arcs": [
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          2,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          2,
+          1,
+          0
+        ]
+      ],
+      "T": "4",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": 3421,
+        "local": 8318,
+        "combined": 8318
+      },
+      "exclusiveRadiusMicros": 8318,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        11272946120,
+        11408687957
+      ],
+      "atOneTwentieth": {
+        "tick": 0,
+        "time": "0",
+        "bothLower": 0,
+        "axisUpper": {
+          "A": 3534145,
+          "B": 3534145
+        },
+        "singleUpper": {
+          "A": 15728640000,
+          "B": 15728640000
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 849346560000,
+        "midpointErrorPico": 607763,
+        "plusAbove": false,
+        "sufficientShots5pct": null
+      },
+      "atOneThirtySecond": {
+        "tick": 87,
+        "time": "87/32",
+        "bothLower": 1414809629,
+        "axisUpper": {
+          "A": 82286,
+          "B": 82286
+        },
+        "singleUpper": {
+          "A": 2400000000,
+          "B": 2400000000
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 4957779168,
+        "midpointErrorPico": 607763,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      },
+      "atCertifiedRadius": {
+        "tick": 128,
+        "time": "4",
+        "bothLower": 10000073874,
+        "axisUpper": {
+          "A": 3,
+          "B": 3
+        },
+        "singleUpper": {
+          "A": 12047221,
+          "B": 12047221
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 6183990587,
+        "midpointErrorPico": 607763,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      }
+    },
+    {
+      "name": "mixed-roots",
+      "arcs": [
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          2,
+          1,
+          0
+        ]
+      ],
+      "T": "4",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": 9590,
+        "local": 22602,
+        "combined": 22867
+      },
+      "exclusiveRadiusMicros": 22867,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        24891886093,
+        25109377990
+      ],
+      "atOneTwentieth": {
+        "tick": 0,
+        "time": "0",
+        "bothLower": 0,
+        "axisUpper": {
+          "A": 3534145,
+          "B": 3534145
+        },
+        "singleUpper": {
+          "A": 15728640000,
+          "B": 15728640000
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 849346560000,
+        "midpointErrorPico": 607763,
+        "plusAbove": false,
+        "sufficientShots5pct": null
+      },
+      "atOneThirtySecond": {
+        "tick": 0,
+        "time": "0",
+        "bothLower": 0,
+        "axisUpper": {
+          "A": 82286,
+          "B": 82286
+        },
+        "singleUpper": {
+          "A": 2400000000,
+          "B": 2400000000
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 849346560000,
+        "midpointErrorPico": 607763,
+        "plusAbove": false,
+        "sufficientShots5pct": null
+      },
+      "atCertifiedRadius": {
+        "tick": 128,
+        "time": "4",
+        "bothLower": 10000002034,
+        "axisUpper": {
+          "A": 6764,
+          "B": 6764
+        },
+        "singleUpper": {
+          "A": 688094241,
+          "B": 688094241
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": -2845728150,
+        "midpointErrorPico": 607763,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      }
+    },
+    {
+      "name": "near-same-end",
+      "arcs": [
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          1,
+          1,
+          0
+        ]
+      ],
+      "T": "5",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": 7672,
+        "local": 15540,
+        "combined": 70128
+      },
+      "exclusiveRadiusMicros": 35718,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        247933048443,
+        248925217612
+      ],
+      "atOneTwentieth": {
+        "tick": 118,
+        "time": "295/64",
+        "bothLower": 124824229222,
+        "axisUpper": {
+          "A": 21065143,
+          "B": 21065143
+        },
+        "singleUpper": {
+          "A": 38400000000,
+          "B": 38400000000
+        },
+        "guaranteed": true,
+        "exclusive": false,
+        "midpointPico": 467087410,
+        "midpointErrorPico": 607782,
+        "plusAbove": true,
+        "sufficientShots5pct": 1821
+      },
+      "atOneThirtySecond": {
+        "tick": 119,
+        "time": "595/128",
+        "bothLower": 199474408928,
+        "axisUpper": {
+          "A": 490462,
+          "B": 490462
+        },
+        "singleUpper": {
+          "A": 5859375000,
+          "B": 5859375000
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 372627910,
+        "midpointErrorPico": 607782,
+        "plusAbove": true,
+        "sufficientShots5pct": 669
+      },
+      "atCertifiedRadius": {
+        "tick": 117,
+        "time": "585/128",
+        "bothLower": 10000402612,
+        "axisUpper": {
+          "A": 315453973,
+          "B": 315453973
+        },
+        "singleUpper": {
+          "A": 148599387815,
+          "B": 148599387815
+        },
+        "guaranteed": true,
+        "exclusive": false,
+        "midpointPico": 570725892,
+        "midpointErrorPico": 607782,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      }
+    },
+    {
+      "name": "near-opposite-ends",
+      "arcs": [
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          3,
+          1,
+          0
+        ]
+      ],
+      "T": "5",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": 7672,
+        "local": 15540,
+        "combined": 62853
+      },
+      "exclusiveRadiusMicros": 35718,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        247933048443,
+        248925217612
+      ],
+      "atOneTwentieth": {
+        "tick": 118,
+        "time": "295/64",
+        "bothLower": 95708547028,
+        "axisUpper": {
+          "A": 21065143,
+          "B": 21065143
+        },
+        "singleUpper": {
+          "A": 38400000000,
+          "B": 38400000000
+        },
+        "guaranteed": true,
+        "exclusive": false,
+        "midpointPico": 467087410,
+        "midpointErrorPico": 607782,
+        "plusAbove": true,
+        "sufficientShots5pct": 3268
+      },
+      "atOneThirtySecond": {
+        "tick": 119,
+        "time": "595/128",
+        "bothLower": 187862331430,
+        "axisUpper": {
+          "A": 490462,
+          "B": 490462
+        },
+        "singleUpper": {
+          "A": 5859375000,
+          "B": 5859375000
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 372627910,
+        "midpointErrorPico": 607782,
+        "plusAbove": true,
+        "sufficientShots5pct": 759
+      },
+      "atCertifiedRadius": {
+        "tick": 117,
+        "time": "585/128",
+        "bothLower": 10001022931,
+        "axisUpper": {
+          "A": 131344674,
+          "B": 131344674
+        },
+        "singleUpper": {
+          "A": 95886011357,
+          "B": 95886011357
+        },
+        "guaranteed": true,
+        "exclusive": false,
+        "midpointPico": 570725892,
+        "midpointErrorPico": 607782,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      }
+    },
+    {
+      "name": "2+6",
+      "arcs": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1
+          ],
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          3,
+          1,
+          0
+        ]
+      ],
+      "T": "6",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": 6393,
+        "local": 10186,
+        "combined": 10630
+      },
+      "exclusiveRadiusMicros": 10630,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        24099223723,
+        24954153570
+      ],
+      "atOneTwentieth": {
+        "tick": 0,
+        "time": "0",
+        "bothLower": 0,
+        "axisUpper": {
+          "A": 15810,
+          "B": 72461986420
+        },
+        "singleUpper": {
+          "A": 79626240000,
+          "B": 78626287349
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 849346560000,
+        "midpointErrorPico": 1291602,
+        "plusAbove": false,
+        "sufficientShots5pct": null
+      },
+      "atOneThirtySecond": {
+        "tick": 0,
+        "time": "0",
+        "bothLower": 0,
+        "axisUpper": {
+          "A": 57,
+          "B": 11197440000
+        },
+        "singleUpper": {
+          "A": 12150000000,
+          "B": 12150000000
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 849346560000,
+        "midpointErrorPico": 1291602,
+        "plusAbove": false,
+        "sufficientShots5pct": null
+      },
+      "atCertifiedRadius": {
+        "tick": 128,
+        "time": "6",
+        "bothLower": 10001084034,
+        "axisUpper": {
+          "A": 1,
+          "B": 149917288
+        },
+        "singleUpper": {
+          "A": 162670669,
+          "B": 162670669
+        },
+        "guaranteed": true,
+        "exclusive": true,
+        "midpointPico": 1788895986,
+        "midpointErrorPico": 1291602,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      }
+    },
+    {
+      "name": "odd-arcs",
+      "arcs": [
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          1,
+          1,
+          0
+        ]
+      ],
+      "T": "4",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": null,
+        "local": null,
+        "combined": null
+      },
+      "exclusiveRadiusMicros": null,
+      "singlePowers": [
+        2,
+        2
+      ],
+      "frozenPeak": [
+        0,
+        405297
+      ],
+      "atOneTwentieth": {
+        "tick": 0,
+        "time": "0",
+        "bothLower": 0,
+        "axisUpper": {
+          "A": 309237646,
+          "B": 309237646
+        },
+        "singleUpper": {
+          "A": 65345693007,
+          "B": 65345693007
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 849346560000,
+        "midpointErrorPico": 303874,
+        "plusAbove": false,
+        "sufficientShots5pct": null
+      },
+      "atOneThirtySecond": {
+        "tick": 0,
+        "time": "0",
+        "bothLower": 0,
+        "axisUpper": {
+          "A": 18432000,
+          "B": 18432000
+        },
+        "singleUpper": {
+          "A": 25525661332,
+          "B": 25525661332
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 849346560000,
+        "midpointErrorPico": 303874,
+        "plusAbove": false,
+        "sufficientShots5pct": null
+      },
+      "atCertifiedRadius": null
+    },
+    {
+      "name": "dynamic-leaves",
+      "arcs": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1
+          ],
+          1,
+          1,
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          2,
+          1,
+          -1
+        ]
+      ],
+      "T": "9/4",
+      "ticks": 128,
+      "radiusMicros": {
+        "globalBound": null,
+        "local": null,
+        "combined": null
+      },
+      "exclusiveRadiusMicros": null,
+      "singlePowers": [
+        4,
+        4
+      ],
+      "frozenPeak": [
+        9139596849,
+        9361152915
+      ],
+      "atOneTwentieth": {
+        "tick": 126,
+        "time": "567/256",
+        "bothLower": 1177464938,
+        "axisUpper": {
+          "A": 35422,
+          "B": 361166057
+        },
+        "singleUpper": {
+          "A": 1574640000,
+          "B": 391890253
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 51570562421,
+        "midpointErrorPico": 759652,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      },
+      "atOneThirtySecond": {
+        "tick": 128,
+        "time": "9/4",
+        "bothLower": 6003553670,
+        "axisUpper": {
+          "A": 825,
+          "B": 141080491
+        },
+        "singleUpper": {
+          "A": 240270997,
+          "B": 153082130
+        },
+        "guaranteed": false,
+        "exclusive": false,
+        "midpointPico": 55706753464,
+        "midpointErrorPico": 759652,
+        "plusAbove": true,
+        "sufficientShots5pct": null
+      },
+      "atCertifiedRadius": null
+    }
+  ],
+  "audits": {
+    "spectrum": [
+      {
+        "lengths": [
+          2,
+          2
+        ],
+        "leafFields": [
+          0,
+          0
+        ],
+        "switch": "both",
+        "fields": [
+          "1/20",
+          "-1/20"
+        ],
+        "T": "9/4",
+        "spectralPoints": 51,
+        "sampledPeak": 1.4278738256179762
+      },
+      {
+        "lengths": [
+          2,
+          2
+        ],
+        "leafFields": [
+          0,
+          0
+        ],
+        "switch": "A",
+        "fields": [
+          "1/20",
+          "-1/20"
+        ],
+        "T": "9/4",
+        "spectralPoints": 17,
+        "sampledPeak": 2.0899646440215292e-07
+      },
+      {
+        "lengths": [
+          2,
+          2
+        ],
+        "leafFields": [
+          0,
+          0
+        ],
+        "switch": "B",
+        "fields": [
+          "1/20",
+          "-1/20"
+        ],
+        "T": "9/4",
+        "spectralPoints": 17,
+        "sampledPeak": 2.0899646176185341e-07
+      },
+      {
+        "lengths": [
+          2,
+          4
+        ],
+        "leafFields": [
+          0,
+          0
+        ],
+        "switch": "both",
+        "fields": [
+          "1/20",
+          "-1/20"
+        ],
+        "T": "9/4",
+        "spectralPoints": 51,
+        "sampledPeak": 0.021590657469055224
+      },
+      {
+        "lengths": [
+          2,
+          4
+        ],
+        "leafFields": [
+          0,
+          0
+        ],
+        "switch": "A",
+        "fields": [
+          "1/20",
+          "-1/20"
+        ],
+        "T": "9/4",
+        "spectralPoints": 17,
+        "sampledPeak": 4.538014763966203e-16
+      },
+      {
+        "lengths": [
+          2,
+          4
+        ],
+        "leafFields": [
+          0,
+          0
+        ],
+        "switch": "B",
+        "fields": [
+          "1/20",
+          "-1/20"
+        ],
+        "T": "9/4",
+        "spectralPoints": 17,
+        "sampledPeak": 1.5651141438866033e-12
+      },
+      {
+        "lengths": [
+          2,
+          4
+        ],
+        "leafFields": [
+          1,
+          -1
+        ],
+        "switch": "both",
+        "fields": [
+          "1/16",
+          "-1/16"
+        ],
+        "T": "9/4",
+        "spectralPoints": 51,
+        "sampledPeak": 0.009109901719600478
+      },
+      {
+        "lengths": [
+          2,
+          4
+        ],
+        "leafFields": [
+          1,
+          -1
+        ],
+        "switch": "A",
+        "fields": [
+          "1/16",
+          "-1/16"
+        ],
+        "T": "9/4",
+        "spectralPoints": 17,
+        "sampledPeak": 5.009496817365288e-16
+      },
+      {
+        "lengths": [
+          2,
+          4
+        ],
+        "leafFields": [
+          1,
+          -1
+        ],
+        "switch": "B",
+        "fields": [
+          "1/16",
+          "-1/16"
+        ],
+        "T": "9/4",
+        "spectralPoints": 17,
+        "sampledPeak": 9.937987124430947e-13
+      },
+      {
+        "lengths": [
+          4,
+          4
+        ],
+        "leafFields": [
+          0,
+          0
+        ],
+        "switch": "both",
+        "fields": [
+          "1/16",
+          "-1/16"
+        ],
+        "T": "5",
+        "spectralPoints": 51,
+        "sampledPeak": 0.2448206478455196
+      },
+      {
+        "lengths": [
+          4,
+          4
+        ],
+        "leafFields": [
+          0,
+          0
+        ],
+        "switch": "A",
+        "fields": [
+          "1/16",
+          "-1/16"
+        ],
+        "T": "5",
+        "spectralPoints": 17,
+        "sampledPeak": 1.5012798940006177e-13
+      },
+      {
+        "lengths": [
+          4,
+          4
+        ],
+        "leafFields": [
+          0,
+          0
+        ],
+        "switch": "B",
+        "fields": [
+          "1/16",
+          "-1/16"
+        ],
+        "T": "5",
+        "spectralPoints": 17,
+        "sampledPeak": 1.497102857683785e-13
+      }
+    ],
+    "reflection": [
+      {
+        "offsets": [
+          1,
+          1
+        ],
+        "bothInterval": [
+          40780638356,
+          49681437240
+        ]
+      },
+      {
+        "offsets": [
+          1,
+          3
+        ],
+        "bothInterval": [
+          515407195,
+          9314580949
+        ]
+      }
+    ],
+    "squareSingleAtUnitFields": [
+      18784010316,
+      18784227378
+    ]
+  },
+  "arcAudit": [
+    {
+      "length": 2,
+      "root": 1,
+      "bridge": "1",
+      "leaf": "0",
+      "samples": 260,
+      "normTests": 1536,
+      "maxCorrelationDifference": 1.9714647803148466e-08,
+      "certificateErrorPico": 89423
+    },
+    {
+      "length": 4,
+      "root": 1,
+      "bridge": "1",
+      "leaf": "0",
+      "samples": 260,
+      "normTests": 1536,
+      "maxCorrelationDifference": 1.2197205190300764e-08,
+      "certificateErrorPico": 357700
+    },
+    {
+      "length": 4,
+      "root": 2,
+      "bridge": "-1/2",
+      "leaf": "1/2",
+      "samples": 260,
+      "normTests": 1536,
+      "maxCorrelationDifference": 1.175335895275964e-08,
+      "certificateErrorPico": 715399
+    }
+  ],
+  "squareBox": {
+    "eps": "1/4",
+    "subdivisions": 8,
+    "fullModelSolves": 243,
+    "pad": 8398080000,
+    "time": "261/128",
+    "bothLower": 1356049019590,
+    "axisUpper": 8835357943,
+    "singleUpper": 9593514256
+  },
+  "sixBox": {
+    "eps": "1/20",
+    "subdivisions": 2,
+    "fullModelSolves": 27,
+    "pad": 5374771200,
+    "time": "9/4",
+    "bothLower": 15593688385,
+    "axisUpper": 6622973462,
+    "singleUpper": 7186113373
+  },
+  "timing": {
+    "ns": {
+      "arcOnly": [
+        98534200,
+        96511700,
+        96667800,
+        100341000,
+        96867900,
+        96861200
+      ],
+      "fullBox": [
+        2830520900,
+        2782611300,
+        2742123100,
+        2829198900,
+        2758595900,
+        2755068500
+      ],
+      "fullWithAxisTheorem": [
+        1012249200,
+        1013579000,
+        991404800,
+        1006045600,
+        983938500,
+        998205600
+      ]
+    },
+    "medianMs": {
+      "arcOnly": 96.86455,
+      "fullBox": 2770.6036,
+      "fullWithAxisTheorem": 1002.1256
+    }
+  }
+}

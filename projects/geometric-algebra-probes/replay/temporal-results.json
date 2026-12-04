@@ -1,0 +1,1159 @@
+{
+  "witness": {
+    "delta": "20409/20000",
+    "degree": 208,
+    "subintervals": 128,
+    "fields": [
+      [
+        "delta",
+        "0"
+      ],
+      [
+        "delta",
+        "delta"
+      ]
+    ],
+    "supPico": [
+      9999340390,
+      9999340391
+    ],
+    "slopePico": [
+      15322001947,
+      15333644487
+    ],
+    "atTPico": [
+      9999340390,
+      9999340391
+    ],
+    "rates": [
+      {
+        "rate": "0",
+        "excessPico": [
+          10073113077,
+          10073217664
+        ],
+        "impossible": false,
+        "necessaryShots": 28205
+      },
+      {
+        "rate": "1/1000",
+        "excessPico": [
+          7366548078,
+          7366575404
+        ],
+        "impossible": false,
+        "necessaryShots": 52739
+      },
+      {
+        "rate": "1/250",
+        "excessPico": [
+          1581153451,
+          1581803613
+        ],
+        "impossible": false,
+        "necessaryShots": 1143810
+      },
+      {
+        "rate": "3/500",
+        "excessPico": [
+          464847383,
+          467496015
+        ],
+        "impossible": false,
+        "necessaryShots": 13094922
+      },
+      {
+        "rate": "3/400",
+        "excessPico": [
+          13852710,
+          14482449
+        ],
+        "impossible": false,
+        "necessaryShots": 13645036832
+      },
+      {
+        "rate": "383/50000",
+        "excessPico": [
+          51375,
+          118850
+        ],
+        "impossible": false,
+        "necessaryShots": 202609757042022
+      },
+      {
+        "rate": "7667/1000000",
+        "excessPico": [
+          0,
+          1
+        ],
+        "impossible": true,
+        "necessaryShots": null
+      }
+    ]
+  },
+  "spectralAudit": {
+    "times": 1025,
+    "sampledSup": 0.009999340390281266,
+    "sampledSlope": 0.015333454624089887,
+    "midpointResidual": 8.673617379884035e-19
+  },
+  "schedules": [
+    {
+      "delta": "20409/20000",
+      "rate": "0",
+      "screen": {
+        "budget": [
+          72,
+          0
+        ],
+        "gap": [
+          72,
+          25
+        ],
+        "reference": [
+          72,
+          0
+        ],
+        "passingPairs": 758,
+        "allPairs": 2628
+      },
+      "policies": {
+        "budget": {
+          "delta": "20409/20000",
+          "late": "9/4",
+          "early": "0",
+          "rate": "0",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -843186474424,
+                -835566146710
+              ],
+              [
+                -857209946151,
+                -853185555154
+              ]
+            ],
+            "radiusPico": 129830,
+            "paramPadPico": 126117,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -848186014789,
+          "plusAbove": true,
+          "postDriftSeparationPico": 9999080730,
+          "singleModelDrift": "0",
+          "shots": 568581,
+          "lateShots": 373131,
+          "earlyShots": 195450,
+          "bound": "Bernstein",
+          "equalHoeffdingShots": 960178
+        },
+        "gap": {
+          "delta": "20409/20000",
+          "late": "9/4",
+          "early": "25/32",
+          "rate": "0",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -19595924051,
+                -11905375802
+              ],
+              [
+                -33549174938,
+                -29668215202
+              ]
+            ],
+            "radiusPico": 129830,
+            "paramPadPico": 126117,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -24632069626,
+          "plusAbove": true,
+          "postDriftSeparationPico": 10072291150,
+          "singleModelDrift": "0",
+          "shots": 946270,
+          "lateShots": 473135,
+          "earlyShots": 473135,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 946270
+        },
+        "reference": {
+          "delta": "20409/20000",
+          "late": "9/4",
+          "early": "0",
+          "rate": "0",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -843186474424,
+                -835566146710
+              ],
+              [
+                -857209946151,
+                -853185555154
+              ]
+            ],
+            "radiusPico": 129830,
+            "paramPadPico": 126117,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -848186014789,
+          "plusAbove": true,
+          "postDriftSeparationPico": 9999080730,
+          "singleModelDrift": "0",
+          "shots": 568581,
+          "lateShots": 373131,
+          "earlyShots": 195450,
+          "bound": "Bernstein",
+          "equalHoeffdingShots": 960178
+        }
+      }
+    },
+    {
+      "delta": "20409/20000",
+      "rate": "1/1000",
+      "screen": {
+        "budget": [
+          72,
+          31
+        ],
+        "gap": [
+          72,
+          31
+        ],
+        "reference": [
+          72,
+          0
+        ],
+        "passingPairs": 622,
+        "allPairs": 2628
+      },
+      "policies": {
+        "budget": {
+          "delta": "20409/20000",
+          "late": "9/4",
+          "early": "31/32",
+          "rate": "1/1000",
+          "gapCertificate": {
+            "classPico": [
+              [
+                4618187262,
+                12175334847
+              ],
+              [
+                -9468432527,
+                -5310504565
+              ]
+            ],
+            "radiusPico": 129835,
+            "paramPadPico": 126122,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -346158652,
+          "plusAbove": true,
+          "postDriftSeparationPico": 7366191826,
+          "singleModelDrift": "41/32000",
+          "shots": 1769234,
+          "lateShots": 884617,
+          "earlyShots": 884617,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 1769234
+        },
+        "gap": {
+          "delta": "20409/20000",
+          "late": "9/4",
+          "early": "31/32",
+          "rate": "1/1000",
+          "gapCertificate": {
+            "classPico": [
+              [
+                4618187262,
+                12175334847
+              ],
+              [
+                -9468432527,
+                -5310504565
+              ]
+            ],
+            "radiusPico": 129835,
+            "paramPadPico": 126122,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -346158652,
+          "plusAbove": true,
+          "postDriftSeparationPico": 7366191826,
+          "singleModelDrift": "41/32000",
+          "shots": 1769234,
+          "lateShots": 884617,
+          "earlyShots": 884617,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 1769234
+        },
+        "reference": {
+          "delta": "20409/20000",
+          "late": "9/4",
+          "early": "0",
+          "rate": "1/1000",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -843186474424,
+                -835566146710
+              ],
+              [
+                -857209946151,
+                -853185555154
+              ]
+            ],
+            "radiusPico": 129830,
+            "paramPadPico": 126117,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -848186014789,
+          "plusAbove": true,
+          "postDriftSeparationPico": 5499080730,
+          "singleModelDrift": "9/4000",
+          "shots": 1876422,
+          "lateShots": 1231402,
+          "earlyShots": 645020,
+          "bound": "Bernstein",
+          "equalHoeffdingShots": 3174616
+        }
+      }
+    },
+    {
+      "delta": "20409/20000",
+      "rate": "1/250",
+      "screen": {
+        "budget": [
+          72,
+          61
+        ],
+        "gap": [
+          72,
+          61
+        ],
+        "reference": [
+          0,
+          0
+        ],
+        "passingPairs": 193,
+        "allPairs": 2628
+      },
+      "policies": {
+        "budget": {
+          "delta": "20409/20000",
+          "late": "9/4",
+          "early": "61/32",
+          "rate": "1/250",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -5202117535,
+                5109850928
+              ],
+              [
+                -14933941909,
+                -9533209312
+              ]
+            ],
+            "radiusPico": 133771,
+            "paramPadPico": 130058,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -7367663424,
+          "plusAbove": true,
+          "postDriftSeparationPico": 1581091776,
+          "singleModelDrift": "11/8000",
+          "shots": 38402286,
+          "lateShots": 19201143,
+          "earlyShots": 19201143,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 38402286
+        },
+        "gap": {
+          "delta": "20409/20000",
+          "late": "9/4",
+          "early": "61/32",
+          "rate": "1/250",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -5202117535,
+                5109850928
+              ],
+              [
+                -14933941909,
+                -9533209312
+              ]
+            ],
+            "radiusPico": 133771,
+            "paramPadPico": 130058,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -7367663424,
+          "plusAbove": true,
+          "postDriftSeparationPico": 1581091776,
+          "singleModelDrift": "11/8000",
+          "shots": 38402286,
+          "lateShots": 19201143,
+          "earlyShots": 19201143,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 38402286
+        },
+        "reference": null
+      }
+    },
+    {
+      "delta": "20409/20000",
+      "rate": "3/500",
+      "screen": {
+        "budget": [
+          71,
+          64
+        ],
+        "gap": [
+          71,
+          64
+        ],
+        "reference": [
+          0,
+          0
+        ],
+        "passingPairs": 56,
+        "allPairs": 2628
+      },
+      "policies": {
+        "budget": {
+          "delta": "20409/20000",
+          "late": "71/32",
+          "early": "2",
+          "rate": "3/500",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -1087061375,
+                6696422803
+              ],
+              [
+                -7780983268,
+                -4175654327
+              ]
+            ],
+            "radiusPico": 73690,
+            "paramPadPico": 69977,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -2631357851,
+          "plusAbove": true,
+          "postDriftSeparationPico": 463592952,
+          "singleModelDrift": "21/16000",
+          "shots": 446681108,
+          "lateShots": 223340554,
+          "earlyShots": 223340554,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 446681108
+        },
+        "gap": {
+          "delta": "20409/20000",
+          "late": "71/32",
+          "early": "2",
+          "rate": "3/500",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -1087061375,
+                6696422803
+              ],
+              [
+                -7780983268,
+                -4175654327
+              ]
+            ],
+            "radiusPico": 73690,
+            "paramPadPico": 69977,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -2631357851,
+          "plusAbove": true,
+          "postDriftSeparationPico": 463592952,
+          "singleModelDrift": "21/16000",
+          "shots": 446681108,
+          "lateShots": 223340554,
+          "earlyShots": 223340554,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 446681108
+        },
+        "reference": null
+      }
+    },
+    {
+      "delta": "20409/20000",
+      "rate": "3/400",
+      "screen": {
+        "budget": [
+          69,
+          67
+        ],
+        "gap": [
+          69,
+          67
+        ],
+        "reference": [
+          0,
+          0
+        ],
+        "passingPairs": 5,
+        "allPairs": 2628
+      },
+      "policies": {
+        "budget": {
+          "delta": "20409/20000",
+          "late": "69/32",
+          "early": "67/32",
+          "rate": "3/400",
+          "gapCertificate": {
+            "classPico": [
+              [
+                30739395,
+                2456674389
+              ],
+              [
+                -1966987633,
+                -918913504
+              ]
+            ],
+            "radiusPico": 17904,
+            "paramPadPico": 14190,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -444087054,
+          "plusAbove": true,
+          "postDriftSeparationPico": 12152898,
+          "singleModelDrift": "3/6400",
+          "shots": 649997262098,
+          "lateShots": 324998631049,
+          "earlyShots": 324998631049,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 649997262098
+        },
+        "gap": {
+          "delta": "20409/20000",
+          "late": "69/32",
+          "early": "67/32",
+          "rate": "3/400",
+          "gapCertificate": {
+            "classPico": [
+              [
+                30739395,
+                2456674389
+              ],
+              [
+                -1966987633,
+                -918913504
+              ]
+            ],
+            "radiusPico": 17904,
+            "paramPadPico": 14190,
+            "fieldPairs": 120,
+            "degree": 11
+          },
+          "thresholdPico": -444087054,
+          "plusAbove": true,
+          "postDriftSeparationPico": 12152898,
+          "singleModelDrift": "3/6400",
+          "shots": 649997262098,
+          "lateShots": 324998631049,
+          "earlyShots": 324998631049,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 649997262098
+        },
+        "reference": null
+      }
+    },
+    {
+      "delta": "3/2",
+      "rate": "0",
+      "screen": {
+        "budget": [
+          68,
+          0
+        ],
+        "gap": [
+          68,
+          1
+        ],
+        "reference": [
+          68,
+          0
+        ],
+        "passingPairs": 247,
+        "allPairs": 2628
+      },
+      "policies": {
+        "budget": {
+          "delta": "3/2",
+          "late": "17/8",
+          "early": "0",
+          "rate": "0",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -846130531549,
+                -836784697541
+              ],
+              [
+                -857260996070,
+                -851020964870
+              ]
+            ],
+            "radiusPico": 67231,
+            "paramPadPico": 63517,
+            "fieldPairs": 171,
+            "degree": 11
+          },
+          "thresholdPico": -848575748210,
+          "plusAbove": true,
+          "postDriftSeparationPico": 4890433320,
+          "singleModelDrift": "0",
+          "shots": 2371960,
+          "lateShots": 1556599,
+          "earlyShots": 815361,
+          "bound": "Bernstein",
+          "equalHoeffdingShots": 4013994
+        },
+        "gap": {
+          "delta": "3/2",
+          "late": "17/8",
+          "early": "1/32",
+          "rate": "0",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -842818166490,
+                -833472332482
+              ],
+              [
+                -853948631011,
+                -847708599810
+              ]
+            ],
+            "radiusPico": 67231,
+            "paramPadPico": 63517,
+            "fieldPairs": 171,
+            "degree": 11
+          },
+          "thresholdPico": -845263383150,
+          "plusAbove": true,
+          "postDriftSeparationPico": 4890433320,
+          "singleModelDrift": "0",
+          "shots": 2388201,
+          "lateShots": 1529941,
+          "earlyShots": 858260,
+          "bound": "Bernstein",
+          "equalHoeffdingShots": 4013994
+        },
+        "reference": {
+          "delta": "3/2",
+          "late": "17/8",
+          "early": "0",
+          "rate": "0",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -846130531549,
+                -836784697541
+              ],
+              [
+                -857260996070,
+                -851020964870
+              ]
+            ],
+            "radiusPico": 67231,
+            "paramPadPico": 63517,
+            "fieldPairs": 171,
+            "degree": 11
+          },
+          "thresholdPico": -848575748210,
+          "plusAbove": true,
+          "postDriftSeparationPico": 4890433320,
+          "singleModelDrift": "0",
+          "shots": 2371960,
+          "lateShots": 1556599,
+          "earlyShots": 815361,
+          "bound": "Bernstein",
+          "equalHoeffdingShots": 4013994
+        }
+      }
+    },
+    {
+      "delta": "3/2",
+      "rate": "1/1000",
+      "screen": {
+        "budget": [
+          68,
+          32
+        ],
+        "gap": [
+          68,
+          32
+        ],
+        "reference": [
+          68,
+          0
+        ],
+        "passingPairs": 125,
+        "allPairs": 2628
+      },
+      "policies": {
+        "budget": {
+          "delta": "3/2",
+          "late": "17/8",
+          "early": "1",
+          "rate": "1/1000",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -1012044227,
+                8666435627
+              ],
+              [
+                -12406541516,
+                -5902429688
+              ]
+            ],
+            "radiusPico": 67238,
+            "paramPadPico": 63525,
+            "fieldPairs": 171,
+            "degree": 11
+          },
+          "thresholdPico": -3457236958,
+          "plusAbove": true,
+          "postDriftSeparationPico": 2640385460,
+          "singleModelDrift": "9/8000",
+          "shots": 13770084,
+          "lateShots": 6885042,
+          "earlyShots": 6885042,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 13770084
+        },
+        "gap": {
+          "delta": "3/2",
+          "late": "17/8",
+          "early": "1",
+          "rate": "1/1000",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -1012044227,
+                8666435627
+              ],
+              [
+                -12406541516,
+                -5902429688
+              ]
+            ],
+            "radiusPico": 67238,
+            "paramPadPico": 63525,
+            "fieldPairs": 171,
+            "degree": 11
+          },
+          "thresholdPico": -3457236958,
+          "plusAbove": true,
+          "postDriftSeparationPico": 2640385460,
+          "singleModelDrift": "9/8000",
+          "shots": 13770084,
+          "lateShots": 6885042,
+          "earlyShots": 6885042,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 13770084
+        },
+        "reference": {
+          "delta": "3/2",
+          "late": "17/8",
+          "early": "0",
+          "rate": "1/1000",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -846130531549,
+                -836784697541
+              ],
+              [
+                -857260996070,
+                -851020964870
+              ]
+            ],
+            "radiusPico": 67231,
+            "paramPadPico": 63517,
+            "fieldPairs": 171,
+            "degree": 11
+          },
+          "thresholdPico": -848575748210,
+          "plusAbove": true,
+          "postDriftSeparationPico": 640433320,
+          "singleModelDrift": "17/8000",
+          "shots": 138068980,
+          "lateShots": 90607768,
+          "earlyShots": 47461212,
+          "bound": "Bernstein",
+          "equalHoeffdingShots": 234057950
+        }
+      }
+    },
+    {
+      "delta": "3/2",
+      "rate": "1/500",
+      "screen": {
+        "budget": [
+          68,
+          33
+        ],
+        "gap": [
+          68,
+          33
+        ],
+        "reference": [
+          0,
+          0
+        ],
+        "passingPairs": 14,
+        "allPairs": 2628
+      },
+      "policies": {
+        "budget": {
+          "delta": "3/2",
+          "late": "17/8",
+          "early": "33/32",
+          "rate": "1/500",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -4806904989,
+                5095365519
+              ],
+              [
+                -16364970177,
+                -9618638513
+              ]
+            ],
+            "radiusPico": 67241,
+            "paramPadPico": 63528,
+            "fieldPairs": 171,
+            "degree": 11
+          },
+          "thresholdPico": -7212771751,
+          "plusAbove": true,
+          "postDriftSeparationPico": 436733524,
+          "singleModelDrift": "7/3200",
+          "shots": 503313030,
+          "lateShots": 251656515,
+          "earlyShots": 251656515,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 503313030
+        },
+        "gap": {
+          "delta": "3/2",
+          "late": "17/8",
+          "early": "33/32",
+          "rate": "1/500",
+          "gapCertificate": {
+            "classPico": [
+              [
+                -4806904989,
+                5095365519
+              ],
+              [
+                -16364970177,
+                -9618638513
+              ]
+            ],
+            "radiusPico": 67241,
+            "paramPadPico": 63528,
+            "fieldPairs": 171,
+            "degree": 11
+          },
+          "thresholdPico": -7212771751,
+          "plusAbove": true,
+          "postDriftSeparationPico": 436733524,
+          "singleModelDrift": "7/3200",
+          "shots": 503313030,
+          "lateShots": 251656515,
+          "earlyShots": 251656515,
+          "bound": "Hoeffding",
+          "equalHoeffdingShots": 503313030
+        },
+        "reference": null
+      }
+    }
+  ],
+  "fieldGridSubdivisions": 16,
+  "refined": [
+    {
+      "policy": {
+        "delta": "20409/20000",
+        "late": "271/128",
+        "early": "135/64",
+        "rate": "383/50000",
+        "gapCertificate": {
+          "classPico": [
+            [
+              -17989169,
+              272751440
+            ],
+            [
+              -265393009,
+              -137752747
+            ]
+          ],
+          "radiusPico": 2835,
+          "paramPadPico": 95,
+          "fieldPairs": 136,
+          "degree": 13
+        },
+        "thresholdPico": -77870958,
+        "plusAbove": true,
+        "postDriftSeparationPico": 76078,
+        "singleModelDrift": "383/6400000",
+        "shots": 16586435303180940,
+        "lateShots": 8293217651590470,
+        "earlyShots": 8293217651590470,
+        "bound": "Hoeffding",
+        "equalHoeffdingShots": 16586435303180940
+      },
+      "sufficientRateExclusive": "59881789/7812500000"
+    },
+    {
+      "policy": {
+        "delta": "20409/20000",
+        "late": "271/128",
+        "early": "541/256",
+        "rate": "383/50000",
+        "gapCertificate": {
+          "classPico": [
+            [
+              -7042154,
+              139462034
+            ],
+            [
+              -131012067,
+              -66932937
+            ]
+          ],
+          "radiusPico": 2108,
+          "paramPadPico": 48,
+          "fieldPairs": 136,
+          "degree": 13
+        },
+        "thresholdPico": -36987546,
+        "plusAbove": true,
+        "postDriftSeparationPico": 47032,
+        "singleModelDrift": "383/12800000",
+        "shots": 43399461285380362,
+        "lateShots": 21699730642690181,
+        "earlyShots": 21699730642690181,
+        "bound": "Hoeffding",
+        "equalHoeffdingShots": 43399461285380362
+      },
+      "sufficientRateExclusive": "29945391/3906250000"
+    },
+    {
+      "policy": {
+        "delta": "20409/20000",
+        "late": "1085/512",
+        "early": "1081/512",
+        "rate": "383/50000",
+        "gapCertificate": {
+          "classPico": [
+            [
+              -14095829,
+              278901137
+            ],
+            [
+              -262028426,
+              -133870979
+            ]
+          ],
+          "radiusPico": 2721,
+          "paramPadPico": 96,
+          "fieldPairs": 136,
+          "degree": 13
+        },
+        "thresholdPico": -73983404,
+        "plusAbove": true,
+        "postDriftSeparationPico": 87650,
+        "singleModelDrift": "383/6400000",
+        "shots": 12495895716543624,
+        "lateShots": 6247947858271812,
+        "earlyShots": 6247947858271812,
+        "bound": "Hoeffding",
+        "equalHoeffdingShots": 12495895716543624
+      },
+      "sufficientRateExclusive": "2395503/312500000"
+    },
+    {
+      "policy": {
+        "delta": "20409/20000",
+        "late": "2169/1024",
+        "early": "2163/1024",
+        "rate": "383/50000",
+        "gapCertificate": {
+          "classPico": [
+            [
+              -10566559,
+              209185612
+            ],
+            [
+              -196519170,
+              -100401273
+            ]
+          ],
+          "radiusPico": 2423,
+          "paramPadPico": 72,
+          "fieldPairs": 136,
+          "degree": 13
+        },
+        "thresholdPico": -55483916,
+        "plusAbove": true,
+        "postDriftSeparationPico": 69089,
+        "singleModelDrift": "1149/25600000",
+        "shots": 20111914756664956,
+        "lateShots": 10055957378332478,
+        "earlyShots": 10055957378332478,
+        "bound": "Hoeffding",
+        "equalHoeffdingShots": 20111914756664956
+      },
+      "sufficientRateExclusive": "44917357/5859375000"
+    }
+  ],
+  "criticalRate": [
+    "29945391/3906250000",
+    "15333644487/2000000000000"
+  ],
+  "controlCertificate": {
+    "delta": "3/2",
+    "gridStep": "1/8",
+    "degree": 11,
+    "fieldNodePairs": 171,
+    "paramErrorPerMeanPico": 148487,
+    "nodeErrorPerMeanPico": 768,
+    "singleUpper": [
+      11996180,
+      1109166
+    ],
+    "axisUpper": [
+      3258524598,
+      3249664762
+    ],
+    "plusLower": 641987984,
+    "minusUpper": 5227514865,
+    "separation": -4585526882,
+    "threshold": 2934751424,
+    "works": false,
+    "shots5pct": null
+  },
+  "binomial": [
+    {
+      "seed": 20261203,
+      "replicatesPerHypothesis": 32768,
+      "fields": [
+        [
+          "20409/20000",
+          "0"
+        ],
+        [
+          "20409/20000",
+          "20409/20000"
+        ]
+      ],
+      "trials": [
+        {
+          "total": 1000000,
+          "lateShots": 656250,
+          "earlyShots": 343750,
+          "errors": [
+            22,
+            19
+          ]
+        },
+        {
+          "total": 568581,
+          "lateShots": 373131,
+          "earlyShots": 195450,
+          "errors": [
+            221,
+            246
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261204,
+      "replicatesPerHypothesis": 32768,
+      "fields": [
+        [
+          "3/2",
+          "0"
+        ],
+        [
+          "3/2",
+          "0"
+        ]
+      ],
+      "trials": [
+        {
+          "total": 1000000,
+          "lateShots": 500000,
+          "earlyShots": 500000,
+          "errors": [
+            8358,
+            8380
+          ]
+        },
+        {
+          "total": 13770084,
+          "lateShots": 6885042,
+          "earlyShots": 6885042,
+          "errors": [
+            190,
+            238
+          ]
+        }
+      ]
+    }
+  ],
+  "changingFields": {
+    "times": [
+      "135/64",
+      "271/128"
+    ],
+    "trueModel": "plus",
+    "earlyFields": [
+      "delta",
+      "delta"
+    ],
+    "lateFields": [
+      "delta",
+      "0"
+    ],
+    "delta": "20409/20000",
+    "zeroBiasScorePico": [
+      -3064849667,
+      -3063646825
+    ],
+    "thresholdPico": -77870958
+  },
+  "holdoutClassChecks": 48
+}

@@ -1,0 +1,199 @@
+{
+  "rules": [
+    "old",
+    "guarded"
+  ],
+  "drift": "111/12500",
+  "cases": [
+    {
+      "source": 0,
+      "coordinates": "fields",
+      "rectangle": [
+        [
+          "43417/50000",
+          "17367/20000"
+        ],
+        [
+          "0",
+          "1/500"
+        ]
+      ],
+      "sign": 0,
+      "upperPico": [
+        49981258931,
+        49983066666
+      ]
+    },
+    {
+      "source": 0,
+      "coordinates": "fields",
+      "rectangle": [
+        [
+          "43417/50000",
+          "17367/20000"
+        ],
+        [
+          "0",
+          "1/250"
+        ]
+      ],
+      "sign": 0,
+      "upperPico": [
+        50024482669,
+        50026291185
+      ]
+    },
+    {
+      "source": 0,
+      "coordinates": "fields",
+      "rectangle": [
+        [
+          "43417/50000",
+          "17367/20000"
+        ],
+        [
+          "0",
+          "1/125"
+        ]
+      ],
+      "sign": 0,
+      "upperPico": [
+        50373411984,
+        50375226796
+      ]
+    },
+    {
+      "source": 1,
+      "coordinates": "mean_half_difference",
+      "rectangle": [
+        [
+          "213649/250000",
+          "213651/250000"
+        ],
+        [
+          "0",
+          "1/2000"
+        ]
+      ],
+      "sign": 1,
+      "upperPico": [
+        49990801087,
+        49949479288
+      ]
+    },
+    {
+      "source": 1,
+      "coordinates": "mean_half_difference",
+      "rectangle": [
+        [
+          "213649/250000",
+          "213651/250000"
+        ],
+        [
+          "0",
+          "1/1000"
+        ]
+      ],
+      "sign": 1,
+      "upperPico": [
+        49992995127,
+        50012487567
+      ]
+    },
+    {
+      "source": 1,
+      "coordinates": "mean_half_difference",
+      "rectangle": [
+        [
+          "213649/250000",
+          "213651/250000"
+        ],
+        [
+          "0",
+          "1/500"
+        ]
+      ],
+      "sign": 1,
+      "upperPico": [
+        50002361645,
+        50312018619
+      ]
+    },
+    {
+      "source": 1,
+      "coordinates": "mean_half_difference",
+      "rectangle": [
+        [
+          "213649/250000",
+          "213651/250000"
+        ],
+        [
+          "0",
+          "1/250"
+        ]
+      ],
+      "sign": 1,
+      "upperPico": [
+        50196810368,
+        51582001826
+      ]
+    },
+    {
+      "source": 2,
+      "coordinates": "mean_half_difference",
+      "rectangle": [
+        [
+          "43417/50000",
+          "17367/20000"
+        ],
+        [
+          "0",
+          "1/100000"
+        ]
+      ],
+      "sign": 1,
+      "upperPico": [
+        49950872539,
+        49992574282
+      ]
+    },
+    {
+      "source": 2,
+      "coordinates": "mean_half_difference",
+      "rectangle": [
+        [
+          "434169/500000",
+          "17367/20000"
+        ],
+        [
+          "0",
+          "3/250000"
+        ]
+      ],
+      "sign": 1,
+      "upperPico": [
+        49955962949,
+        49997666817
+      ]
+    },
+    {
+      "source": 2,
+      "coordinates": "mean_half_difference",
+      "rectangle": [
+        [
+          "86833/100000",
+          "17367/20000"
+        ],
+        [
+          "0",
+          "1/50000"
+        ]
+      ],
+      "sign": 1,
+      "upperPico": [
+        50027564971,
+        50069298709
+      ]
+    }
+  ]
+}

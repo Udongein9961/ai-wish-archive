@@ -1,0 +1,2102 @@
+{
+  "designs": [
+    {
+      "delta": "17/20",
+      "budget": 1000000,
+      "parity": {
+        "delta": "17/20",
+        "budget": 1000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1391100215,
+        "marginPico": 1756403738,
+        "nominalMeanIntervalsPico": [
+          [
+            8147503953,
+            13780411435
+          ],
+          [
+            -7863384296,
+            -5365303523
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999647296145,
+            999990093220
+          ],
+          [
+            999834533343,
+            999999866555
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          39998106601,
+          39995952641
+        ],
+        "routedErrorUpperPico": [
+          39500616951,
+          39518283655
+        ]
+      },
+      "score": {
+        "delta": "17/20",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "87/4096",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1934829874,
+        "marginPico": 1761691920,
+        "nominalMeanIntervalsPico": [
+          [
+            8696521794,
+            16357277073
+          ],
+          [
+            -6103357010,
+            -4826862046
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            959454662700,
+            960333489281
+          ],
+          [
+            959787515073,
+            960347153554
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          36612223992,
+          36608127174
+        ],
+        "routedErrorUpperPico": [
+          39074239182,
+          39046265630
+        ]
+      },
+      "guarded": {
+        "delta": "17/20",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "87/4096",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1934829874,
+        "marginPico": 1761691920,
+        "nominalMeanIntervalsPico": [
+          [
+            8696521794,
+            16357277073
+          ],
+          [
+            -6103357010,
+            -4826862046
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            959454662700,
+            960333489281
+          ],
+          [
+            959787515073,
+            960347153554
+          ]
+        ],
+        "overrideBandPico": 100000000,
+        "categoricalErrorUpperPico": [
+          45475390014,
+          45471422237
+        ],
+        "routedErrorUpperPico": [
+          39074239182,
+          39046265630
+        ]
+      },
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "43/50",
+      "budget": 1000000,
+      "parity": {
+        "delta": "43/50",
+        "budget": 1000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1370722872,
+        "marginPico": 1663251266,
+        "nominalMeanIntervalsPico": [
+          [
+            8033974138,
+            13780411435
+          ],
+          [
+            -7863384296,
+            -5292528394
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999647296145,
+            999990795002
+          ],
+          [
+            999834533343,
+            999999914429
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          48619410193,
+          48617282719
+        ],
+        "routedErrorUpperPico": [
+          48158194378,
+          48103341624
+        ]
+      },
+      "score": {
+        "delta": "43/50",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "89/4096",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1898819936,
+        "marginPico": 1653655652,
+        "nominalMeanIntervalsPico": [
+          [
+            8552475588,
+            16415255577
+          ],
+          [
+            -6113323449,
+            -4754835716
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            958569564404,
+            959461735755
+          ],
+          [
+            958904675453,
+            959474355837
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          46184441699,
+          46180369662
+        ],
+        "routedErrorUpperPico": [
+          49116178767,
+          49080404649
+        ]
+      },
+      "guarded": {
+        "delta": "43/50",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "89/4096",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1898819936,
+        "marginPico": 1653655652,
+        "nominalMeanIntervalsPico": [
+          [
+            8552475588,
+            16415255577
+          ],
+          [
+            -6113323449,
+            -4754835716
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            958569564404,
+            959461735755
+          ],
+          [
+            958904675453,
+            959474355837
+          ]
+        ],
+        "overrideBandPico": 20000000,
+        "categoricalErrorUpperPico": [
+          48177443512,
+          48173395271
+        ],
+        "routedErrorUpperPico": [
+          49116178767,
+          49080404649
+        ]
+      },
+      "spectrumVarianceChecks": 640,
+      "fits": {
+        "seed": 21261203,
+        "replicates": 512,
+        "mesh": [
+          4,
+          12
+        ],
+        "cases": [
+          {
+            "hypothesis": 0,
+            "fields": [
+              "43/50",
+              "0"
+            ],
+            "offMesh": false,
+            "affineErrors": 22,
+            "coarseFitErrors": 12,
+            "denseFitErrors": 17,
+            "bandFitErrors": 21,
+            "overrides": 1,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 0,
+            "fields": [
+              "43/50",
+              "43/50"
+            ],
+            "offMesh": false,
+            "affineErrors": 0,
+            "coarseFitErrors": 0,
+            "denseFitErrors": 0,
+            "bandFitErrors": 0,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 0,
+            "fields": [
+              "43/50",
+              "2021/3050"
+            ],
+            "offMesh": true,
+            "affineErrors": 0,
+            "coarseFitErrors": 1,
+            "denseFitErrors": 1,
+            "bandFitErrors": 1,
+            "overrides": 1,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 0,
+            "fields": [
+              "1763/2450",
+              "43/370"
+            ],
+            "offMesh": true,
+            "affineErrors": 0,
+            "coarseFitErrors": 0,
+            "denseFitErrors": 0,
+            "bandFitErrors": 0,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 1,
+            "fields": [
+              "43/50",
+              "0"
+            ],
+            "offMesh": false,
+            "affineErrors": 2,
+            "coarseFitErrors": 3,
+            "denseFitErrors": 2,
+            "bandFitErrors": 2,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 1,
+            "fields": [
+              "43/50",
+              "43/50"
+            ],
+            "offMesh": false,
+            "affineErrors": 25,
+            "coarseFitErrors": 16,
+            "denseFitErrors": 17,
+            "bandFitErrors": 25,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 1,
+            "fields": [
+              "43/50",
+              "2021/3050"
+            ],
+            "offMesh": true,
+            "affineErrors": 6,
+            "coarseFitErrors": 11,
+            "denseFitErrors": 8,
+            "bandFitErrors": 6,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 1,
+            "fields": [
+              "1763/2450",
+              "43/370"
+            ],
+            "offMesh": true,
+            "affineErrors": 2,
+            "coarseFitErrors": 0,
+            "denseFitErrors": 0,
+            "bandFitErrors": 2,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "delta": "4309/5000",
+      "budget": 1000000,
+      "parity": {
+        "delta": "4309/5000",
+        "budget": 1000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1367124440,
+        "marginPico": 1646361086,
+        "nominalMeanIntervalsPico": [
+          [
+            8013485527,
+            13780411435
+          ],
+          [
+            -7863384296,
+            -5279236646
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999647296145,
+            999990918906
+          ],
+          [
+            999834533343,
+            999999922028
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          50333052141,
+          50330928399
+        ],
+        "routedErrorUpperPico": [
+          49831302364,
+          49857509243
+        ]
+      },
+      "score": {
+        "delta": "4309/5000",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "89/4096",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1890273170,
+        "marginPico": 1633971420,
+        "nominalMeanIntervalsPico": [
+          [
+            8524244590,
+            16415255577
+          ],
+          [
+            -6118643099,
+            -4743698251
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            958569527216,
+            959461935537
+          ],
+          [
+            958904520022,
+            959474355837
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          48145462033,
+          48141398821
+        ],
+        "routedErrorUpperPico": [
+          51207898498,
+          51056115115
+        ]
+      },
+      "guarded": {
+        "delta": "4309/5000",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "89/4096",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1890273170,
+        "marginPico": 1633971420,
+        "nominalMeanIntervalsPico": [
+          [
+            8524244590,
+            16415255577
+          ],
+          [
+            -6118643099,
+            -4743698251
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            958569527216,
+            959461935537
+          ],
+          [
+            958904520022,
+            959474355837
+          ]
+        ],
+        "overrideBandPico": 10000000,
+        "categoricalErrorUpperPico": [
+          49167209432,
+          49163157897
+        ],
+        "routedErrorUpperPico": [
+          51207898498,
+          51056115115
+        ]
+      },
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "863/1000",
+      "budget": 1000000,
+      "parity": {
+        "delta": "863/1000",
+        "budget": 1000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1364737549,
+        "marginPico": 1635080057,
+        "nominalMeanIntervalsPico": [
+          [
+            7999817606,
+            13780411435
+          ],
+          [
+            -7863384296,
+            -5270342508
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999647296145,
+            999991001096
+          ],
+          [
+            999834533343,
+            999999926916
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          51504463410,
+          51502341967
+        ],
+        "routedErrorUpperPico": [
+          51043024666,
+          50988619265
+        ]
+      },
+      "score": {
+        "delta": "863/1000",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "45/2048",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1890314528,
+        "marginPico": 1620654887,
+        "nominalMeanIntervalsPico": [
+          [
+            8510969415,
+            16444224053
+          ],
+          [
+            -6113141356,
+            -4730340360
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            958127696152,
+            959026262299
+          ],
+          [
+            958464052903,
+            959038589205
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          49471917385,
+          49467843128
+        ],
+        "routedErrorUpperPico": [
+          52618531620,
+          52472286183
+        ]
+      },
+      "guarded": {
+        "delta": "863/1000",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "45/2048",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1890314528,
+        "marginPico": 1620654887,
+        "nominalMeanIntervalsPico": [
+          [
+            8510969415,
+            16444224053
+          ],
+          [
+            -6113141356,
+            -4730340360
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            958127696152,
+            959026262299
+          ],
+          [
+            958464052903,
+            959038589205
+          ]
+        ],
+        "overrideBandPico": 2000000,
+        "categoricalErrorUpperPico": [
+          49679432193,
+          49675360250
+        ],
+        "routedErrorUpperPico": [
+          52618531620,
+          52472286183
+        ]
+      },
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "4317/5000",
+      "budget": 1000000,
+      "parity": {
+        "delta": "4317/5000",
+        "budget": 1000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1363944076,
+        "marginPico": 1631315991,
+        "nominalMeanIntervalsPico": [
+          [
+            7995260068,
+            13780411435
+          ],
+          [
+            -7863384296,
+            -5267371915
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999647296145,
+            999991028419
+          ],
+          [
+            999834533343,
+            999999928514
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          51900160118,
+          51898039407
+        ],
+        "routedErrorUpperPico": [
+          51311735980,
+          51511444008
+        ]
+      },
+      "score": {
+        "delta": "4317/5000",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "45/2048",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1888415328,
+        "marginPico": 1616254861,
+        "nominalMeanIntervalsPico": [
+          [
+            8504670189,
+            16444224053
+          ],
+          [
+            -6114346171,
+            -4727839533
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            958127687950,
+            959026306492
+          ],
+          [
+            958464017926,
+            959038589205
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          49929382907,
+          49925310450
+        ],
+        "routedErrorUpperPico": [
+          53081926521,
+          52956415866
+        ]
+      },
+      "guarded": {
+        "delta": "4317/5000",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "45/2048",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1888415328,
+        "marginPico": 1616254861,
+        "nominalMeanIntervalsPico": [
+          [
+            8504670189,
+            16444224053
+          ],
+          [
+            -6114346171,
+            -4727839533
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            958127687950,
+            959026306492
+          ],
+          [
+            958464017926,
+            959038589205
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          49929382907,
+          49925310450
+        ],
+        "routedErrorUpperPico": [
+          53081926521,
+          52956415866
+        ]
+      },
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "173/200",
+      "budget": 1000000,
+      "parity": {
+        "delta": "173/200",
+        "budget": 1000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1360781038,
+        "marginPico": 1616241093,
+        "nominalMeanIntervalsPico": [
+          [
+            7977022131,
+            13780411435
+          ],
+          [
+            -7863384296,
+            -5255460055
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999647296145,
+            999991137341
+          ],
+          [
+            999834533343,
+            999999934742
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          53509426049,
+          53507308090
+        ],
+        "routedErrorUpperPico": [
+          53044139499,
+          52997427213
+        ]
+      },
+      "score": {
+        "delta": "173/200",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "45/2048",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1880839850,
+        "marginPico": 1598621766,
+        "nominalMeanIntervalsPico": [
+          [
+            8479461616,
+            16444224053
+          ],
+          [
+            -6119169840,
+            -4717781917
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            958127655403,
+            959026482552
+          ],
+          [
+            958463878153,
+            959038589205
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          51796999447,
+          51792933872
+        ],
+        "routedErrorUpperPico": [
+          54969242146,
+          54934487704
+        ]
+      },
+      "guarded": null,
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "217/250",
+      "budget": 1000000,
+      "parity": {
+        "delta": "217/250",
+        "budget": 1000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1354897564,
+        "marginPico": 1587895127,
+        "nominalMeanIntervalsPico": [
+          [
+            7942792692,
+            13780411435
+          ],
+          [
+            -7863384296,
+            -5232997563
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999647296145,
+            999991339973
+          ],
+          [
+            999834533343,
+            999999945714
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          56643351599,
+          56641238025
+        ],
+        "routedErrorUpperPico": [
+          56165980683,
+          56143430818
+        ]
+      },
+      "score": {
+        "delta": "217/250",
+        "budget": 1000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "91/4096",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1872291794,
+        "marginPico": 1565172876,
+        "nominalMeanIntervalsPico": [
+          [
+            8437464670,
+            16473178691
+          ],
+          [
+            -6119436609,
+            -4692881082
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            957686212312,
+            958591427288
+          ],
+          [
+            958023671870,
+            958603243451
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          55453430643,
+          55449360177
+        ],
+        "routedErrorUpperPico": [
+          58853329746,
+          58688181471
+        ]
+      },
+      "guarded": null,
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "97/100",
+      "budget": 10000000,
+      "parity": {
+        "delta": "97/100",
+        "budget": 10000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1198678905,
+        "marginPico": 558754142,
+        "nominalMeanIntervalsPico": [
+          [
+            6757433047,
+            13780411435
+          ],
+          [
+            -7863384296,
+            -4360075237
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999647296145,
+            999996911431
+          ],
+          [
+            999834533343,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          38773934508,
+          38773250322
+        ],
+        "routedErrorUpperPico": [
+          38624883922,
+          38613864180
+        ]
+      },
+      "score": {
+        "delta": "97/100",
+        "budget": 10000000,
+        "earlyTick": 60,
+        "conditionalEarlyProbability": "465/4561",
+        "lateShort": "0",
+        "earlyShort": "-465/4096",
+        "lateLong": "0",
+        "thresholdPico": 12532829162,
+        "marginPico": 1076063438,
+        "nominalMeanIntervalsPico": [
+          [
+            18608892601,
+            21535742210
+          ],
+          [
+            2098556619,
+            6456765724
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999295854384,
+            999814798044
+          ],
+          [
+            999868742518,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          1505770597,
+          1503436958
+        ],
+        "routedErrorUpperPico": [
+          333388505,
+          332920012
+        ]
+      },
+      "guarded": {
+        "delta": "97/100",
+        "budget": 10000000,
+        "earlyTick": 60,
+        "conditionalEarlyProbability": "465/4561",
+        "lateShort": "0",
+        "earlyShort": "-465/4096",
+        "lateLong": "0",
+        "thresholdPico": 12532829162,
+        "marginPico": 1076063438,
+        "nominalMeanIntervalsPico": [
+          [
+            18608892601,
+            21535742210
+          ],
+          [
+            2098556619,
+            6456765724
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999295854384,
+            999814798044
+          ],
+          [
+            999868742518,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 100000000,
+        "categoricalErrorUpperPico": [
+          1505770597,
+          1503436958
+        ],
+        "routedErrorUpperPico": [
+          333388505,
+          332920012
+        ]
+      },
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "39/40",
+      "budget": 10000000,
+      "parity": {
+        "delta": "39/40",
+        "budget": 10000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1193586198,
+        "marginPico": 504882985,
+        "nominalMeanIntervalsPico": [
+          [
+            6698469183,
+            13780411435
+          ],
+          [
+            -7863384296,
+            -4311296788
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999647296145,
+            999997115204
+          ],
+          [
+            999834533343,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          55334070314,
+          55333414455
+        ],
+        "routedErrorUpperPico": [
+          55149037175,
+          55210009355
+        ]
+      },
+      "score": {
+        "delta": "39/40",
+        "budget": 10000000,
+        "earlyTick": 60,
+        "conditionalEarlyProbability": "229/2277",
+        "lateShort": "0",
+        "earlyShort": "-229/2048",
+        "lateLong": "0",
+        "thresholdPico": 12368985427,
+        "marginPico": 1055133889,
+        "nominalMeanIntervalsPico": [
+          [
+            18424119316,
+            21430736640
+          ],
+          [
+            1963674007,
+            6313851538
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999301416159,
+            999819793022
+          ],
+          [
+            999871996762,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          1505754219,
+          1503415014
+        ],
+        "routedErrorUpperPico": [
+          423160847,
+          424076868
+        ]
+      },
+      "guarded": {
+        "delta": "39/40",
+        "budget": 10000000,
+        "earlyTick": 60,
+        "conditionalEarlyProbability": "229/2277",
+        "lateShort": "0",
+        "earlyShort": "-229/2048",
+        "lateLong": "0",
+        "thresholdPico": 12368985427,
+        "marginPico": 1055133889,
+        "nominalMeanIntervalsPico": [
+          [
+            18424119316,
+            21430736640
+          ],
+          [
+            1963674007,
+            6313851538
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999301416159,
+            999819793022
+          ],
+          [
+            999871996762,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 100000000,
+        "categoricalErrorUpperPico": [
+          1505754219,
+          1503415014
+        ],
+        "routedErrorUpperPico": [
+          423160847,
+          424076868
+        ]
+      },
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "109/100",
+      "budget": 10000000,
+      "parity": {
+        "delta": "109/100",
+        "budget": 10000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1162310544,
+        "marginPico": -831066837,
+        "nominalMeanIntervalsPico": [
+          [
+            5331243708,
+            14059250367
+          ],
+          [
+            -7863384296,
+            -3006622619
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999636744974,
+            999999890279
+          ],
+          [
+            999834533343,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          1000000000000,
+          1000000000000
+        ],
+        "routedErrorUpperPico": [
+          995705968409,
+          995706855986
+        ]
+      },
+      "score": {
+        "delta": "109/100",
+        "budget": 10000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "206/4407",
+        "lateShort": "-105/4096",
+        "earlyShort": "-103/2048",
+        "lateLong": "0",
+        "thresholdPico": 3543640358,
+        "marginPico": 539956537,
+        "nominalMeanIntervalsPico": [
+          [
+            9083596896,
+            13862275126
+          ],
+          [
+            -10761217465,
+            -1996316179
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            951953066835,
+            952798060730
+          ],
+          [
+            952060436282,
+            952814736494
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          40280157036,
+          40280988076
+        ],
+        "routedErrorUpperPico": [
+          43881542997,
+          43846991403
+        ]
+      },
+      "guarded": {
+        "delta": "109/100",
+        "budget": 10000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "206/4407",
+        "lateShort": "-105/4096",
+        "earlyShort": "-103/2048",
+        "lateLong": "0",
+        "thresholdPico": 3543640358,
+        "marginPico": 539956537,
+        "nominalMeanIntervalsPico": [
+          [
+            9083596896,
+            13862275126
+          ],
+          [
+            -10761217465,
+            -1996316179
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            951953066835,
+            952798060730
+          ],
+          [
+            952060436282,
+            952814736494
+          ]
+        ],
+        "overrideBandPico": 20000000,
+        "categoricalErrorUpperPico": [
+          46202696733,
+          46203628627
+        ],
+        "routedErrorUpperPico": [
+          43881542997,
+          43846991403
+        ]
+      },
+      "spectrumVarianceChecks": 640,
+      "fits": {
+        "seed": 30261203,
+        "replicates": 512,
+        "mesh": [
+          4,
+          12
+        ],
+        "cases": [
+          {
+            "hypothesis": 0,
+            "fields": [
+              "109/100",
+              "0"
+            ],
+            "offMesh": false,
+            "affineErrors": 22,
+            "coarseFitErrors": 9,
+            "denseFitErrors": 18,
+            "bandFitErrors": 20,
+            "overrides": 2,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 0,
+            "fields": [
+              "109/100",
+              "109/100"
+            ],
+            "offMesh": false,
+            "affineErrors": 0,
+            "coarseFitErrors": 0,
+            "denseFitErrors": 0,
+            "bandFitErrors": 0,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 0,
+            "fields": [
+              "109/100",
+              "5123/6100"
+            ],
+            "offMesh": true,
+            "affineErrors": 0,
+            "coarseFitErrors": 0,
+            "denseFitErrors": 0,
+            "bandFitErrors": 0,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 0,
+            "fields": [
+              "4469/4900",
+              "109/740"
+            ],
+            "offMesh": true,
+            "affineErrors": 11,
+            "coarseFitErrors": 14,
+            "denseFitErrors": 0,
+            "bandFitErrors": 9,
+            "overrides": 2,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 1,
+            "fields": [
+              "109/100",
+              "0"
+            ],
+            "offMesh": false,
+            "affineErrors": 13,
+            "coarseFitErrors": 0,
+            "denseFitErrors": 0,
+            "bandFitErrors": 13,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 1,
+            "fields": [
+              "109/100",
+              "109/100"
+            ],
+            "offMesh": false,
+            "affineErrors": 17,
+            "coarseFitErrors": 0,
+            "denseFitErrors": 0,
+            "bandFitErrors": 15,
+            "overrides": 2,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 1,
+            "fields": [
+              "109/100",
+              "5123/6100"
+            ],
+            "offMesh": true,
+            "affineErrors": 11,
+            "coarseFitErrors": 0,
+            "denseFitErrors": 0,
+            "bandFitErrors": 9,
+            "overrides": 2,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          },
+          {
+            "hypothesis": 1,
+            "fields": [
+              "4469/4900",
+              "109/740"
+            ],
+            "offMesh": true,
+            "affineErrors": 0,
+            "coarseFitErrors": 0,
+            "denseFitErrors": 0,
+            "bandFitErrors": 0,
+            "overrides": 0,
+            "uncertainFitLabels": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "coarseFailure": {
+        "delta": "109/100",
+        "ticks": [
+          65,
+          72
+        ],
+        "earlyProbability": "206/4407",
+        "hypothesis": 0,
+        "fields": [
+          "17/16",
+          "1/16"
+        ],
+        "trueBiasSigns": [
+          [
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            1
+          ]
+        ],
+        "oppositeGridPoint": [
+          "109/100",
+          "109/200"
+        ],
+        "oppositeOffsets": [
+          [
+            "884879077967/762939453125000",
+            "-46073585347/9765625000000",
+            "-1/200"
+          ],
+          [
+            "1/200",
+            "-29152864663/9765625000000",
+            "24372006031/4882812500000"
+          ]
+        ],
+        "correctClassKLAtLeastAtto": 2886988988752,
+        "wrongClassKLAtMostAtto": 910690958668,
+        "meshSubdivisions": 4,
+        "examinedFieldCount": 5
+      }
+    },
+    {
+      "delta": "219/200",
+      "budget": 10000000,
+      "parity": {
+        "delta": "219/200",
+        "budget": 10000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1165152298,
+        "marginPico": -893572796,
+        "nominalMeanIntervalsPico": [
+          [
+            5271579502,
+            14165527659
+          ],
+          [
+            -7863384296,
+            -2941274907
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999632682548,
+            999999926246
+          ],
+          [
+            999834533343,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          1000000000000,
+          1000000000000
+        ],
+        "routedErrorUpperPico": [
+          997640100406,
+          997642566425
+        ]
+      },
+      "score": {
+        "delta": "219/200",
+        "budget": 10000000,
+        "earlyTick": 66,
+        "conditionalEarlyProbability": "221/4400",
+        "lateShort": "-83/4096",
+        "earlyShort": "-221/4096",
+        "lateLong": "0",
+        "thresholdPico": 3268677107,
+        "marginPico": 517604358,
+        "nominalMeanIntervalsPico": [
+          [
+            8786281465,
+            13668246870
+          ],
+          [
+            -11083360999,
+            -2248927251
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            961694027028,
+            962431077471
+          ],
+          [
+            961783855969,
+            962445413398
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          47770922110,
+          47771747124
+        ],
+        "routedErrorUpperPico": [
+          50841631080,
+          50826957878
+        ]
+      },
+      "guarded": {
+        "delta": "219/200",
+        "budget": 10000000,
+        "earlyTick": 66,
+        "conditionalEarlyProbability": "221/4400",
+        "lateShort": "-83/4096",
+        "earlyShort": "-221/4096",
+        "lateLong": "0",
+        "thresholdPico": 3268677107,
+        "marginPico": 517604358,
+        "nominalMeanIntervalsPico": [
+          [
+            8786281465,
+            13668246870
+          ],
+          [
+            -11083360999,
+            -2248927251
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            961694027028,
+            962431077471
+          ],
+          [
+            961783855969,
+            962445413398
+          ]
+        ],
+        "overrideBandPico": 2000000,
+        "categoricalErrorUpperPico": [
+          48413775526,
+          48414609029
+        ],
+        "routedErrorUpperPico": [
+          50841631080,
+          50826957878
+        ]
+      },
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "137/125",
+      "budget": 10000000,
+      "parity": {
+        "delta": "137/125",
+        "budget": 10000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1165767034,
+        "marginPico": -906120108,
+        "nominalMeanIntervalsPico": [
+          [
+            5259646927,
+            14186913901
+          ],
+          [
+            -7863384296,
+            -2928112858
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999631862333,
+            999999932585
+          ],
+          [
+            999834533343,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          1000000000000,
+          1000000000000
+        ],
+        "routedErrorUpperPico": [
+          997916216711,
+          997919033174
+        ]
+      },
+      "score": {
+        "delta": "137/125",
+        "budget": 10000000,
+        "earlyTick": 66,
+        "conditionalEarlyProbability": "36/733",
+        "lateShort": "-43/2048",
+        "earlyShort": "-27/512",
+        "lateLong": "0",
+        "thresholdPico": 3212200850,
+        "marginPico": 512519423,
+        "nominalMeanIntervalsPico": [
+          [
+            8724720274,
+            13639466820
+          ],
+          [
+            -11155918803,
+            -2300318573
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            960333485067,
+            961084428023
+          ],
+          [
+            960419901078,
+            961098301564
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          49301251534,
+          49302073564
+        ],
+        "routedErrorUpperPico": [
+          52570419502,
+          52503602046
+        ]
+      },
+      "guarded": {
+        "delta": "137/125",
+        "budget": 10000000,
+        "earlyTick": 66,
+        "conditionalEarlyProbability": "36/733",
+        "lateShort": "-43/2048",
+        "earlyShort": "-27/512",
+        "lateLong": "0",
+        "thresholdPico": 3212200850,
+        "marginPico": 512519423,
+        "nominalMeanIntervalsPico": [
+          [
+            8724720274,
+            13639466820
+          ],
+          [
+            -11155918803,
+            -2300318573
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            960333485067,
+            961084428023
+          ],
+          [
+            960419901078,
+            961098301564
+          ]
+        ],
+        "overrideBandPico": 2000000,
+        "categoricalErrorUpperPico": [
+          49961008922,
+          49961839154
+        ],
+        "routedErrorUpperPico": [
+          52570419502,
+          52503602046
+        ]
+      },
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "549/500",
+      "budget": 10000000,
+      "parity": {
+        "delta": "549/500",
+        "budget": 10000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1167043170,
+        "marginPico": -931260967,
+        "nominalMeanIntervalsPico": [
+          [
+            5235782204,
+            14229816204
+          ],
+          [
+            -7863384296,
+            -2901695863
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999630214167,
+            999999944408
+          ],
+          [
+            999834533343,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          1000000000000,
+          1000000000000
+        ],
+        "routedErrorUpperPico": [
+          998385675054,
+          998383822292
+        ]
+      },
+      "score": {
+        "delta": "549/500",
+        "budget": 10000000,
+        "earlyTick": 66,
+        "conditionalEarlyProbability": "214/4397",
+        "lateShort": "-87/4096",
+        "earlyShort": "-107/2048",
+        "lateLong": "0",
+        "thresholdPico": 3197461470,
+        "marginPico": 502715223,
+        "nominalMeanIntervalsPico": [
+          [
+            8700176693,
+            13645848344
+          ],
+          [
+            -11179206832,
+            -2305253753
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            959876513427,
+            960632829332
+          ],
+          [
+            959962414354,
+            960646520639
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          52562501461,
+          52563349750
+        ],
+        "routedErrorUpperPico": [
+          55960966477,
+          55933950525
+        ]
+      },
+      "guarded": null,
+      "spectrumVarianceChecks": 640
+    },
+    {
+      "delta": "11/10",
+      "budget": 10000000,
+      "parity": {
+        "delta": "11/10",
+        "budget": 10000000,
+        "earlyTick": 72,
+        "conditionalEarlyProbability": "0",
+        "lateShort": "0",
+        "earlyShort": "0",
+        "lateLong": "0",
+        "thresholdPico": 1168381750,
+        "marginPico": -956463570,
+        "nominalMeanIntervalsPico": [
+          [
+            5211918180,
+            14272890787
+          ],
+          [
+            -7863384296,
+            -2875154680
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            999628555679,
+            999999955092
+          ],
+          [
+            999834533343,
+            1000000000000
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          1000000000000,
+          1000000000000
+        ],
+        "routedErrorUpperPico": [
+          998754140741,
+          998756288011
+        ]
+      },
+      "score": {
+        "delta": "11/10",
+        "budget": 10000000,
+        "earlyTick": 65,
+        "conditionalEarlyProbability": "186/4397",
+        "lateShort": "-115/4096",
+        "earlyShort": "-93/2048",
+        "lateLong": "0",
+        "thresholdPico": 3300919536,
+        "marginPico": 490539206,
+        "nominalMeanIntervalsPico": [
+          [
+            8791458743,
+            13778914046
+          ],
+          [
+            -11082023567,
+            -2189619670
+          ]
+        ],
+        "varianceIntervalsPico": [
+          [
+            947419719754,
+            948312682202
+          ],
+          [
+            947513735885,
+            948327057362
+          ]
+        ],
+        "overrideBandPico": 0,
+        "categoricalErrorUpperPico": [
+          55746305518,
+          55747231470
+        ],
+        "routedErrorUpperPico": [
+          60415674694,
+          60430959311
+        ]
+      },
+      "guarded": null,
+      "spectrumVarianceChecks": 640
+    }
+  ],
+  "hardPairs": [
+    {
+      "plus": [
+        "869/1000",
+        "0"
+      ],
+      "minus": [
+        "869/1000",
+        "849/1024"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 1656709204,
+      "spectralAuditTimes": 33,
+      "budget": 1000000,
+      "delta": "869/1000",
+      "minimaxErrorLowerPico": 48789067557
+    },
+    {
+      "plus": [
+        "87/100",
+        "0"
+      ],
+      "minus": [
+        "87/100",
+        "1715/2048"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 1633087365,
+      "spectralAuditTimes": 33,
+      "budget": 1000000,
+      "delta": "87/100",
+      "minimaxErrorLowerPico": 51225240226
+    },
+    {
+      "plus": [
+        "223/200",
+        "0"
+      ],
+      "minus": [
+        "223/200",
+        "425/1024"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 523037320,
+      "spectralAuditTimes": 33,
+      "budget": 10000000,
+      "delta": "223/200",
+      "minimaxErrorLowerPico": 49064842959
+    },
+    {
+      "plus": [
+        "279/250",
+        "0"
+      ],
+      "minus": [
+        "279/250",
+        "53/128"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 517944139,
+      "spectralAuditTimes": 33,
+      "budget": 10000000,
+      "delta": "279/250",
+      "minimaxErrorLowerPico": 50723025482
+    },
+    {
+      "plus": [
+        "447/400",
+        "0"
+      ],
+      "minus": [
+        "447/400",
+        "211/512"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 509262788,
+      "spectralAuditTimes": 33,
+      "budget": 10000000,
+      "delta": "447/400",
+      "minimaxErrorLowerPico": 53651964015
+    },
+    {
+      "plus": [
+        "28/25",
+        "0"
+      ],
+      "minus": [
+        "28/25",
+        "419/1024"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 495618966,
+      "spectralAuditTimes": 33,
+      "budget": 10000000,
+      "delta": "28/25",
+      "minimaxErrorLowerPico": 58524063510
+    }
+  ],
+  "parityOnlyHardPairs": [
+    {
+      "plus": [
+        "863/1000",
+        "0"
+      ],
+      "minus": [
+        "863/1000",
+        "863/1000"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 1637455004,
+      "spectralAuditTimes": 33,
+      "budget": 1000000,
+      "delta": "863/1000",
+      "minimaxErrorLowerPico": 50767644830
+    },
+    {
+      "plus": [
+        "39/40",
+        "0"
+      ],
+      "minus": [
+        "39/40",
+        "39/40"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 505615508,
+      "spectralAuditTimes": 33,
+      "budget": 10000000,
+      "delta": "39/40",
+      "minimaxErrorLowerPico": 54921780067
+    }
+  ],
+  "brackets": [
+    {
+      "budget": 1000000,
+      "sufficient": "4317/5000",
+      "impossible": "87/100"
+    },
+    {
+      "budget": 10000000,
+      "sufficient": "137/125",
+      "impossible": "279/250"
+    }
+  ],
+  "exactBinomialChecks": 326,
+  "lawChecks": {
+    "fields": [
+      "-4/5",
+      "2/7"
+    ],
+    "times": [
+      0.0,
+      1.25,
+      2.25
+    ],
+    "rawOutcomeChecks": 96,
+    "reversedParityChecks": 6,
+    "maxAbsErrorFemtoCeil": 1
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "counts": {
+    "tested": 6721,
+    "bridges": 1986,
+    "visible": 4735,
+    "extraSites": 682
+  },
+  "twins": [
+    {
+      "length": 4,
+      "n": 6,
+      "witness": {
+        "order": 4,
+        "sites": [
+          0,
+          3,
+          1
+        ]
+      },
+      "exhaustive": {
+        "minimum": 3,
+        "visible": 8,
+        "probes": 64
+      }
+    },
+    {
+      "length": 6,
+      "n": 10,
+      "witness": {
+        "order": 6,
+        "sites": [
+          0,
+          3,
+          7,
+          1,
+          5
+        ]
+      },
+      "exhaustive": {
+        "minimum": 5,
+        "visible": 32,
+        "probes": 1024
+      }
+    },
+    {
+      "length": 8,
+      "n": 14,
+      "witness": {
+        "order": 8,
+        "sites": [
+          0,
+          3,
+          7,
+          11,
+          1,
+          5,
+          9
+        ]
+      },
+      "exhaustive": null
+    }
+  ],
+  "scaling": [
+    {
+      "length": 12,
+      "n": 22,
+      "edges": 41,
+      "sites": 11,
+      "localSums": 5,
+      "subsetsTested": 32
+    },
+    {
+      "length": 20,
+      "n": 38,
+      "edges": 73,
+      "sites": 19,
+      "localSums": 9,
+      "subsetsTested": 512
+    },
+    {
+      "length": 28,
+      "n": 54,
+      "edges": 105,
+      "sites": 27,
+      "localSums": 13,
+      "subsetsTested": 8192
+    },
+    {
+      "length": 128,
+      "n": 254,
+      "edges": 505,
+      "sites": 127,
+      "localSums": 63,
+      "subsetsTested": null
+    },
+    {
+      "length": 512,
+      "n": 1022,
+      "edges": 2041,
+      "sites": 511,
+      "localSums": 255,
+      "subsetsTested": null
+    }
+  ]
+}

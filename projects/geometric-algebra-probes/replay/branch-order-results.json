@@ -1,0 +1,839 @@
+{
+  "supportAudit": [
+    {
+      "n": 3,
+      "seed": null,
+      "counts": {
+        "None": 256
+      },
+      "queries": 256
+    },
+    {
+      "n": 4,
+      "seed": null,
+      "counts": {
+        "None": 624,
+        "0": 240,
+        "2": 128,
+        "4": 32
+      },
+      "queries": 1024
+    },
+    {
+      "n": 5,
+      "seed": 7905,
+      "counts": {
+        "None": 100
+      },
+      "queries": 100
+    },
+    {
+      "n": 6,
+      "seed": 7906,
+      "counts": {
+        "2": 6,
+        "None": 60,
+        "0": 6
+      },
+      "queries": 72
+    },
+    {
+      "n": 7,
+      "seed": 7907,
+      "counts": {
+        "None": 36
+      },
+      "queries": 36
+    },
+    {
+      "n": 8,
+      "seed": 7908,
+      "counts": {
+        "None": 22,
+        "0": 2
+      },
+      "queries": 24
+    },
+    {
+      "test": "one frozen field, selected probes",
+      "counts": {
+        "None": 2,
+        "6": 6,
+        "4": 11,
+        "2": 14,
+        "8": 3
+      },
+      "queries": 36
+    }
+  ],
+  "leafFormula": {
+    "queries": 4335,
+    "big": [
+      {
+        "n": 64,
+        "d": 1,
+        "power": 64,
+        "compressedAudit": true
+      },
+      {
+        "n": 128,
+        "d": 3,
+        "power": 44,
+        "compressedAudit": true
+      },
+      {
+        "n": 4096,
+        "d": 1,
+        "power": 4096,
+        "compressedAudit": true
+      },
+      {
+        "n": 4096,
+        "d": 2048,
+        "power": 2,
+        "compressedAudit": false
+      },
+      {
+        "n": 1000000,
+        "d": 1,
+        "power": 1000000,
+        "compressedAudit": false
+      },
+      {
+        "n": 1000000,
+        "d": 125000,
+        "power": 8,
+        "compressedAudit": false
+      }
+    ]
+  },
+  "oldGraph": [
+    {
+      "root": 3,
+      "physicalFieldMask": 56,
+      "orders": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": 2,
+        "8": null,
+        "9": 4,
+        "10": null,
+        "12": null,
+        "16": null,
+        "17": 4,
+        "18": null,
+        "20": null,
+        "24": null,
+        "32": null,
+        "33": 4,
+        "34": null,
+        "36": null,
+        "40": null,
+        "48": null,
+        "64": null,
+        "65": 4,
+        "66": null,
+        "68": null,
+        "72": null,
+        "80": null,
+        "96": null
+      },
+      "counts": {
+        "None": 23,
+        "2": 1,
+        "4": 4
+      }
+    },
+    {
+      "root": 5,
+      "physicalFieldMask": 56,
+      "orders": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": 2,
+        "8": null,
+        "9": 2,
+        "10": null,
+        "12": null,
+        "16": null,
+        "17": 2,
+        "18": null,
+        "20": null,
+        "24": null,
+        "32": null,
+        "33": 2,
+        "34": null,
+        "36": null,
+        "40": null,
+        "48": null,
+        "64": null,
+        "65": 2,
+        "66": null,
+        "68": null,
+        "72": null,
+        "80": null,
+        "96": null
+      },
+      "counts": {
+        "None": 23,
+        "2": 5
+      }
+    },
+    {
+      "root": 3,
+      "physicalFieldMask": 58,
+      "orders": {
+        "1": 2,
+        "2": null,
+        "3": 2,
+        "4": 4,
+        "5": null,
+        "6": 2,
+        "8": null,
+        "9": 2,
+        "10": null,
+        "12": 2,
+        "16": null,
+        "17": 2,
+        "18": null,
+        "20": 2,
+        "24": null,
+        "32": null,
+        "33": 2,
+        "34": null,
+        "36": 2,
+        "40": null,
+        "48": null,
+        "64": null,
+        "65": 4,
+        "66": null,
+        "68": 2,
+        "72": null,
+        "80": null,
+        "96": null
+      },
+      "counts": {
+        "2": 10,
+        "None": 16,
+        "4": 2
+      }
+    },
+    {
+      "root": 3,
+      "physicalFieldMask": 60,
+      "orders": {
+        "1": 6,
+        "2": 4,
+        "3": null,
+        "4": null,
+        "5": 4,
+        "6": 2,
+        "8": null,
+        "9": 4,
+        "10": 2,
+        "12": null,
+        "16": null,
+        "17": 4,
+        "18": 2,
+        "20": null,
+        "24": null,
+        "32": null,
+        "33": 4,
+        "34": 2,
+        "36": null,
+        "40": null,
+        "48": null,
+        "64": null,
+        "65": 4,
+        "66": 6,
+        "68": null,
+        "72": null,
+        "80": null,
+        "96": null
+      },
+      "counts": {
+        "6": 2,
+        "4": 6,
+        "None": 16,
+        "2": 4
+      }
+    },
+    {
+      "root": 3,
+      "physicalFieldMask": 63,
+      "orders": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "8": 2,
+        "9": 2,
+        "10": 2,
+        "12": 2,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "20": 2,
+        "24": 2,
+        "32": 2,
+        "33": 2,
+        "34": 2,
+        "36": 2,
+        "40": 2,
+        "48": 2,
+        "64": 2,
+        "65": 2,
+        "66": 2,
+        "68": 2,
+        "72": 2,
+        "80": 2,
+        "96": 2
+      },
+      "counts": {
+        "2": 28
+      }
+    }
+  ],
+  "matrices": [
+    {
+      "n": 3,
+      "root": 0,
+      "bonds": [
+        1,
+        -2,
+        1
+      ],
+      "fields": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "probe": 8,
+      "power": 2,
+      "predicted": null,
+      "testedThrough": 18,
+      "witness": null
+    },
+    {
+      "n": 4,
+      "root": 0,
+      "bonds": [
+        1,
+        -2,
+        1,
+        2
+      ],
+      "fields": [
+        1,
+        0,
+        -2,
+        1,
+        2
+      ],
+      "probe": 16,
+      "power": 2,
+      "predicted": 4,
+      "testedThrough": 32,
+      "witness": null
+    },
+    {
+      "n": 4,
+      "root": 0,
+      "bonds": [
+        1,
+        -2,
+        1,
+        2
+      ],
+      "fields": [
+        1,
+        0,
+        -2,
+        1,
+        2
+      ],
+      "probe": 16,
+      "power": 4,
+      "predicted": 4,
+      "testedThrough": 36,
+      "witness": {
+        "timeDegree": 28,
+        "coefficient": "-65536/6272287562165625"
+      }
+    },
+    {
+      "n": 4,
+      "root": 0,
+      "bonds": [
+        1,
+        -2,
+        1,
+        2
+      ],
+      "fields": [
+        2,
+        2,
+        1,
+        -1,
+        0
+      ],
+      "probe": 16,
+      "power": 2,
+      "predicted": 2,
+      "testedThrough": 32,
+      "witness": {
+        "timeDegree": 18,
+        "coefficient": "65536/32531625"
+      }
+    },
+    {
+      "n": 4,
+      "root": 0,
+      "bonds": [
+        1,
+        -2,
+        1,
+        2
+      ],
+      "fields": [
+        2,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "probe": 1,
+      "power": 4,
+      "predicted": null,
+      "testedThrough": 24,
+      "witness": null
+    },
+    {
+      "n": 4,
+      "root": 0,
+      "bonds": [
+        1,
+        -2,
+        1,
+        2
+      ],
+      "fields": [
+        2,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "probe": 5,
+      "power": 0,
+      "predicted": 0,
+      "testedThrough": 14,
+      "witness": {
+        "timeDegree": 4,
+        "coefficient": "-128"
+      }
+    }
+  ],
+  "twoCycles": {
+    "edges": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        0,
+        4,
+        -1
+      ],
+      [
+        4,
+        5,
+        1
+      ],
+      [
+        5,
+        1,
+        1
+      ]
+    ],
+    "fields": [
+      1,
+      2,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "probe": 41,
+    "cases": [
+      {
+        "edge04": -1,
+        "deltaEvenMoments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "edge04": 1,
+        "deltaEvenMoments": [
+          0,
+          1536,
+          506880,
+          148463616,
+          43617484800,
+          13050453098496,
+          3967374932312064
+        ]
+      }
+    ]
+  },
+  "boundExample": "1/259875000",
+  "timing": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "rows": [
+      {
+        "args": [
+          4,
+          0,
+          13,
+          16,
+          true
+        ],
+        "power": 4,
+        "samplesNs": {
+          "compressed": [
+            18200,
+            17400,
+            14600,
+            15200,
+            15100
+          ],
+          "physicalPauli": [
+            165500,
+            168200,
+            156900,
+            152500,
+            150900
+          ],
+          "leafFormula": [
+            2100,
+            1600,
+            1300,
+            1200,
+            1100
+          ]
+        },
+        "medianNs": {
+          "compressed": 15200,
+          "physicalPauli": 156900,
+          "leafFormula": 1300
+        }
+      },
+      {
+        "args": [
+          6,
+          0,
+          61,
+          64,
+          true
+        ],
+        "power": 6,
+        "samplesNs": {
+          "compressed": [
+            26300,
+            25500,
+            22500,
+            25300,
+            25100
+          ],
+          "physicalPauli": [
+            3990000,
+            3958300,
+            3955600,
+            3983600,
+            3994000
+          ],
+          "leafFormula": [
+            1800,
+            1500,
+            1200,
+            1700,
+            1600
+          ]
+        },
+        "medianNs": {
+          "compressed": 25300,
+          "physicalPauli": 3983600,
+          "leafFormula": 1600
+        }
+      },
+      {
+        "args": [
+          6,
+          0,
+          63,
+          9,
+          true
+        ],
+        "power": 2,
+        "samplesNs": {
+          "compressed": [
+            19700,
+            18800,
+            16500,
+            18200,
+            15800
+          ],
+          "physicalPauli": [
+            7505000,
+            7420600,
+            7466700,
+            7418900,
+            7451700
+          ]
+        },
+        "medianNs": {
+          "compressed": 18200,
+          "physicalPauli": 7451700
+        }
+      },
+      {
+        "args": [
+          8,
+          0,
+          253,
+          256,
+          true
+        ],
+        "power": 8,
+        "samplesNs": {
+          "compressed": [
+            41500,
+            65700,
+            30800,
+            53000,
+            48100
+          ],
+          "physicalPauli": [
+            81674400,
+            82025500,
+            82544000,
+            81715600,
+            81764300
+          ],
+          "leafFormula": [
+            5300,
+            12100,
+            2000,
+            6000,
+            6200
+          ]
+        },
+        "medianNs": {
+          "compressed": 48100,
+          "physicalPauli": 81764300,
+          "leafFormula": 6000
+        }
+      }
+    ],
+    "previousQuadraticNs": {
+      "compressed": [
+        36200,
+        39400,
+        19500,
+        49800,
+        19600
+      ],
+      "previousExact": [
+        544492100,
+        538325900,
+        539706600,
+        537788400,
+        538739500
+      ]
+    }
+  },
+  "threshold": [
+    {
+      "root": 3,
+      "bond": "1/8",
+      "dense": false,
+      "above": false,
+      "survivors": 1,
+      "total": 28,
+      "samplesNs": {
+        "allLocal": [
+          34415900,
+          34687200,
+          34298900,
+          34670200,
+          34526200,
+          34822600
+        ],
+        "prunedLocal": [
+          28320600,
+          28700700,
+          28437300,
+          28788300,
+          28683800,
+          28658600
+        ],
+        "full": [
+          29567000,
+          30071200,
+          29512100,
+          29606000,
+          29637500,
+          29656300
+        ]
+      }
+    },
+    {
+      "root": 3,
+      "bond": "1",
+      "dense": false,
+      "above": false,
+      "survivors": 5,
+      "total": 28,
+      "samplesNs": {
+        "allLocal": [
+          32597300,
+          32396400,
+          33003400,
+          32561800,
+          32936700,
+          32697300
+        ],
+        "prunedLocal": [
+          29446400,
+          29921800,
+          29577600,
+          29534500,
+          29894000,
+          29240800
+        ],
+        "full": [
+          29885100,
+          29937100,
+          30016900,
+          30030400,
+          29998700,
+          29835600
+        ]
+      }
+    },
+    {
+      "root": 5,
+      "bond": "1",
+      "dense": false,
+      "above": true,
+      "survivors": 5,
+      "total": 28,
+      "samplesNs": {
+        "allLocal": [
+          33285000,
+          33005400,
+          33133400,
+          32967700,
+          32990900,
+          32508800
+        ],
+        "prunedLocal": [
+          30189300,
+          29484500,
+          29601700,
+          29618500,
+          29522300,
+          29226000
+        ],
+        "full": [
+          28825300,
+          28522800,
+          28673200,
+          28683800,
+          28800100,
+          28185500
+        ]
+      }
+    },
+    {
+      "root": 3,
+      "bond": "1",
+      "dense": true,
+      "above": true,
+      "survivors": 28,
+      "total": 28,
+      "samplesNs": {
+        "allLocal": [
+          249013200,
+          253732800,
+          249728200,
+          247387000,
+          249938900,
+          247113800
+        ],
+        "prunedLocal": [
+          248031300,
+          248282100,
+          251234100,
+          248091300,
+          247940900,
+          252600800
+        ],
+        "full": [
+          28989400,
+          28906600,
+          29105800,
+          28844900,
+          28856500,
+          29313100
+        ]
+      }
+    }
+  ],
+  "nearlyFrozen": {
+    "root": 3,
+    "mask": 9,
+    "changedSite": 1,
+    "field": "1/32",
+    "bond": "1/8",
+    "T": "9/4",
+    "quadraticUpper": "104976/390625",
+    "mixedUpper": "1948617/200000000",
+    "independentWindowPico": [
+      0,
+      6898913
+    ]
+  }
+}

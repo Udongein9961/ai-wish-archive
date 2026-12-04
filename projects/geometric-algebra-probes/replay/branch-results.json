@@ -1,0 +1,1620 @@
+{
+  "model": {
+    "edges": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        4,
+        1
+      ],
+      [
+        3,
+        5,
+        1
+      ],
+      [
+        4,
+        5,
+        1
+      ]
+    ],
+    "leaf": 6,
+    "fields": [
+      0,
+      0,
+      0,
+      1,
+      -1,
+      1,
+      2
+    ],
+    "readoutBitError": "1/50",
+    "threshold": "1/100",
+    "budget": 2,
+    "units": 1000000000000,
+    "T": "9/4"
+  },
+  "moments": [
+    {
+      "root": 3,
+      "leafField": 2,
+      "testedTimeDegree": 30,
+      "leading": {
+        "6": {
+          "timeDegree": 18,
+          "coeffByBondPower": {
+            "2": "-512/4465125"
+          }
+        },
+        "9": {
+          "timeDegree": 30,
+          "coeffByBondPower": {
+            "4": "-136189952/457867510121896875"
+          }
+        },
+        "17": {
+          "timeDegree": 30,
+          "coeffByBondPower": {
+            "4": "-2048/198025078748371875"
+          }
+        },
+        "33": {
+          "timeDegree": 30,
+          "coeffByBondPower": {
+            "4": "-397312/22002786527596875"
+          }
+        },
+        "65": {
+          "timeDegree": 30,
+          "coeffByBondPower": {
+            "4": "-1024/6272287562165625"
+          }
+        }
+      },
+      "zeroThroughTest": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        12,
+        16,
+        18,
+        20,
+        24,
+        32,
+        34,
+        36,
+        40,
+        48,
+        64,
+        66,
+        68,
+        72,
+        80,
+        96
+      ]
+    },
+    {
+      "root": 5,
+      "leafField": 2,
+      "testedTimeDegree": 20,
+      "leading": {
+        "6": {
+          "timeDegree": 20,
+          "coeffByBondPower": {
+            "2": "128/2504935125"
+          }
+        },
+        "9": {
+          "timeDegree": 18,
+          "coeffByBondPower": {
+            "2": "-512/4465125"
+          }
+        },
+        "17": {
+          "timeDegree": 18,
+          "coeffByBondPower": {
+            "2": "-512/4465125"
+          }
+        },
+        "33": {
+          "timeDegree": 18,
+          "coeffByBondPower": {
+            "2": "-502784/42567525"
+          }
+        },
+        "65": {
+          "timeDegree": 20,
+          "coeffByBondPower": {
+            "2": "256/32531625"
+          }
+        }
+      },
+      "zeroThroughTest": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        12,
+        16,
+        18,
+        20,
+        24,
+        32,
+        34,
+        36,
+        40,
+        48,
+        64,
+        66,
+        68,
+        72,
+        80,
+        96
+      ]
+    },
+    {
+      "root": 5,
+      "leafField": 0,
+      "testedTimeDegree": 20,
+      "leading": {
+        "6": {
+          "timeDegree": 20,
+          "coeffByBondPower": {
+            "2": "128/2504935125"
+          }
+        },
+        "9": {
+          "timeDegree": 18,
+          "coeffByBondPower": {
+            "2": "-512/4465125"
+          }
+        },
+        "17": {
+          "timeDegree": 18,
+          "coeffByBondPower": {
+            "2": "-512/4465125"
+          }
+        },
+        "33": {
+          "timeDegree": 18,
+          "coeffByBondPower": {
+            "2": "-502784/42567525"
+          }
+        },
+        "65": {
+          "timeDegree": 20,
+          "coeffByBondPower": {
+            "2": "256/32531625"
+          }
+        }
+      },
+      "zeroThroughTest": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        12,
+        16,
+        18,
+        20,
+        24,
+        32,
+        34,
+        36,
+        40,
+        48,
+        64,
+        66,
+        68,
+        72,
+        80,
+        96
+      ]
+    }
+  ],
+  "curves": [
+    {
+      "root": 3,
+      "bond": "1/32",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 2036500,
+      "upper": 6585570,
+      "witnessMask": 6,
+      "witnessTick": 124,
+      "competitorUpper": 4980233,
+      "sampleErrorPico": 2096,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        72753,
+        2321410
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 3,
+      "bond": "1/8",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 32147785,
+      "upper": 36747505,
+      "witnessMask": 6,
+      "witnessTick": 124,
+      "competitorUpper": 5303403,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        1170359,
+        3431160
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 3,
+      "bond": "1/2",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 403982453,
+      "upper": 408776694,
+      "witnessMask": 6,
+      "witnessTick": 124,
+      "competitorUpper": 140022531,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        19394363,
+        21873069
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 3,
+      "bond": "1",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 1351537296,
+      "upper": 1359431092,
+      "witnessMask": 9,
+      "witnessTick": 128,
+      "competitorUpper": 649816647,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        73292799,
+        76472288
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 3,
+      "bond": "3/2",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 2909786771,
+      "upper": 2922039232,
+      "witnessMask": 9,
+      "witnessTick": 128,
+      "competitorUpper": 681190727,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        134501355,
+        139072350
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 3,
+      "bond": "2",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 2270600466,
+      "upper": 2276008773,
+      "witnessMask": 6,
+      "witnessTick": 125,
+      "competitorUpper": 2059376934,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        165175075,
+        171753373
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 3,
+      "bond": "4",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 227176651,
+      "upper": 287762987,
+      "witnessMask": 6,
+      "witnessTick": 128,
+      "competitorUpper": 287762987,
+      "sampleErrorPico": 569,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        18680731,
+        47158740
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "1/32",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 558740100,
+      "upper": 563504090,
+      "witnessMask": 33,
+      "witnessTick": 128,
+      "competitorUpper": 31418108,
+      "sampleErrorPico": 2096,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        22509585,
+        24758840
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "1/8",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 8923045740,
+      "upper": 8927853018,
+      "witnessMask": 33,
+      "witnessTick": 128,
+      "competitorUpper": 425345851,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        358628992,
+        360888899
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "1/2",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 134426336645,
+      "upper": 134431885546,
+      "witnessMask": 33,
+      "witnessTick": 128,
+      "competitorUpper": 4958958348,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": 1551,
+      "randomProbeMeanPeak": [
+        5240718115,
+        5243238077
+      ],
+      "countAboveThreshold": [
+        1,
+        1
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "1",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 335518500094,
+      "upper": 335634107246,
+      "witnessMask": 33,
+      "witnessTick": 125,
+      "competitorUpper": 20472088369,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": 227,
+      "randomProbeMeanPeak": [
+        13035694025,
+        13042899153
+      ],
+      "countAboveThreshold": [
+        2,
+        2
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "3/2",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 220634580733,
+      "upper": 220646941316,
+      "witnessMask": 33,
+      "witnessTick": 116,
+      "competitorUpper": 27489289023,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": 541,
+      "randomProbeMeanPeak": [
+        10034820873,
+        10039300840
+      ],
+      "countAboveThreshold": [
+        4,
+        4
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "2",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 327954378964,
+      "upper": 328655925601,
+      "witnessMask": 33,
+      "witnessTick": 128,
+      "competitorUpper": 34060578998,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": 238,
+      "randomProbeMeanPeak": [
+        14388372769,
+        14419296205
+      ],
+      "countAboveThreshold": [
+        3,
+        3
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "4",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 162226326148,
+      "upper": 162327708114,
+      "witnessMask": 33,
+      "witnessTick": 120,
+      "competitorUpper": 24880340590,
+      "sampleErrorPico": 569,
+      "sufficientShots5pct": 1036,
+      "randomProbeMeanPeak": [
+        6818786130,
+        6847947775
+      ],
+      "countAboveThreshold": [
+        2,
+        2
+      ]
+    },
+    {
+      "root": 0,
+      "bond": "1",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "0",
+      "leafField": "2",
+      "lower": 0,
+      "upper": 7893795,
+      "witnessMask": 1,
+      "witnessTick": 0,
+      "competitorUpper": 7893795,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        0,
+        3132493
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 1,
+      "bond": "1",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "0",
+      "leafField": "2",
+      "lower": 0,
+      "upper": 8001917,
+      "witnessMask": 1,
+      "witnessTick": 0,
+      "competitorUpper": 8001917,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        0,
+        3132493
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 2,
+      "bond": "1",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "0",
+      "leafField": "2",
+      "lower": 0,
+      "upper": 8001917,
+      "witnessMask": 1,
+      "witnessTick": 0,
+      "competitorUpper": 8001917,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        0,
+        3132493
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 4,
+      "bond": "1",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "-1",
+      "leafField": "2",
+      "lower": 1351537296,
+      "upper": 1359431092,
+      "witnessMask": 17,
+      "witnessTick": 128,
+      "competitorUpper": 649816647,
+      "sampleErrorPico": 525,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        73292799,
+        76472288
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "24",
+      "ticks": 512,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 12763830521,
+      "upper": 12965394987,
+      "witnessMask": 33,
+      "witnessTick": 504,
+      "competitorUpper": 183504709,
+      "sampleErrorPico": 1922,
+      "sufficientShots5pct": 3141872,
+      "randomProbeMeanPeak": [
+        457244795,
+        522109541
+      ],
+      "countAboveThreshold": [
+        1,
+        1
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "32",
+      "ticks": 512,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 7429914277,
+      "upper": 7885346069,
+      "witnessMask": 33,
+      "witnessTick": 512,
+      "competitorUpper": 488529104,
+      "sampleErrorPico": 2096,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        265888732,
+        461943176
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "1",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "0",
+      "lower": 614976965949,
+      "upper": 615359994421,
+      "witnessMask": 33,
+      "witnessTick": 127,
+      "competitorUpper": 52876314466,
+      "sampleErrorPico": 263,
+      "sufficientShots5pct": 66,
+      "randomProbeMeanPeak": [
+        26612018751,
+        26628419073
+      ],
+      "countAboveThreshold": [
+        4,
+        4
+      ]
+    },
+    {
+      "root": 3,
+      "bond": "1",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "0",
+      "lower": 3682311372,
+      "upper": 3688500500,
+      "witnessMask": 6,
+      "witnessTick": 124,
+      "competitorUpper": 17858337,
+      "sampleErrorPico": 263,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        132063949,
+        135113844
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "2",
+      "ticks": 128,
+      "T": "3/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 8486238,
+      "upper": 8721915,
+      "witnessMask": 33,
+      "witnessTick": 128,
+      "competitorUpper": 237012,
+      "sampleErrorPico": 438,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        306298,
+        387882
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    },
+    {
+      "root": 5,
+      "bond": "1",
+      "ticks": 128,
+      "T": "9/4",
+      "rootField": "0",
+      "leafField": "2",
+      "lower": 0,
+      "upper": 7785228,
+      "witnessMask": 1,
+      "witnessTick": 0,
+      "competitorUpper": 7785228,
+      "sampleErrorPico": 263,
+      "sufficientShots5pct": null,
+      "randomProbeMeanPeak": [
+        0,
+        3038049
+      ],
+      "countAboveThreshold": [
+        0,
+        0
+      ]
+    }
+  ],
+  "firstCrossing": {
+    "low": "271/2048",
+    "high": "2169/16384",
+    "witness": {
+      "root": 5,
+      "bond": "2169/16384",
+      "ticks": 256,
+      "T": "9/4",
+      "rootField": "1",
+      "leafField": "2",
+      "lower": 10004434729,
+      "upper": 10007773006,
+      "witnessMask": 33,
+      "witnessTick": 256,
+      "competitorUpper": 472588672,
+      "sampleErrorPico": 1788141,
+      "sufficientShots5pct": 1220329387739,
+      "randomProbeMeanPeak": [
+        401775252,
+        405061449
+      ],
+      "countAboveThreshold": [
+        1,
+        1
+      ]
+    },
+    "subthresholdSlabs": [
+      {
+        "a": "0",
+        "b": "1/32",
+        "Ua": 0,
+        "Ub": 559042375,
+        "upper": 5115292375
+      },
+      {
+        "a": "1/32",
+        "b": "1/16",
+        "Ua": 559042375,
+        "Ub": 2234468790,
+        "upper": 6790718790
+      },
+      {
+        "a": "1/16",
+        "b": "3/32",
+        "Ua": 2234468790,
+        "Ub": 5024081419,
+        "upper": 9580331419
+      },
+      {
+        "a": "3/32",
+        "b": "7/64",
+        "Ua": 5024081419,
+        "Ub": 6835386205,
+        "upper": 7974448705
+      },
+      {
+        "a": "7/64",
+        "b": "15/128",
+        "Ua": 6835386205,
+        "Ub": 7844848260,
+        "upper": 8129613885
+      },
+      {
+        "a": "15/128",
+        "b": "1/8",
+        "Ua": 7844848260,
+        "Ub": 8923347328,
+        "upper": 9208112953
+      },
+      {
+        "a": "1/8",
+        "b": "33/256",
+        "Ua": 8923347328,
+        "Ub": 9488481587,
+        "upper": 9559672994
+      },
+      {
+        "a": "33/256",
+        "b": "67/512",
+        "Ua": 9488481587,
+        "Ub": 9777517687,
+        "upper": 9795315539
+      },
+      {
+        "a": "67/512",
+        "b": "135/1024",
+        "Ua": 9777517687,
+        "Ub": 9923684567,
+        "upper": 9928134030
+      },
+      {
+        "a": "135/1024",
+        "b": "271/2048",
+        "Ua": 9923684567,
+        "Ub": 9997242378,
+        "upper": 9998354744
+      }
+    ]
+  },
+  "sideCover": {
+    "root": 3,
+    "spacing": "1/8",
+    "ticks": 96,
+    "nodeUpper": [
+      0,
+      46577086,
+      137364453,
+      269875725,
+      418663377,
+      553395297,
+      644182182,
+      941754195,
+      1376483575,
+      1849819908,
+      2309053834,
+      2694347501,
+      2948508587,
+      3026957330,
+      2905968776,
+      2587588776,
+      2288914377,
+      2499663859,
+      2600095607,
+      2581260361,
+      2455384931,
+      2223023370,
+      1892289699,
+      1497772751,
+      1296263444,
+      1130155561,
+      892638592,
+      640444492,
+      467562957,
+      367577848,
+      359747246,
+      443463012,
+      465997254,
+      445257544
+    ],
+    "slabUpper": [
+      4496583496,
+      4662222586,
+      4848207151,
+      5016622051,
+      5130105658,
+      5502070674,
+      6045482399,
+      6637152815,
+      7211195223,
+      7692812306,
+      8010513664,
+      8108574593,
+      8108574593,
+      8108574593,
+      8108574593,
+      7957338900,
+      7574997439,
+      7574997439,
+      7574997439,
+      7574997439,
+      7551453381,
+      7394109094,
+      7103657143,
+      6690240054,
+      6197093869,
+      5945207235,
+      5737572381,
+      5440676170,
+      5125433545,
+      4909331626,
+      4907374498,
+      4907374498
+    ]
+  },
+  "coefficientTests": [
+    {
+      "root": 3,
+      "mask": 9,
+      "bondPower": 2,
+      "dimensionPerSign": 448,
+      "identicallyZero": true,
+      "checkedTimeCoefficients": 896
+    },
+    {
+      "root": 3,
+      "mask": 9,
+      "bondPower": 4,
+      "dimensionPerSign": 928,
+      "identicallyZero": false,
+      "firstTimeDegree": 30,
+      "coefficient": "-136189952/457867510121896875"
+    },
+    {
+      "root": 3,
+      "mask": 6,
+      "bondPower": 2,
+      "dimensionPerSign": 512,
+      "identicallyZero": false,
+      "firstTimeDegree": 18,
+      "coefficient": "-512/4465125"
+    },
+    {
+      "root": 5,
+      "mask": 33,
+      "bondPower": 2,
+      "dimensionPerSign": 504,
+      "identicallyZero": false,
+      "firstTimeDegree": 18,
+      "coefficient": "-502784/42567525"
+    }
+  ],
+  "susceptibility": [
+    {
+      "root": 3,
+      "mask": 6,
+      "time": "279/128",
+      "h": "1/32",
+      "lower": -2194645911,
+      "upper": -1983727927
+    },
+    {
+      "root": 5,
+      "mask": 33,
+      "time": "9/4",
+      "h": "1/32",
+      "lower": -572346872649,
+      "upper": -572092746572
+    }
+  ],
+  "audit": {
+    "cases": [
+      {
+        "root": 5,
+        "bond": "1/8",
+        "leafField": 2,
+        "comparisons": 476,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64
+        ],
+        "totalTicks": 64,
+        "maxSpectralDifference": 4.858145136177328e-13,
+        "independentIntegerNodes": 1820,
+        "integerMaxDifferencePico": 22435
+      },
+      {
+        "root": 5,
+        "bond": "2169/16384",
+        "leafField": 2,
+        "comparisons": 476,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64
+        ],
+        "totalTicks": 64,
+        "maxSpectralDifference": 2.7000139211558948e-11
+      },
+      {
+        "root": 5,
+        "bond": "-2",
+        "leafField": 2,
+        "comparisons": 476,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64
+        ],
+        "totalTicks": 64,
+        "maxSpectralDifference": 4.947990523857627e-13,
+        "independentIntegerNodes": 1820,
+        "integerMaxDifferencePico": 30658
+      },
+      {
+        "root": 5,
+        "bond": "32",
+        "leafField": 2,
+        "comparisons": 924,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64,
+          68,
+          72,
+          76,
+          80,
+          84,
+          88,
+          92,
+          96,
+          100,
+          104,
+          108,
+          112,
+          116,
+          120,
+          124,
+          128
+        ],
+        "totalTicks": 128,
+        "maxSpectralDifference": 4.848920146935593e-13
+      },
+      {
+        "root": 5,
+        "bond": "1",
+        "leafField": 0,
+        "comparisons": 476,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64
+        ],
+        "totalTicks": 64,
+        "maxSpectralDifference": 5.042425491965424e-13,
+        "independentIntegerNodes": 1820,
+        "integerMaxDifferencePico": 32820
+      },
+      {
+        "root": 3,
+        "bond": "3/2",
+        "leafField": 2,
+        "comparisons": 476,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64
+        ],
+        "totalTicks": 64,
+        "maxSpectralDifference": 4.98585913600096e-13,
+        "independentIntegerNodes": 1820,
+        "integerMaxDifferencePico": 21463
+      },
+      {
+        "root": 4,
+        "bond": "3/2",
+        "leafField": 2,
+        "comparisons": 476,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64
+        ],
+        "totalTicks": 64,
+        "maxSpectralDifference": 4.987385692659819e-13
+      },
+      {
+        "root": 0,
+        "bond": "2",
+        "leafField": 2,
+        "comparisons": 476,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64
+        ],
+        "totalTicks": 64,
+        "maxSpectralDifference": 9.853229343548264e-16
+      },
+      {
+        "root": 1,
+        "bond": "2",
+        "leafField": 2,
+        "comparisons": 476,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64
+        ],
+        "totalTicks": 64,
+        "maxSpectralDifference": 7.650130529057719e-16
+      },
+      {
+        "root": 2,
+        "bond": "2",
+        "leafField": 2,
+        "comparisons": 476,
+        "points": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64
+        ],
+        "totalTicks": 64,
+        "maxSpectralDifference": 1.3877787807814457e-15
+      }
+    ],
+    "maxSpectralDifference": 2.7000139211558948e-11
+  },
+  "strongReadoutNumerator": "40608/625",
+  "bridgeAudit": [
+    {
+      "seed": 7100,
+      "ringSize": 4,
+      "edges": [
+        [
+          0,
+          1,
+          -2
+        ],
+        [
+          1,
+          2,
+          -2
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "root": 3,
+      "fields": [
+        "1",
+        "-1/2",
+        "-1/2",
+        "-1",
+        "-1",
+        "1/2"
+      ],
+      "probeCount": 6,
+      "times": [
+        0.0,
+        0.125,
+        0.5,
+        1.0,
+        1.5
+      ],
+      "checks": [
+        {
+          "bond": "1/8",
+          "parityMaxDifference": 2.215675559691377e-15,
+          "sampledMaxAbsGap": 1.0979497722310785e-05,
+          "terminalUnattenuatedBound": "9/64"
+        },
+        {
+          "bond": "2",
+          "parityMaxDifference": 4.695706714089032e-15,
+          "sampledMaxAbsGap": 0.007342538704464045,
+          "terminalUnattenuatedBound": "2"
+        },
+        {
+          "bond": "8192",
+          "parityMaxDifference": 2.098970628382213e-12,
+          "sampledMaxAbsGap": 6.298461045250529e-11,
+          "terminalUnattenuatedBound": "11/2048"
+        }
+      ]
+    },
+    {
+      "seed": 7101,
+      "ringSize": 6,
+      "edges": [
+        [
+          0,
+          1,
+          -2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          -2
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          5,
+          0,
+          2
+        ],
+        [
+          6,
+          7,
+          2
+        ]
+      ],
+      "root": 2,
+      "fields": [
+        "1",
+        "1/2",
+        "1/2",
+        "-1/2",
+        "-1",
+        "1",
+        "-1",
+        "-1/2"
+      ],
+      "probeCount": 36,
+      "times": [
+        0.0,
+        0.125,
+        0.5,
+        1.0,
+        1.5
+      ],
+      "checks": [
+        {
+          "bond": "1/8",
+          "parityMaxDifference": 1.0685896612017132e-15,
+          "sampledMaxAbsGap": 1.3254430511381188e-05,
+          "terminalUnattenuatedBound": "9/64"
+        },
+        {
+          "bond": "2",
+          "parityMaxDifference": 1.0408340855860843e-15,
+          "sampledMaxAbsGap": 0.00019001042270930192,
+          "terminalUnattenuatedBound": "2"
+        },
+        {
+          "bond": "8192",
+          "parityMaxDifference": 6.65913504773197e-12,
+          "sampledMaxAbsGap": 3.773106308449343e-12,
+          "terminalUnattenuatedBound": "135/32768"
+        }
+      ]
+    },
+    {
+      "seed": 7102,
+      "ringSize": 4,
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          -1
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          -1
+        ]
+      ],
+      "root": 1,
+      "fields": [
+        "-1/2",
+        "1/2",
+        "-1",
+        "-1/2",
+        "-1/2",
+        "-1"
+      ],
+      "probeCount": 6,
+      "times": [
+        0.0,
+        0.125,
+        0.5,
+        1.0,
+        1.5
+      ],
+      "checks": [
+        {
+          "bond": "1/8",
+          "parityMaxDifference": 6.4965394175331426e-15,
+          "sampledMaxAbsGap": 0.0003675737724690357,
+          "terminalUnattenuatedBound": "9/64"
+        },
+        {
+          "bond": "2",
+          "parityMaxDifference": 4.130376596300778e-15,
+          "sampledMaxAbsGap": 0.013533211014013845,
+          "terminalUnattenuatedBound": "2"
+        },
+        {
+          "bond": "8192",
+          "parityMaxDifference": 1.0008497936669913e-12,
+          "sampledMaxAbsGap": 6.704275608041736e-11,
+          "terminalUnattenuatedBound": "19/8192"
+        }
+      ]
+    },
+    {
+      "seed": 7103,
+      "ringSize": 6,
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          0,
+          2
+        ],
+        [
+          6,
+          7,
+          1
+        ]
+      ],
+      "root": 2,
+      "fields": [
+        "1",
+        "1/2",
+        "1",
+        "-1/2",
+        "1",
+        "-1/2",
+        "1",
+        "-1/2"
+      ],
+      "probeCount": 36,
+      "times": [
+        0.0,
+        0.125,
+        0.5,
+        1.0,
+        1.5
+      ],
+      "checks": [
+        {
+          "bond": "1/8",
+          "parityMaxDifference": 1.0026701691145945e-15,
+          "sampledMaxAbsGap": 1.3122396628695993e-05,
+          "terminalUnattenuatedBound": "9/64"
+        },
+        {
+          "bond": "2",
+          "parityMaxDifference": 8.465450562766819e-16,
+          "sampledMaxAbsGap": 0.0007170147333554755,
+          "terminalUnattenuatedBound": "2"
+        },
+        {
+          "bond": "8192",
+          "parityMaxDifference": 1.0823278037697115e-12,
+          "sampledMaxAbsGap": 6.399337306387445e-11,
+          "terminalUnattenuatedBound": "25/4096"
+        }
+      ]
+    }
+  ]
+}

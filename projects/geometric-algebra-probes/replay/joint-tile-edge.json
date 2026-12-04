@@ -1,0 +1,24 @@
+{
+  "tile": 22,
+  "sign": 0,
+  "drift": "111/12500",
+  "rules": [
+    "old",
+    "guarded"
+  ],
+  "refinements": [
+    {
+      "steps": 64,
+      "budget": 255,
+      "nodes": 15,
+      "rootPico": [
+        48396704991,
+        50884919394
+      ],
+      "upperPico": [
+        48396704991,
+        49911397140
+      ]
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "structure": {
+    "queriesByRingSize": {
+      "4": 177,
+      "6": 14,
+      "3": 16,
+      "5": 24
+    },
+    "examples": [
+      {
+        "n": 4,
+        "roots": [
+          1,
+          3
+        ],
+        "active": 10,
+        "probe": 48,
+        "leafFields": 0,
+        "frontier": [
+          [
+            2,
+            2
+          ]
+        ],
+        "leadingTimes": [
+          {
+            "bidegree": [
+              2,
+              2
+            ],
+            "timeDegree": 12,
+            "paths": "3696",
+            "coefficient": "128/2025"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "roots": [
+          0,
+          2
+        ],
+        "active": 13,
+        "probe": 48,
+        "leafFields": 3,
+        "frontier": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "leadingTimes": [
+          {
+            "bidegree": [
+              0,
+              4
+            ],
+            "timeDegree": 28,
+            "paths": "23178480",
+            "coefficient": "256/6272287562165625"
+          },
+          {
+            "bidegree": [
+              2,
+              2
+            ],
+            "timeDegree": 12,
+            "paths": "3696",
+            "coefficient": "128/2025"
+          },
+          {
+            "bidegree": [
+              4,
+              0
+            ],
+            "timeDegree": 28,
+            "paths": "23178480",
+            "coefficient": "256/6272287562165625"
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "roots": [
+          0,
+          2
+        ],
+        "active": 61,
+        "probe": 1,
+        "leafFields": 3,
+        "frontier": [
+          [
+            0,
+            6
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "leadingTimes": [
+          {
+            "bidegree": [
+              0,
+              6
+            ],
+            "timeDegree": 66,
+            "paths": "13499741448772729920",
+            "coefficient": "-512/139897189650643441318415765921018423538489887713623046875"
+          },
+          {
+            "bidegree": [
+              4,
+              4
+            ],
+            "timeDegree": 54,
+            "paths": "28853379654900219482400",
+            "coefficient": "-2187367852377088/485728285849477497680106660739929774745927734375"
+          },
+          {
+            "bidegree": [
+              6,
+              0
+            ],
+            "timeDegree": 66,
+            "paths": "2312031988916636663275534821600",
+            "coefficient": "-8331365341861465628955904/13291892515551351367651850270114343096102173161632253471168212890625"
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "roots": [
+          1,
+          4
+        ],
+        "active": 54,
+        "probe": 192,
+        "leafFields": 3,
+        "frontier": []
+      },
+      {
+        "n": 4,
+        "roots": [
+          0,
+          1
+        ],
+        "active": 15,
+        "probe": 1,
+        "leafFields": 0,
+        "frontier": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "separated": {
+    "checks": 420,
+    "largeExample": [
+      [
+        64,
+        32
+      ]
+    ]
+  },
+  "matrix": [
+    [
+      12,
+      2,
+      2,
+      "128/2025"
+    ]
+  ],
+  "measurements": [
+    {
+      "a": "0",
+      "b": "1",
+      "leafWindow": {
+        "lower": 0,
+        "upper": 321,
+        "time": "0",
+        "pieces": 128,
+        "independentPeakProductLower": 0
+      },
+      "fullLeafInterval": [
+        0,
+        1461811
+      ],
+      "unrestrictedBest": [
+        1328865057708,
+        1329680307321
+      ],
+      "unrestrictedWitness": [
+        5,
+        118
+      ],
+      "spectralDifference": 6.253213907644646e-16,
+      "comparedSpectralValues": 195,
+      "sufficientShots": null
+    },
+    {
+      "a": "1",
+      "b": "0",
+      "leafWindow": {
+        "lower": 0,
+        "upper": 321,
+        "time": "0",
+        "pieces": 128,
+        "independentPeakProductLower": 0
+      },
+      "fullLeafInterval": [
+        0,
+        1461811
+      ],
+      "unrestrictedBest": [
+        1328865057708,
+        1329680307321
+      ],
+      "unrestrictedWitness": [
+        5,
+        118
+      ],
+      "spectralDifference": 1.7607516880813721e-15,
+      "comparedSpectralValues": 195,
+      "sufficientShots": null
+    },
+    {
+      "a": "1/8",
+      "b": "1/8",
+      "leafWindow": {
+        "lower": 4843332718,
+        "upper": 4843332793,
+        "time": "9/4",
+        "pieces": 128,
+        "independentPeakProductLower": 4843332718
+      },
+      "fullLeafInterval": [
+        4842741334,
+        4843981285
+      ],
+      "unrestrictedBest": [
+        1114339470674,
+        1114512155763
+      ],
+      "unrestrictedWitness": [
+        5,
+        120
+      ],
+      "spectralDifference": 5.334274688628682e-16,
+      "comparedSpectralValues": 195,
+      "sufficientShots": null
+    },
+    {
+      "a": "1/4",
+      "b": "1/4",
+      "leafWindow": {
+        "lower": 69348744273,
+        "upper": 69348744564,
+        "time": "9/4",
+        "pieces": 128,
+        "independentPeakProductLower": 69348744273
+      },
+      "fullLeafInterval": [
+        69348128965,
+        69349384594
+      ],
+      "unrestrictedBest": [
+        1192609461860,
+        1192617123690
+      ],
+      "unrestrictedWitness": [
+        5,
+        120
+      ],
+      "spectralDifference": 1.1102230246251565e-15,
+      "comparedSpectralValues": 195,
+      "sufficientShots": 6814
+    },
+    {
+      "a": "1/2",
+      "b": "1/2",
+      "leafWindow": {
+        "lower": 700677159242,
+        "upper": 700677160225,
+        "time": "9/4",
+        "pieces": 128,
+        "independentPeakProductLower": 700677159242
+      },
+      "fullLeafInterval": [
+        700676518976,
+        700677865833
+      ],
+      "unrestrictedBest": [
+        1449179879708,
+        1449356602717
+      ],
+      "unrestrictedWitness": [
+        5,
+        120
+      ],
+      "spectralDifference": 2.1649348980190553e-15,
+      "comparedSpectralValues": 195,
+      "sufficientShots": 51
+    },
+    {
+      "a": "1",
+      "b": "1",
+      "leafWindow": {
+        "lower": 1455478308118,
+        "upper": 1455663154756,
+        "time": "261/128",
+        "pieces": 128,
+        "independentPeakProductLower": 1455478308118
+      },
+      "fullLeafInterval": [
+        1455477694446,
+        1455853727727
+      ],
+      "unrestrictedBest": [
+        1652351341762,
+        1653402340496
+      ],
+      "unrestrictedWitness": [
+        5,
+        116
+      ],
+      "spectralDifference": 1.7763568394002505e-15,
+      "comparedSpectralValues": 195,
+      "sufficientShots": 12
+    },
+    {
+      "a": "1",
+      "b": "2",
+      "leafWindow": {
+        "lower": 889709394128,
+        "upper": 895456532712,
+        "time": "549/256",
+        "pieces": 128,
+        "independentPeakProductLower": 912777277230
+      },
+      "fullLeafInterval": [
+        889708762555,
+        890179164647
+      ],
+      "unrestrictedBest": [
+        1188497966690,
+        1188712567260
+      ],
+      "unrestrictedWitness": [
+        5,
+        42
+      ],
+      "spectralDifference": 1.3322676295501878e-15,
+      "comparedSpectralValues": 195,
+      "sufficientShots": 32
+    },
+    {
+      "a": "1/8",
+      "b": "29/8",
+      "leafWindow": {
+        "lower": 3970253810,
+        "upper": 4098537663,
+        "time": "243/128",
+        "pieces": 128,
+        "independentPeakProductLower": 12968167307
+      },
+      "fullLeafInterval": [
+        3969625494,
+        3997061988
+      ],
+      "unrestrictedBest": [
+        1273992390918,
+        1274714381702
+      ],
+      "unrestrictedWitness": [
+        5,
+        43
+      ],
+      "spectralDifference": 2.261212050935768e-15,
+      "comparedSpectralValues": 195,
+      "sufficientShots": null
+    }
+  ],
+  "diagonalCrossing": {
+    "ends": [
+      "2465/16384",
+      "9861/65536"
+    ],
+    "slabs": [
+      [
+        "0",
+        "1/64",
+        4200265952
+      ],
+      [
+        "1/64",
+        "1/32",
+        4218621572
+      ],
+      [
+        "1/32",
+        "3/64",
+        4297888382
+      ],
+      [
+        "3/64",
+        "1/16",
+        4510199900
+      ],
+      [
+        "1/16",
+        "5/64",
+        4954800539
+      ],
+      [
+        "5/64",
+        "3/32",
+        5756332743
+      ],
+      [
+        "3/32",
+        "7/64",
+        7062676630
+      ],
+      [
+        "7/64",
+        "1/8",
+        9042372793
+      ],
+      [
+        "1/8",
+        "17/128",
+        7193045587
+      ],
+      [
+        "17/128",
+        "9/64",
+        8732384849
+      ],
+      [
+        "9/64",
+        "37/256",
+        8812447083
+      ],
+      [
+        "37/256",
+        "19/128",
+        9749296292
+      ],
+      [
+        "19/128",
+        "153/1024",
+        9748710443
+      ],
+      [
+        "153/1024",
+        "77/512",
+        9998761251
+      ],
+      [
+        "77/512",
+        "2465/16384",
+        9998204891
+      ]
+    ],
+    "witness": {
+      "lower": 10002089064,
+      "upper": 10002089175,
+      "time": "9/4",
+      "pieces": 128,
+      "independentPeakProductLower": 10002089064
+    }
+  },
+  "timeCrossing": {
+    "ends": [
+      "994617/1048576",
+      "497313/524288"
+    ],
+    "prefixUpper": 9999172268,
+    "witness": {
+      "lower": 10000065095,
+      "upper": 10000065149,
+      "time": "497313/524288",
+      "pieces": 32,
+      "independentPeakProductLower": 10000065095
+    }
+  },
+  "leadingTest": {
+    "time": "9/4",
+    "bond": "3/20",
+    "coefficient": [
+      20579816567961,
+      20579816567962
+    ],
+    "leadingOnly": [
+      10418532137,
+      10418532138
+    ],
+    "actualWindow": {
+      "lower": 9881783097,
+      "upper": 9881783207,
+      "time": "9/4",
+      "pieces": 128,
+      "independentPeakProductLower": 9881783097
+    }
+  },
+  "calibration": {
+    "maxField": "1/64",
+    "uniformAxisUpper": 8398080000,
+    "uniformBothLower": 1447080228118,
+    "checks": [
+      {
+        "fields": [
+          "1/64",
+          "1",
+          "-1/64",
+          "1",
+          "0",
+          "0"
+        ],
+        "a": 0,
+        "b": 1,
+        "interval": [
+          0,
+          1464420
+        ]
+      },
+      {
+        "fields": [
+          "1/64",
+          "1",
+          "-1/64",
+          "1",
+          "0",
+          "0"
+        ],
+        "a": 1,
+        "b": 0,
+        "interval": [
+          0,
+          1464420
+        ]
+      },
+      {
+        "fields": [
+          "1/64",
+          "1",
+          "-1/64",
+          "1",
+          "0",
+          "0"
+        ],
+        "a": 1,
+        "b": 1,
+        "interval": [
+          1455110466208,
+          1455484939082
+        ]
+      },
+      {
+        "fields": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1"
+        ],
+        "a": 0,
+        "b": 1,
+        "interval": [
+          0,
+          1565632
+        ]
+      },
+      {
+        "fields": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1"
+        ],
+        "a": 1,
+        "b": 0,
+        "interval": [
+          0,
+          1565632
+        ]
+      },
+      {
+        "fields": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1"
+        ],
+        "a": 1,
+        "b": 1,
+        "interval": [
+          181741362243,
+          181746585554
+        ]
+      }
+    ]
+  },
+  "mixedSigns": {
+    "edges": [
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        0,
+        -1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        3,
+        5,
+        1
+      ]
+    ],
+    "target": [
+      0,
+      1
+    ],
+    "spectralValues": 99
+  },
+  "timing": {
+    "structural": [
+      {
+        "args": [
+          4,
+          [
+            1,
+            3
+          ],
+          10,
+          48,
+          0
+        ],
+        "frontier": [
+          [
+            2,
+            2
+          ]
+        ],
+        "ns": {
+          "compressed": [
+            96100,
+            92600,
+            89100,
+            92400,
+            89000
+          ],
+          "physical": [
+            105600,
+            99500,
+            102100,
+            98800,
+            96700
+          ]
+        }
+      },
+      {
+        "args": [
+          4,
+          [
+            0,
+            2
+          ],
+          13,
+          48,
+          3
+        ],
+        "frontier": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "ns": {
+          "compressed": [
+            831800,
+            836600,
+            816700,
+            826900,
+            816500
+          ],
+          "physical": [
+            2533900,
+            2514600,
+            2515200,
+            2509100,
+            2519300
+          ]
+        }
+      },
+      {
+        "args": [
+          6,
+          [
+            0,
+            2
+          ],
+          61,
+          1,
+          3
+        ],
+        "frontier": [
+          [
+            0,
+            6
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "ns": {
+          "compressed": [
+            2460000,
+            2526700,
+            2413300,
+            2487200,
+            2434200
+          ],
+          "physical": [
+            82909600,
+            82175600,
+            81941600,
+            80701600,
+            80621900
+          ]
+        }
+      }
+    ],
+    "thresholdNs": {
+      "arc": [
+        1844900,
+        1783200,
+        1805600,
+        1767700,
+        1710000,
+        1905500
+      ],
+      "local": [
+        12233300,
+        12173900,
+        12264800,
+        12246600,
+        12242800,
+        12244200
+      ],
+      "full": [
+        9614900,
+        9561200,
+        9595100,
+        9567500,
+        9638000,
+        9574000
+      ]
+    }
+  }
+}

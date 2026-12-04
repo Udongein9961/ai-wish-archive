@@ -1,0 +1,440 @@
+{
+  "shots": 1000000,
+  "delta": "17367/20000",
+  "ticks": [
+    54,
+    72
+  ],
+  "earlyWeight": "59/1000",
+  "lateWeights": [
+    "13/125",
+    "3/500"
+  ],
+  "knot": "263/10000",
+  "cut": "2925979/200000000",
+  "route": "7/139",
+  "fieldDepth": 8,
+  "proof": {
+    "fixed8800": {
+      "cutPico": 14629895000,
+      "riskUpperPico": [
+        49877086255,
+        49877279922
+      ],
+      "frontCounts": [
+        96,
+        6916
+      ],
+      "conditionalBEUpperPico": 565271409,
+      "conditionalFourier": {
+        "errorPico": 33141126,
+        "routeTailUpperPico": 0,
+        "lowFrequencyPico": 18905111,
+        "resonancePico": 10453200,
+        "remainderPico": 3782703
+      },
+      "earlyRange": [
+        50360,
+        50360
+      ]
+    },
+    "random8800": {
+      "cutPico": 14629895000,
+      "riskUpperPico": [
+        49927164025,
+        49926276781
+      ],
+      "frontCounts": [
+        96,
+        6916
+      ],
+      "conditionalBEUpperPico": 571627599,
+      "conditionalFourier": {
+        "errorPico": 49610303,
+        "routeTailUpperPico": 154,
+        "lowFrequencyPico": 19265259,
+        "resonancePico": 26550938,
+        "remainderPico": 3793978
+      },
+      "earlyRange": [
+        48960,
+        51760
+      ]
+    },
+    "fixed8820": {
+      "cutPico": 14629895000,
+      "riskUpperPico": [
+        49992847716,
+        49993428459
+      ],
+      "frontCounts": [
+        96,
+        6958
+      ],
+      "conditionalBEUpperPico": 565271409,
+      "conditionalFourier": {
+        "errorPico": 33141126,
+        "routeTailUpperPico": 0,
+        "lowFrequencyPico": 18905111,
+        "resonancePico": 10453200,
+        "remainderPico": 3782703
+      },
+      "earlyRange": [
+        50360,
+        50360
+      ]
+    },
+    "random8810": {
+      "cutPico": 14629895000,
+      "riskUpperPico": [
+        49985086368,
+        49984350028
+      ],
+      "frontCounts": [
+        96,
+        6909
+      ],
+      "conditionalBEUpperPico": 571627599,
+      "conditionalFourier": {
+        "errorPico": 49610303,
+        "routeTailUpperPico": 154,
+        "lowFrequencyPico": 19265259,
+        "resonancePico": 26550938,
+        "remainderPico": 3793978
+      },
+      "earlyRange": [
+        48960,
+        51760
+      ]
+    },
+    "random8815": {
+      "cutPico": 14629895000,
+      "riskUpperPico": [
+        50014250801,
+        50013279970
+      ],
+      "frontCounts": [
+        96,
+        6928
+      ],
+      "conditionalBEUpperPico": 571627599,
+      "conditionalFourier": {
+        "errorPico": 49610303,
+        "routeTailUpperPico": 154,
+        "lowFrequencyPico": 19265259,
+        "resonancePico": 26550938,
+        "remainderPico": 3793978
+      },
+      "earlyRange": [
+        48960,
+        51760
+      ]
+    }
+  },
+  "local": {
+    "earlyWeight": "7/100",
+    "lateWeight": "3/10",
+    "cutPico": 21548629819,
+    "oldTwoFieldsRiskUpperPico": [
+      47134715349,
+      47134715342
+    ],
+    "zeroNegativeRiskLowerPico": 996028461781
+  },
+  "allAffine": {
+    "mix": "7/250",
+    "laws": [
+      [
+        "10340559593/347500000000",
+        "7159440407/347500000000",
+        "157592954875323/695000000000000",
+        "163552779823323/695000000000000",
+        "165477045124677/695000000000000",
+        "173377220176677/695000000000000"
+      ],
+      [
+        "16518977419/556000000000",
+        "11481022581/556000000000",
+        "157635798766677/695000000000000",
+        "164642191786677/695000000000000",
+        "165434201233323/695000000000000",
+        "172287808213323/695000000000000"
+      ],
+      [
+        "16603232191/556000000000",
+        "11396767809/556000000000",
+        "137719145581677/695000000000000",
+        "145594350160677/695000000000000",
+        "185350854418323/695000000000000",
+        "191335649839323/695000000000000"
+      ]
+    ],
+    "biasUpperPico": 4999166868,
+    "driftUpperPico": 8795460212,
+    "chiSquaredUpperPico": 10158430,
+    "zUpperPico": 1597515347666,
+    "berryEsseenUpperPico": 3316326307,
+    "riskLowerPico": 51743395038,
+    "fixedQuotaLowerPico": 51144120638
+  },
+  "oldNegativeDiagonal": {
+    "fixedRiskPico": [
+      50177943794,
+      51460372943
+    ],
+    "iidRiskPico": [
+      50367544152,
+      51474989351
+    ]
+  },
+  "audit": {
+    "rows": [
+      {
+        "threshold": "-.002",
+        "cdfPico": [
+          29363971505,
+          29363971506
+        ],
+        "normalPico": [
+          29362202355,
+          29362202357
+        ],
+        "differenceUpperPico": 1769151
+      },
+      {
+        "threshold": "-.00174",
+        "cdfPico": [
+          50036541029,
+          50036541031
+        ],
+        "normalPico": [
+          50034590475,
+          50034590477
+        ],
+        "differenceUpperPico": 1950556
+      },
+      {
+        "threshold": "0",
+        "cdfPico": [
+          499995356226,
+          499995356228
+        ],
+        "normalPico": [
+          500000000000,
+          500000000000
+        ],
+        "differenceUpperPico": 4643774
+      },
+      {
+        "threshold": ".00174",
+        "cdfPico": [
+          949967423033,
+          949967423034
+        ],
+        "normalPico": [
+          949965409523,
+          949965409525
+        ],
+        "differenceUpperPico": 2013511
+      },
+      {
+        "threshold": ".002",
+        "cdfPico": [
+          970639649651,
+          970639649653
+        ],
+        "normalPico": [
+          970637797643,
+          970637797645
+        ],
+        "differenceUpperPico": 1852010
+      }
+    ],
+    "resonantCoefficient": "1259/23741",
+    "resonantErrorLowerPico": 398942180
+  },
+  "spectralMarginChecks": 168,
+  "replay": {
+    "seed": 28008800,
+    "trialsPerLaw": 16384,
+    "rationalChecks": 256,
+    "rows": [
+      {
+        "field": [
+          "17367/20000",
+          "0"
+        ],
+        "h": 0,
+        "fixed": false,
+        "newErrors": 806,
+        "oldErrors": 840,
+        "disagreements": 82
+      },
+      {
+        "field": [
+          "17367/20000",
+          "0"
+        ],
+        "h": 0,
+        "fixed": true,
+        "newErrors": 772,
+        "oldErrors": 805,
+        "disagreements": 53
+      },
+      {
+        "field": [
+          "17367/20000",
+          "0"
+        ],
+        "h": 1,
+        "fixed": false,
+        "newErrors": 137,
+        "oldErrors": 182,
+        "disagreements": 47
+      },
+      {
+        "field": [
+          "17367/20000",
+          "0"
+        ],
+        "h": 1,
+        "fixed": true,
+        "newErrors": 148,
+        "oldErrors": 182,
+        "disagreements": 34
+      },
+      {
+        "field": [
+          "17367/20000",
+          "17367/20000"
+        ],
+        "h": 0,
+        "fixed": false,
+        "newErrors": 84,
+        "oldErrors": 17,
+        "disagreements": 67
+      },
+      {
+        "field": [
+          "17367/20000",
+          "17367/20000"
+        ],
+        "h": 0,
+        "fixed": true,
+        "newErrors": 97,
+        "oldErrors": 20,
+        "disagreements": 77
+      },
+      {
+        "field": [
+          "17367/20000",
+          "17367/20000"
+        ],
+        "h": 1,
+        "fixed": false,
+        "newErrors": 780,
+        "oldErrors": 850,
+        "disagreements": 96
+      },
+      {
+        "field": [
+          "17367/20000",
+          "17367/20000"
+        ],
+        "h": 1,
+        "fixed": true,
+        "newErrors": 752,
+        "oldErrors": 821,
+        "disagreements": 79
+      },
+      {
+        "field": [
+          "8541/10000",
+          "8541/10000"
+        ],
+        "h": 0,
+        "fixed": false,
+        "newErrors": 118,
+        "oldErrors": 26,
+        "disagreements": 92
+      },
+      {
+        "field": [
+          "8541/10000",
+          "8541/10000"
+        ],
+        "h": 0,
+        "fixed": true,
+        "newErrors": 110,
+        "oldErrors": 32,
+        "disagreements": 78
+      },
+      {
+        "field": [
+          "8541/10000",
+          "8541/10000"
+        ],
+        "h": 1,
+        "fixed": false,
+        "newErrors": 814,
+        "oldErrors": 815,
+        "disagreements": 85
+      },
+      {
+        "field": [
+          "8541/10000",
+          "8541/10000"
+        ],
+        "h": 1,
+        "fixed": true,
+        "newErrors": 781,
+        "oldErrors": 789,
+        "disagreements": 52
+      },
+      {
+        "field": [
+          "0",
+          "0"
+        ],
+        "h": 0,
+        "fixed": false,
+        "newErrors": 0,
+        "oldErrors": 0,
+        "disagreements": 0
+      },
+      {
+        "field": [
+          "0",
+          "0"
+        ],
+        "h": 0,
+        "fixed": true,
+        "newErrors": 0,
+        "oldErrors": 0,
+        "disagreements": 0
+      },
+      {
+        "field": [
+          "0",
+          "0"
+        ],
+        "h": 1,
+        "fixed": false,
+        "newErrors": 27,
+        "oldErrors": 18,
+        "disagreements": 9
+      },
+      {
+        "field": [
+          "0",
+          "0"
+        ],
+        "h": 1,
+        "fixed": true,
+        "newErrors": 34,
+        "oldErrors": 30,
+        "disagreements": 4
+      }
+    ]
+  }
+}

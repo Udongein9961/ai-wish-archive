@@ -1,0 +1,370 @@
+{
+  "delta": "17367/20000",
+  "shots": 1000000,
+  "ticks": [
+    54,
+    72
+  ],
+  "weight": "7/125",
+  "slopes": [
+    "0",
+    "13/250"
+  ],
+  "knot": "1517/50000",
+  "proofBand": "2/625",
+  "fieldDepth": 5,
+  "negativeSegments": 4,
+  "matched": {
+    "route": "7/139",
+    "driftMillionths": 8519,
+    "rule": {
+      "cutPico": 12887974287,
+      "posLowerPico": 14636373191,
+      "negUpperPico": 11140491886,
+      "riskUpperPico": [
+        49998384353,
+        49995173744
+      ],
+      "positiveCorrectionPico": 91650378,
+      "atomUpperPico": 878837713,
+      "berryEsseenPico": 517858467,
+      "varianceUpperPico": 1121728692607
+    },
+    "nextGridRiskUpperPico": [
+      50003784562,
+      50000581669
+    ]
+  },
+  "sharedRoute": {
+    "route": "2/47",
+    "driftMillionths": 8478,
+    "rule": {
+      "cutPico": 12887879865,
+      "posLowerPico": 14638407470,
+      "negUpperPico": 11138195886,
+      "riskUpperPico": [
+        49997008005,
+        49993952263
+      ],
+      "positiveCorrectionPico": 84362704,
+      "atomUpperPico": 878837713,
+      "berryEsseenPico": 519823599,
+      "varianceUpperPico": 1124514436600
+    },
+    "nextGridRiskUpperPico": [
+      50001149676,
+      49998099375
+    ]
+  },
+  "thresholdOnly": {
+    "weight": "2/43",
+    "slopes": [
+      "-1/50",
+      "31/1000"
+    ],
+    "knot": "1459/50000",
+    "proofBand": "2/625",
+    "drift": "1689/200000",
+    "route": "2/47",
+    "rule": {
+      "cutPico": 11436026042,
+      "posLowerPico": 13170394933,
+      "negUpperPico": 9702487647,
+      "riskUpperPico": [
+        49978952058,
+        49976672372
+      ],
+      "positiveCorrectionPico": 83049774,
+      "atomUpperPico": 878837713,
+      "berryEsseenPico": 523440832,
+      "varianceUpperPico": 1103583393218
+    },
+    "oldNegativeDiagonal": {
+      "riskPico": [
+        50032146173,
+        50147553791
+      ],
+      "missingMassUpperPico": 9632442,
+      "binExitUpperPico": 1
+    },
+    "audit": {
+      "seed": 26086835,
+      "trialsPerLaw": 16384,
+      "meanChecks": 70,
+      "countChecks": 160,
+      "rows": [
+        {
+          "fields": [
+            "17367/20000",
+            "0"
+          ],
+          "hypothesis": 0,
+          "errors": 756,
+          "oldErrors": 797,
+          "disagree": 49
+        },
+        {
+          "fields": [
+            "17367/20000",
+            "0"
+          ],
+          "hypothesis": 1,
+          "errors": 142,
+          "oldErrors": 163,
+          "disagree": 23
+        },
+        {
+          "fields": [
+            "17367/20000",
+            "17367/20000"
+          ],
+          "hypothesis": 0,
+          "errors": 22,
+          "oldErrors": 14,
+          "disagree": 8
+        },
+        {
+          "fields": [
+            "17367/20000",
+            "17367/20000"
+          ],
+          "hypothesis": 1,
+          "errors": 798,
+          "oldErrors": 835,
+          "disagree": 39
+        },
+        {
+          "fields": [
+            "0",
+            "0"
+          ],
+          "hypothesis": 0,
+          "errors": 0,
+          "oldErrors": 0,
+          "disagree": 0
+        },
+        {
+          "fields": [
+            "0",
+            "0"
+          ],
+          "hypothesis": 1,
+          "errors": 479,
+          "oldErrors": 77,
+          "disagree": 402
+        },
+        {
+          "fields": [
+            "121569/160000",
+            "52101/80000"
+          ],
+          "hypothesis": 0,
+          "errors": 9,
+          "oldErrors": 9,
+          "disagree": 0
+        },
+        {
+          "fields": [
+            "121569/160000",
+            "52101/80000"
+          ],
+          "hypothesis": 1,
+          "errors": 478,
+          "oldErrors": 499,
+          "disagree": 23
+        },
+        {
+          "fields": [
+            "-5789/20000",
+            "2481/5000"
+          ],
+          "hypothesis": 0,
+          "errors": 0,
+          "oldErrors": 0,
+          "disagree": 0
+        },
+        {
+          "fields": [
+            "-5789/20000",
+            "2481/5000"
+          ],
+          "hypothesis": 1,
+          "errors": 362,
+          "oldErrors": 0,
+          "disagree": 362
+        }
+      ]
+    }
+  },
+  "oldFeasibleMillionths": 8283,
+  "matchedComparisonAt8500": {
+    "new": {
+      "cutPico": 12887974287,
+      "posLowerPico": 14637437191,
+      "negUpperPico": 11139427886,
+      "riskUpperPico": [
+        49895869923,
+        49892512759
+      ],
+      "positiveCorrectionPico": 91650378,
+      "atomUpperPico": 878837713,
+      "berryEsseenPico": 517858467,
+      "varianceUpperPico": 1121728692607
+    },
+    "oldNegativeDiagonal": {
+      "riskPico": [
+        50284397623,
+        50400422140
+      ],
+      "missingMassUpperPico": 9752615,
+      "binExitUpperPico": 1
+    }
+  },
+  "matchedNegativeDiagonalAt8800": {
+    "riskPico": [
+      50362319652,
+      51480227540
+    ],
+    "binExitUpperPico": 13689
+  },
+  "comparison": {
+    "drift": "4239/500000",
+    "rule": {
+      "cutPico": 12887879865,
+      "posLowerPico": 14638407470,
+      "negUpperPico": 11138195886,
+      "riskUpperPico": [
+        49997008005,
+        49993952263
+      ],
+      "positiveCorrectionPico": 84362704,
+      "atomUpperPico": 878837713,
+      "berryEsseenPico": 519823599,
+      "varianceUpperPico": 1124514436600
+    },
+    "oldNegativeDiagonal": {
+      "riskPico": [
+        50183378513,
+        50299191965
+      ],
+      "missingMassUpperPico": 9712000,
+      "binExitUpperPico": 1
+    },
+    "oldDiagonalNormalInterval": {
+      "riskPico": [
+        49702996275,
+        50817909309
+      ],
+      "binExitUpperPico": 1
+    },
+    "fullBandMissMethodPosUpperPico": 68221338350,
+    "audit": {
+      "seed": 26086835,
+      "trialsPerLaw": 16384,
+      "meanChecks": 70,
+      "countChecks": 160,
+      "rows": [
+        {
+          "fields": [
+            "17367/20000",
+            "0"
+          ],
+          "hypothesis": 0,
+          "errors": 814,
+          "oldErrors": 839,
+          "disagree": 65
+        },
+        {
+          "fields": [
+            "17367/20000",
+            "0"
+          ],
+          "hypothesis": 1,
+          "errors": 165,
+          "oldErrors": 156,
+          "disagree": 15
+        },
+        {
+          "fields": [
+            "17367/20000",
+            "17367/20000"
+          ],
+          "hypothesis": 0,
+          "errors": 21,
+          "oldErrors": 10,
+          "disagree": 11
+        },
+        {
+          "fields": [
+            "17367/20000",
+            "17367/20000"
+          ],
+          "hypothesis": 1,
+          "errors": 824,
+          "oldErrors": 832,
+          "disagree": 48
+        },
+        {
+          "fields": [
+            "0",
+            "0"
+          ],
+          "hypothesis": 0,
+          "errors": 0,
+          "oldErrors": 0,
+          "disagree": 0
+        },
+        {
+          "fields": [
+            "0",
+            "0"
+          ],
+          "hypothesis": 1,
+          "errors": 17,
+          "oldErrors": 75,
+          "disagree": 58
+        },
+        {
+          "fields": [
+            "121569/160000",
+            "52101/80000"
+          ],
+          "hypothesis": 0,
+          "errors": 7,
+          "oldErrors": 6,
+          "disagree": 1
+        },
+        {
+          "fields": [
+            "121569/160000",
+            "52101/80000"
+          ],
+          "hypothesis": 1,
+          "errors": 413,
+          "oldErrors": 486,
+          "disagree": 77
+        },
+        {
+          "fields": [
+            "-5789/20000",
+            "2481/5000"
+          ],
+          "hypothesis": 0,
+          "errors": 0,
+          "oldErrors": 0,
+          "disagree": 0
+        },
+        {
+          "fields": [
+            "-5789/20000",
+            "2481/5000"
+          ],
+          "hypothesis": 1,
+          "errors": 67,
+          "oldErrors": 0,
+          "disagree": 67
+        }
+      ]
+    }
+  }
+}

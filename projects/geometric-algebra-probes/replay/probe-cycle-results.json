@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "graphs": 1073,
+    "targets": 5619,
+    "probeCases": 195776,
+    "blind": 173448,
+    "fourth": 22196,
+    "sixth": 132
+  },
+  "signedCounterexample": {
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "probeFlips": [
+      0,
+      1
+    ],
+    "target": 0,
+    "identicalGapHistograms": true
+  },
+  "delayed": {
+    "weights": [
+      1,
+      1,
+      1,
+      6,
+      2,
+      -3
+    ],
+    "afterFlip": [
+      -1,
+      1,
+      1,
+      6,
+      2,
+      -3
+    ],
+    "moments": [
+      [
+        208,
+        71296,
+        26503168
+      ],
+      [
+        208,
+        71296,
+        30926848
+      ]
+    ],
+    "firstDifference": 6
+  }
+}

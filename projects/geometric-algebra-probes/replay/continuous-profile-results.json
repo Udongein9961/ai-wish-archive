@@ -1,0 +1,561 @@
+{
+  "scale": 10000000,
+  "objectiveScale": 100000000000000,
+  "cases": [
+    {
+      "delta": "109/100",
+      "budget": 10000000,
+      "ticks": [
+        65,
+        72
+      ],
+      "shares": [
+        206,
+        4201
+      ],
+      "seed": 20261221,
+      "tests": [
+        {
+          "fields": [
+            "17/16",
+            "1/16"
+          ],
+          "bias": [
+            [
+              "-1/200",
+              "1/200",
+              "-1/200"
+            ],
+            [
+              "-1/200",
+              "1/200",
+              "1/200"
+            ]
+          ],
+          "population": {
+            "label": 0,
+            "beforeTangent": 0,
+            "tangentCells": 0,
+            "depth": 1,
+            "examined": 146,
+            "KLInterval": [
+              [
+                0,
+                1409794
+              ],
+              [
+                58026147,
+                181497322
+              ]
+            ]
+          },
+          "sample": {
+            "hypothesis": 0,
+            "replicates": 128,
+            "coarseErrors": 126,
+            "coarseSolverUnresolved": 0,
+            "scoreErrors": 4,
+            "certifiedCorrect": 125,
+            "certifiedWrong": 2,
+            "unresolved": 1,
+            "beforeJointBound": {
+              "correct": 123,
+              "wrong": 1,
+              "unresolved": 4
+            },
+            "unresolvedBeforeTangent": 2,
+            "maxDepth": 4,
+            "maxExamined": 402,
+            "firstDecision": {
+              "label": 0,
+              "beforeTangent": 0,
+              "tangentCells": 0,
+              "depth": 1,
+              "examined": 146,
+              "KLInterval": [
+                [
+                  0,
+                  317704
+                ],
+                [
+                  67182543,
+                  198759333
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "independentCoverChecks": 360
+    },
+    {
+      "delta": "433/500",
+      "budget": 1000000,
+      "ticks": [
+        72
+      ],
+      "shares": [
+        1
+      ],
+      "seed": 20261222,
+      "tests": [
+        {
+          "fields": [
+            "433/500",
+            "0"
+          ],
+          "bias": [
+            [
+              "-1/200",
+              "-1/200",
+              "-1127311569/19531250000000"
+            ]
+          ],
+          "population": {
+            "label": 0,
+            "beforeTangent": 0,
+            "tangentCells": 0,
+            "depth": 0,
+            "examined": 56,
+            "KLInterval": [
+              [
+                0,
+                191777500
+              ],
+              [
+                516361248,
+                790954434
+              ]
+            ]
+          },
+          "sample": {
+            "hypothesis": 0,
+            "replicates": 128,
+            "coarseErrors": 6,
+            "coarseSolverUnresolved": 0,
+            "scoreErrors": 8,
+            "certifiedCorrect": 118,
+            "certifiedWrong": 8,
+            "unresolved": 2,
+            "beforeJointBound": {
+              "correct": 117,
+              "wrong": 7,
+              "unresolved": 4
+            },
+            "unresolvedBeforeTangent": 2,
+            "maxDepth": 4,
+            "maxExamined": 476,
+            "firstDecision": {
+              "label": 0,
+              "beforeTangent": 0,
+              "tangentCells": 0,
+              "depth": 0,
+              "examined": 56,
+              "KLInterval": [
+                [
+                  0,
+                  163015385
+                ],
+                [
+                  566464140,
+                  852926909
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "433/500",
+            "1715/2048"
+          ],
+          "bias": [
+            [
+              "1/200",
+              "1/200",
+              "1127311569/19531250000000"
+            ]
+          ],
+          "population": {
+            "label": 1,
+            "beforeTangent": 1,
+            "tangentCells": 0,
+            "depth": 0,
+            "examined": 56,
+            "KLInterval": [
+              [
+                549925448,
+                1401765071
+              ],
+              [
+                0,
+                21785278
+              ]
+            ]
+          },
+          "sample": {
+            "hypothesis": 1,
+            "replicates": 128,
+            "coarseErrors": 7,
+            "coarseSolverUnresolved": 0,
+            "scoreErrors": 6,
+            "certifiedCorrect": 121,
+            "certifiedWrong": 4,
+            "unresolved": 3,
+            "beforeJointBound": {
+              "correct": 121,
+              "wrong": 4,
+              "unresolved": 3
+            },
+            "unresolvedBeforeTangent": 3,
+            "maxDepth": 4,
+            "maxExamined": 464,
+            "firstDecision": {
+              "label": 1,
+              "beforeTangent": 1,
+              "tangentCells": 0,
+              "depth": 0,
+              "examined": 56,
+              "KLInterval": [
+                [
+                  1146773940,
+                  2247120202
+                ],
+                [
+                  0,
+                  15489266
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "independentCoverChecks": 180
+    },
+    {
+      "delta": "221/200",
+      "budget": 10000000,
+      "ticks": [
+        66,
+        72
+      ],
+      "shares": [
+        36,
+        697
+      ],
+      "seed": 20261223,
+      "tests": [
+        {
+          "fields": [
+            "221/200",
+            "0"
+          ],
+          "bias": [
+            [
+              "-315920316663/95367431640625",
+              "82912534497/19531250000000",
+              "144872199/9765625000000"
+            ],
+            [
+              "-1/200",
+              "91693487889/19531250000000",
+              "75153807/4882812500000"
+            ]
+          ],
+          "population": {
+            "label": 0,
+            "beforeTangent": 0,
+            "tangentCells": 0,
+            "depth": 2,
+            "examined": 222,
+            "KLInterval": [
+              [
+                0,
+                4703529
+              ],
+              [
+                60205399,
+                112039792
+              ]
+            ]
+          },
+          "sample": {
+            "hypothesis": 0,
+            "replicates": 128,
+            "coarseErrors": 1,
+            "coarseSolverUnresolved": 0,
+            "scoreErrors": 2,
+            "certifiedCorrect": 126,
+            "certifiedWrong": 0,
+            "unresolved": 2,
+            "beforeJointBound": {
+              "correct": 126,
+              "wrong": 0,
+              "unresolved": 2
+            },
+            "unresolvedBeforeTangent": 2,
+            "maxDepth": 4,
+            "maxExamined": 410,
+            "firstDecision": {
+              "label": 0,
+              "beforeTangent": 0,
+              "tangentCells": 0,
+              "depth": 2,
+              "examined": 222,
+              "KLInterval": [
+                [
+                  0,
+                  64
+                ],
+                [
+                  159892672,
+                  247440714
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "221/200",
+            "53/128"
+          ],
+          "bias": [
+            [
+              "315920316663/95367431640625",
+              "-82912534497/19531250000000",
+              "-144872199/9765625000000"
+            ],
+            [
+              "1/200",
+              "-91693487889/19531250000000",
+              "-75153807/4882812500000"
+            ]
+          ],
+          "population": {
+            "label": 1,
+            "beforeTangent": 1,
+            "tangentCells": 0,
+            "depth": 2,
+            "examined": 214,
+            "KLInterval": [
+              [
+                67044945,
+                107491116
+              ],
+              [
+                0,
+                6502749
+              ]
+            ]
+          },
+          "sample": {
+            "hypothesis": 1,
+            "replicates": 128,
+            "coarseErrors": 11,
+            "coarseSolverUnresolved": 0,
+            "scoreErrors": 5,
+            "certifiedCorrect": 125,
+            "certifiedWrong": 2,
+            "unresolved": 1,
+            "beforeJointBound": {
+              "correct": 125,
+              "wrong": 2,
+              "unresolved": 1
+            },
+            "unresolvedBeforeTangent": 1,
+            "maxDepth": 4,
+            "maxExamined": 366,
+            "firstDecision": {
+              "label": 1,
+              "beforeTangent": 1,
+              "tangentCells": 0,
+              "depth": 2,
+              "examined": 218,
+              "KLInterval": [
+                [
+                  42716380,
+                  75912124
+                ],
+                [
+                  1492783,
+                  18186979
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "independentCoverChecks": 360
+    }
+  ],
+  "zeroTime": {
+    "label": null,
+    "beforeTangent": null,
+    "tangentCells": 360,
+    "depth": 1,
+    "examined": 450,
+    "KLInterval": [
+      [
+        0,
+        1785
+      ],
+      [
+        0,
+        1785
+      ]
+    ]
+  },
+  "refinedAdaptiveLowerBounds": [
+    {
+      "plus": [
+        "1739/2000",
+        "0"
+      ],
+      "minus": [
+        "1739/2000",
+        "1707/2048"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 1648714921,
+      "spectralAuditTimes": 33,
+      "budget": 1000000,
+      "delta": "1739/2000",
+      "minimaxErrorLowerPico": 49602953350
+    },
+    {
+      "plus": [
+        "3479/4000",
+        "0"
+      ],
+      "minus": [
+        "3479/4000",
+        "1711/2048"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 1641231316,
+      "spectralAuditTimes": 33,
+      "budget": 1000000,
+      "delta": "3479/4000",
+      "minimaxErrorLowerPico": 50374631609
+    },
+    {
+      "plus": [
+        "2231/2000",
+        "0"
+      ],
+      "minus": [
+        "2231/2000",
+        "849/2048"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 522923888,
+      "spectralAuditTimes": 33,
+      "budget": 10000000,
+      "delta": "2231/2000",
+      "minimaxErrorLowerPico": 49101295606
+    },
+    {
+      "plus": [
+        "4463/4000",
+        "0"
+      ],
+      "minus": [
+        "4463/4000",
+        "53/128"
+      ],
+      "timeCells": 1152,
+      "worstCell": 1151,
+      "coinMeanUpperPico": 519068380,
+      "spectralAuditTimes": 33,
+      "budget": 10000000,
+      "delta": "4463/4000",
+      "minimaxErrorLowerPico": 50353220911
+    }
+  ],
+  "refinedScoreCertificates": [
+    {
+      "delta": "17269/20000",
+      "budget": 1000000,
+      "earlyTick": 72,
+      "conditionalEarlyProbability": "0",
+      "lateShort": "45/2048",
+      "earlyShort": "0",
+      "lateLong": "0",
+      "thresholdPico": 1888178078,
+      "marginPico": 1615704625,
+      "nominalMeanIntervalsPico": [
+        [
+          8503882703,
+          16444224053
+        ],
+        [
+          -6114496804,
+          -4727526548
+        ]
+      ],
+      "varianceIntervalsPico": [
+        [
+          958127686926,
+          959026312011
+        ],
+        [
+          958464013555,
+          959038589205
+        ]
+      ],
+      "overrideBandPico": 0,
+      "categoricalErrorUpperPico": [
+        49986829487,
+        49982757253
+      ],
+      "routedErrorUpperPico": [
+        53167155613,
+        52990213269
+      ]
+    },
+    {
+      "delta": "877/800",
+      "budget": 10000000,
+      "earlyTick": 66,
+      "conditionalEarlyProbability": "36/733",
+      "lateShort": "-43/2048",
+      "earlyShort": "-27/512",
+      "lateLong": "0",
+      "thresholdPico": 3212554046,
+      "marginPico": 512166166,
+      "nominalMeanIntervalsPico": [
+        [
+          8724720212,
+          13641935537
+        ],
+        [
+          -11155918803,
+          -2299612120
+        ]
+      ],
+      "varianceIntervalsPico": [
+        [
+          960333393030,
+          961084440919
+        ],
+        [
+          960419901078,
+          961098314459
+        ]
+      ],
+      "overrideBandPico": 0,
+      "categoricalErrorUpperPico": [
+        49417274713,
+        49418097802
+      ],
+      "routedErrorUpperPico": [
+        52638358465,
+        52675549122
+      ]
+    }
+  ]
+}
