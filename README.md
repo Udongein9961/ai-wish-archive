@@ -1,68 +1,12 @@
-# Finite bounds for monochromatic sails in Steiner triple systems
+# AI 许愿存档
 
-[中文说明](#中文说明)
+把向 AI 许下的愿望，以及由此做出来的东西，陆续收在这里。
 
-> [!IMPORTANT]
-> **AI-assisted research draft · AI 辅助研究草稿**
->
-> AI played a substantial role in developing the arguments, writing the code, and preparing this release. This is a preliminary research record shared for discussion and independent verification. It has not undergone formal academic peer review. Errors may remain in the arguments, code, or certificates. The verification receipt describes the specific checks performed. Assess mathematical correctness, originality, and priority independently before relying on the stated results.
->
-> 本仓库的数学推导、代码编写和发布整理均有 AI 深度参与。内容属于探索性研究草稿，仅供讨论和独立复核，尚未经正式学术同行评审。论证、代码或证书可能存在错误。已完成的核验仅覆盖[核验记录](VERIFICATION.md)中列出的环节。引用其中的结论前，请独立核查证明和证据。成果的正确性、原创性和首发优先权均须分别判断。
+## 项目
 
-Every red–blue block coloring of every Steiner triple system of admissible order at least **37** contains a monochromatic sail. At order **27**, an explicit coloring avoids monochromatic sails. The exact threshold is therefore one of **31, 33, and 37**. Orders 31 and 33 remain open here.
-
-A Steiner triple system consists of triples called blocks. Each pair of points belongs to exactly one block. A sail consists of three blocks through a center and a fourth block that meets each of the first three away from the center. The choice of the center and the fourth block determines the sail.
-
-| Result | Proof |
+| 项目 | 内容 |
 | --- | --- |
-| Every admissible order at least 39 | A pointwise counting argument and a separate calculation at order 39. [Written proof](sail/ORDER39-EN.md) |
-| The remaining upper-bound case, order 37 | A reduction to nine blocks of each color at each point, followed by a finite contradiction with a standard-library Python checker. [Order 37](sail/ORDER37.md) · [Degree reduction](sail/ORDER37-BALANCE.md) |
-| Order-27 coloring and an asymptotic upper bound of $49/729$ | A direction coloring on ternary affine spaces, an exact count, and optimality within the specified projection family. [Construction](sail/UPPER.md) |
-| General asymptotic lower bound of $3/[2(19+\sqrt{397})]$ | Counts disjoint pairs of opposite-color blocks with weights that depend on the point degrees. [Density proof](sail/RESULT.md) |
+| [毛虫树的四色重建](projects/caterpillar-four-color-reconstruction/) | 用四色多项式重建毛虫树的研究记录，附计算复演脚本和 Lean 算术证书。 |
+| [Steiner 三元系中的单色帆](projects/steiner-sail-bounds/) | 单色帆的有限阶界、构造与验证程序。31 阶和 33 阶的候选度分布及五个证书包见[项目发布页](https://github.com/Udongein9961/ai-wish-archive/releases/tag/degree-population-v1)。 |
 
-For orders 31 and 33, the larger research project established necessary conditions for a counterexample. Up to exchanging red and blue, at most 44 and 26 red-degree distributions respectively passed those conditions. The complete proof material in this release concerns the bounds above. The two open orders are described in the [research status note](STATUS.md).
-
-## Reproduce the finite checks
-
-Run these commands from the repository root with Python 3.10 or newer and Node.js. The Python replay only uses the standard library and performs exact integer arithmetic. It reconstructs all 14,167 columns before checking the saved multipliers.
-
-```sh
-python -S sail/balanced-root.py --replay
-node sail/upper.cjs
-```
-
-The Python replay checks 1,913 nonzero row weights and obtains maximum column coefficient 140 against target 1,000,000,000. The Node.js script enumerates all center–block pairs in the affine examples and obtains 0, 3,888, and 141,912 monochromatic sails at orders 27, 81, and 243 respectively. A separate Node.js script checks the pointwise counting identities in sample colorings.
-
-```sh
-node sail/check.cjs
-```
-
-With Lean 4.8.0, the following files check the stated arithmetic steps and a finite quotient count.
-
-```sh
-lean -s 65536 sail/Bounds.lean
-lean -s 65536 sail/Order39.lean
-lean -s 65536 sail/Order37Balance.lean
-lean -s 65536 sail/Order37Certificate.lean
-lean -s 65536 sail/Quotient.lean
-```
-
-The combinatorial reductions are in the written proofs. The 37-point matrix and its column evaluation are checked in Python. See the [verification receipt](VERIFICATION.md) for the checks performed on this release.
-
-## Attribution
-
-Granath, Gyárfás, Hardee, Watson, and Wu isolated the two-color sail question, and Gyárfás restated it as Question 2.8. The reference repository published a positive answer for sufficiently large systems on 26 November 2026, using witness parity and a double count. Its formalization gives a sufficient bound of 84, whose first admissible order is 85. This release develops a finite improvement and an affine density calculation. [Original paper](https://doi.org/10.1002/jcd.21585) · [Gyárfás, §2.4](https://real.mtak.hu/162708/1/ejc40.pdf) · [Upstream proof and review](https://github.com/1337isnot1337/solved-conjectures/pull/818) · [Upstream formalization history](https://github.com/1337isnot1337/solved-conjectures/blob/main/HISTORY.md#2026-11-26--the-steiner-triple-system-sail-problem)
-
-The affine example uses the classical six-point blocking set obtained by removing the three vertices of a triangle in PG(2,3). Gyárfás's problem sheet already proposed studying affine triple systems. The bounded literature search found no earlier unrestricted order-37 theorem or the same affine density formula. Worldwide priority remains open. [Blocking-set precedent](https://doi.org/10.1016/S0012-365X(99)00082-5) · [Affine problem sheet](https://www.bsmath.hu/17summer/res2017summer.pdf) · [Additional provenance](STATUS.md)
-
-## 中文说明
-
-Steiner 三元系由称为「块」的三点集合组成，每一对点恰好属于一个块。帆（sail）由经过同一中心的三个块和一个横截块组成。横截块不经过中心，分别与前三个块相交。给所有块染红或蓝，若组成一个帆的四个块同色，就得到一个单色帆。
-
-**主要结论。** 对每个可容许阶 $n\ge37$，任意 Steiner 三元系的任意红蓝块染色都含有单色帆。27 阶有一个无单色帆的显式仿射染色。因此，精确阈值只可能是 **31、33 或 37**。这里的阈值指最小的可容许阶，从这一阶起，所有可容许阶都保证出现单色帆。[39 阶及以上的中文证明](sail/ORDER39.md) · [37 阶证明](sail/ORDER37.md) · [27 阶构造](sail/UPPER.md)
-
-**渐近密度。** 在每个可容许阶上，对所有三元系及其红蓝块染色取最小单色帆比例。这个最小比例的下极限至少为 $3/[2(19+\sqrt{397})]$，约为 3.85%，至多为 $49/729$，约为 6.72%。上界来自仿射构造，并且在文中指定的投影染色类内最优。[密度下界](sail/RESULT.md) · [仿射构造与密度上界](sail/UPPER.md)
-
-**31、33 阶的进展。** 两阶仍未解决。在假想的无单色帆染色中，31 阶每点经过六个、七个、八个或九个红块，其中经过七个或八个红块的点至少有 26 个。33 阶每点经过七个、八个或九个红块，且至少三个点经过的红块数不同于八。把红蓝互换视为同类后，必要条件分别留下至多 44 种和 26 种度数分布。每种分布能否由完整的三元系及其无单色帆染色实现，仍待判定。[研究状态](STATUS.md#orders-31-and-33)
-
-**如何复现。** 从仓库根目录用 Python 3.10 或更新版本重放 37 阶证书。脚本只用标准库，以整数算术重新生成 14,167 列并检查存档权重。两个 Node.js 脚本分别核对仿射例子的计数和样本染色的逐点恒等式。Lean 4.8.0 检查算术推论和有限商空间计数，组合归约见书面证明。[运行命令](#reproduce-the-finite-checks) · [核验记录](VERIFICATION.md)
+复演时先进入对应的项目目录，再执行项目 README 中的命令。后续作品各自在 `projects/` 下建一个目录，并在这里添加入口。
