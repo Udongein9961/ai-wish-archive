@@ -1,0 +1,1283 @@
+[
+ {
+  "source": "bqc",
+  "path": "raw/bqc/c2h4_cas2e2o_augccpvdz_planar_0deg/hamiltonian.npz",
+  "blob": "19f4dcb16eb0895bf54687a410240cecfff5fd98",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/c2h4_cas2e2o_augccpvdz_planar_0deg/hamiltonian.npz",
+  "sha256": "9f0536f350c9acd358af1da0f5f911fa6b05b3f7e6f059661a31648e34a7f0f3"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/c2h4_cas2e2o_augccpvdz_planar_0deg/inputs/source_integrals.npz",
+  "blob": "985b342506e9a128269b2eae5218158e1d511dcc",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/c2h4_cas2e2o_augccpvdz_planar_0deg/inputs/source_integrals.npz",
+  "sha256": "8ceccc502f7de9f59017fc88c101eda2cf468f5ad4d66ee89c6b809a82d07e86"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/c2h4_cas2e2o_augccpvdz_planar_0deg/metadata.json",
+  "blob": "f5251838b161462a9ab657806b3913b8a9745504",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/c2h4_cas2e2o_augccpvdz_planar_0deg/metadata.json",
+  "sha256": "e2155f624d1e16a9a1ae1aa851bede7628eaf4ba4ee91616dfcc42648af4953a"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/c2h4_cas2e2o_augccpvdz_twisted_90deg/hamiltonian.npz",
+  "blob": "91f1044255043a910fbbdd8a81388f0306028206",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/c2h4_cas2e2o_augccpvdz_twisted_90deg/hamiltonian.npz",
+  "sha256": "5e5816868d8d354631c6166e1b21f6feaf1904ea9e475d07858ffd81f9a80bf8"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/c2h4_cas2e2o_augccpvdz_twisted_90deg/inputs/source_integrals.npz",
+  "blob": "02fb85281ab9e44c99739b595ffdd33c07a076d3",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/c2h4_cas2e2o_augccpvdz_twisted_90deg/inputs/source_integrals.npz",
+  "sha256": "9d13db0127ebfa6e67f061743b8062d5f56ca267291c71e4dd23545313a5fe85"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/c2h4_cas2e2o_augccpvdz_twisted_90deg/metadata.json",
+  "blob": "a53f861c6a6c3e7f2c8182d6d281d65957f143f1",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/c2h4_cas2e2o_augccpvdz_twisted_90deg/metadata.json",
+  "sha256": "ec793cb08a218ad93e85bff66919b3e67cba5e22c9d9cad5f6c909dbed5b23fc"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/ch2_cas6e6o_augccpvtz_bent_102deg/hamiltonian.npz",
+  "blob": "9e3b0e4f7a6e417eb35e607e225785a77288afbb",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/ch2_cas6e6o_augccpvtz_bent_102deg/hamiltonian.npz",
+  "sha256": "49e60c8b52b74fb41a04910ce6c1317685d087ee0c5058310a2f874e49c0b245"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/ch2_cas6e6o_augccpvtz_bent_102deg/inputs/source_integrals.npz",
+  "blob": "8125db697c9be62e872844a2937006c4ba4d6fa9",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/ch2_cas6e6o_augccpvtz_bent_102deg/inputs/source_integrals.npz",
+  "sha256": "d89251419b0ef468b6e6b004cebb43affa17f5298f30dd312397a306ac7694ab"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/ch2_cas6e6o_augccpvtz_bent_102deg/metadata.json",
+  "blob": "5a80a03edfa8a0dd3f16d07c942ff09768cc01bb",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/ch2_cas6e6o_augccpvtz_bent_102deg/metadata.json",
+  "sha256": "0463ae4a7a638b8c55e47f4b77b5c1a6bce2fbb0887715fb247ffb5f7602969d"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/ch2_cas6e6o_augccpvtz_open_140deg/hamiltonian.npz",
+  "blob": "37a9efcd27a3a1a4c8c36bc1560d84177c89008a",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/ch2_cas6e6o_augccpvtz_open_140deg/hamiltonian.npz",
+  "sha256": "eefe7e2320e59cc377347f64906b1acc21a2e53e21d60ce2a0163800e37215ec"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/ch2_cas6e6o_augccpvtz_open_140deg/inputs/source_integrals.npz",
+  "blob": "a2053850799dc7e1a9da6d9888e87bd0b325031e",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/ch2_cas6e6o_augccpvtz_open_140deg/inputs/source_integrals.npz",
+  "sha256": "898e43c2c128c48f5beb82044eb1d29850519e1fe5de05ee16516bc2b7c4467b"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/ch2_cas6e6o_augccpvtz_open_140deg/metadata.json",
+  "blob": "94ac5e947ceb7fed3d955fc59ab55af19b347a5b",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/ch2_cas6e6o_augccpvtz_open_140deg/metadata.json",
+  "sha256": "71e9fbde5544cf69469c90b0a4c8bbc8f8d351c53970183250e470ac398fb413"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r1p8260/hamiltonian.npz",
+  "blob": "03afabda73f6830473ac5a437a0d9d75180d156b",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r1p8260/hamiltonian.npz",
+  "sha256": "d927f0533783287db424880b9e39b6714c18f65817cb13425ae979e368ecfd0c"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r1p8260/inputs/source_integrals.npz",
+  "blob": "1b47f89ff6511eae2ad69c85e28ca6c8cadb5340",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r1p8260/inputs/source_integrals.npz",
+  "sha256": "e628e91a9cd9d6ad79afa3b49ffc5a32adcaabdd6ea1a465cd0c8727c9614ab8"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r1p8260/metadata.json",
+  "blob": "0af98ae9e214ba3ce19d5248cfaa3702625af335",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r1p8260/metadata.json",
+  "sha256": "4fa58b781be5cafd147821bf535f7ac1e4d03c47bca2be53b049d1d00d4e1218"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p0000/hamiltonian.npz",
+  "blob": "13cfa54693793a3da99a08b3b2a52fbab91591a8",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p0000/hamiltonian.npz",
+  "sha256": "65eb0650433a0c57cc33fd7d1158a0bda9e31c1d532b8c88e40df15d93801ed2"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p0000/inputs/source_integrals.npz",
+  "blob": "56e4954d58229f487da0f95f205075d9d5639a6d",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p0000/inputs/source_integrals.npz",
+  "sha256": "70a2ca91177945035da6cef9a353f54619e97a2fc0ab6aec5b94567437e670d7"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p0000/metadata.json",
+  "blob": "c814ef722e6f53b4426f994782e395f922f393be",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p0000/metadata.json",
+  "sha256": "b861922266ce9f9d7af64677357eff5b7cf8148d9fe65328d462ba642bf39456"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p2000/hamiltonian.npz",
+  "blob": "a0ace602bee4334d4d0df0d3c4c68a58295386c3",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p2000/hamiltonian.npz",
+  "sha256": "2cefb700792ecf6f4910afee81fe4f57a25cf138a122cc5f8af4198fb08e4657"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p2000/inputs/source_integrals.npz",
+  "blob": "2480d3af2f7e64824bb5d2bd990a95f253e21faf",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p2000/inputs/source_integrals.npz",
+  "sha256": "398888ac71f9483941d42ff1cd619e398aa2dc94d62ff6bac3252365a9b2ac0b"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p2000/metadata.json",
+  "blob": "22a5839690e3777880f0fde1a70d6d4660214e53",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p2000/metadata.json",
+  "sha256": "96450ad48b9765d0f0927fcf7da760759e6dcbeb228f4e172a521f53aff597aa"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p4000/hamiltonian.npz",
+  "blob": "f70c1f50d192feb48b81373818c2d9f8dce24285",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p4000/hamiltonian.npz",
+  "sha256": "73b4d2a4731d1b331ba4bad7778f7ed7a1ca9e6590d0d76f3fc16e037d25e85b"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p4000/inputs/source_integrals.npz",
+  "blob": "2c77fa743699e953411d19793d1c58efa5512eb7",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p4000/inputs/source_integrals.npz",
+  "sha256": "9c6393bb5f9a1cc088a036bafbf3802a4e0dcb4f3a945f9be8cc10659ebde7d6"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p4000/metadata.json",
+  "blob": "37318345f6ece4b305408ea5f96f1c22286a77e4",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p4000/metadata.json",
+  "sha256": "0ff2009e88b3dd787445d0d7d0712e923c52e6c9a5f8e8b1ea2e5864b9a8210a"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p6000/hamiltonian.npz",
+  "blob": "dce67f7682d42cffe674b6bc2de8ff636b63ea74",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p6000/hamiltonian.npz",
+  "sha256": "f3ceeb697ec755e540a81cdd6b2eb8d93dec8e4f903d916305f32847823269f7"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p6000/inputs/source_integrals.npz",
+  "blob": "9c1575eeaa643ec5dca06c4a422cff411f57f18d",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p6000/inputs/source_integrals.npz",
+  "sha256": "6b99f13df04ab8a63595968b8b241b1bb36b1ce59e18007fd990c5c76aa29c9e"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p6000/metadata.json",
+  "blob": "d6268092bcec7c15075cf85ef82bf15c1b7e4229",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p6000/metadata.json",
+  "sha256": "9568c9d82bafb1ec506e9ec55f080e4e54c2149d58dc6fdd69bb8094f4021316"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p8000/hamiltonian.npz",
+  "blob": "7d0483ac22762cec488dc2c95bd0c9ed7c874b78",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p8000/hamiltonian.npz",
+  "sha256": "225ac07f0b2b0dcc79a6331ab73c6b0befafdf62127c4342d3f8beab8571fa5d"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p8000/inputs/source_integrals.npz",
+  "blob": "10435c2798aa6c06fc24aefff5cb828ea38aa90f",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p8000/inputs/source_integrals.npz",
+  "sha256": "e462fb7c88b45de5789924d8df8be32ee31ea79397723410812a0b0ad9ba3570"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r2p8000/metadata.json",
+  "blob": "1e5556f27ba1911cbdc17415133cd4e66d6b256d",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r2p8000/metadata.json",
+  "sha256": "7c7075ebf785cf648dda38a2a9c819a2f031dd8b923398eee9165eb878ff4f74"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p0000/hamiltonian.npz",
+  "blob": "1a40874e9f7e15aef6320757a7ec8fc0ffbe6fc3",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p0000/hamiltonian.npz",
+  "sha256": "94fcfd33a533c1f9a1a2432d9f586cc9fcf24c1f30658e65f7f4e26dc5be1135"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p0000/inputs/source_integrals.npz",
+  "blob": "f315cfb91e1502f3a78fbcc6de41a280a91805e9",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p0000/inputs/source_integrals.npz",
+  "sha256": "49f83cdc2c02436ac38a717164123d1945e2f0bfa1bb3dbe110f9a7976e1d27a"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p0000/metadata.json",
+  "blob": "52a3b040056299accd5875203db5fa43d4013626",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p0000/metadata.json",
+  "sha256": "7cdd5699ba9ec532ba84f17c433015fe170d29d5727070ecb6924f9d47741040"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p2000/hamiltonian.npz",
+  "blob": "8788469c3ceec6c22b5b11e32d810ba5a649c323",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p2000/hamiltonian.npz",
+  "sha256": "ec0541ecfac77d780407580f1a3634fe9668eedb1bdbc790d1e2800dc721c7fb"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p2000/inputs/source_integrals.npz",
+  "blob": "cff943002b3c36f50c956f33c403d209f24242f8",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p2000/inputs/source_integrals.npz",
+  "sha256": "953509cb48794c7a251509fda52793894dba6742605fce6682974750ff3b0091"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p2000/metadata.json",
+  "blob": "fdcfe5d16742f62c0694e16e75aff45d8080c91e",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p2000/metadata.json",
+  "sha256": "f6cd1290b6c39e8630456d24ddc7b0d936a32c3c997fed79b9b74ec21519e393"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p6000/hamiltonian.npz",
+  "blob": "2ad989771f2e90b85e0ef56a4f3f6564e93f1074",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p6000/hamiltonian.npz",
+  "sha256": "302eb5561adbe108b476ea17951cd8fefed9f4246f8662fdf089bcca3deb5a43"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p6000/inputs/source_integrals.npz",
+  "blob": "e3b7454599871e1a31c95c62345f92d3021adfaa",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p6000/inputs/source_integrals.npz",
+  "sha256": "74dff5b5826f02454c2c53c580801020de3fa837f3bf958cbc54ed8b8d41a4e5"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p6000/metadata.json",
+  "blob": "d5f3c5075128c95a055c0922da81dbac56d64c75",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p6000/metadata.json",
+  "sha256": "38eb660991bd6a534f5fe7de6bb7e674c6ace0a9d3f057a228f47f9e6bb1dc9c"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p7000/hamiltonian.npz",
+  "blob": "198c48073438ef012209e951d7f14940ce28c6b3",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p7000/hamiltonian.npz",
+  "sha256": "1897f5512132d6d02c1d1e3d6fb553dd7612f76d818b4d7db2e880cd5d74cc54"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p7000/inputs/source_integrals.npz",
+  "blob": "84f0cbfc9aecef1f9680050c1dbc306ae8d08e75",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p7000/inputs/source_integrals.npz",
+  "sha256": "36091c8d2f8326ad13b45c57055c6ee9b1d9267cc5f9146923a4867ffae7296c"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r3p7000/metadata.json",
+  "blob": "1f74e609b5dd58311d79fece2bb0dc6133585d22",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r3p7000/metadata.json",
+  "sha256": "e063ba22d844e2dd063776352273972e188628263cd84567d4eb4be296b5b2bd"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p0000/hamiltonian.npz",
+  "blob": "19ab846186697efbd7324a96b0fe736ff3a6e62a",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p0000/hamiltonian.npz",
+  "sha256": "9ff35d5113b27a4414cff1fdd5ad0a5416a18e030d9b4fb9d386044292fe87ec"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p0000/inputs/source_integrals.npz",
+  "blob": "b4804df40043e7858169e09d275b68d7a4da7a8c",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p0000/inputs/source_integrals.npz",
+  "sha256": "995c38f3d683a0d66267c2cb6df7b64e9dce8933f20988308985591ee778e5ae"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p0000/metadata.json",
+  "blob": "5e3861737834eebce782ec34a919639f42375444",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p0000/metadata.json",
+  "sha256": "0ff5dd78ee9af9db5e92dfaf94d94f484f4be5942f8024930f91f3e5d296b7dd"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p2000/hamiltonian.npz",
+  "blob": "b5ad9c332eea9c2050ac29aa3613ccd89716625f",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p2000/hamiltonian.npz",
+  "sha256": "ef07026b84e070ffb6d02d6e96f121174200d55e0836385fd6b8f94c8e2e50af"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p2000/inputs/source_integrals.npz",
+  "blob": "cf955aec83051dd97351faf36c0b44a22c80cbd4",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p2000/inputs/source_integrals.npz",
+  "sha256": "904fe13d588721edfdf976f40a3c0ccc175d68b585801f0266a8af2d772a98e2"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p2000/metadata.json",
+  "blob": "b4867067659f7fb9f18e68df51b928933ef552e9",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p2000/metadata.json",
+  "sha256": "1a3557b13044742035680b828ff95d7d94e8f22a1d6b2eefff7a50ef957311d8"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p5000/hamiltonian.npz",
+  "blob": "ec7836096d58b79909abf8c44765e72d2f5318ce",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p5000/hamiltonian.npz",
+  "sha256": "ccd5849b5ef214bb7da83606974ceb9851858a9e42d7fabed0b3aa3e95ee2b97"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p5000/inputs/source_integrals.npz",
+  "blob": "c293d80d47975d9fd3c733f6f94be01e8c3e7a8d",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p5000/inputs/source_integrals.npz",
+  "sha256": "72f162efcdbfebdf39eabfcf31379a0ecd7c1f526225ba56b3042942090cbf26"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p5000/metadata.json",
+  "blob": "f52f1b989bf4acbcd8b2749975ae324d4726b4fb",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p5000/metadata.json",
+  "sha256": "70ddd0619172d8a417e0c19d0bb89e469ea90a7a451700551f54632df8933533"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p8000/hamiltonian.npz",
+  "blob": "d1f396d9ae95ccb07b4cafce5fbc347320e5a62f",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p8000/hamiltonian.npz",
+  "sha256": "f6156b63613f8536454f83b1ffe3c74560e5afc16b033f5f6c827ab7bdad9c74"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p8000/inputs/source_integrals.npz",
+  "blob": "861393a5c8fe787e98d74fd5e0f9d878444d7a06",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p8000/inputs/source_integrals.npz",
+  "sha256": "70b206709e09ec14d66a4eea7af606a724e9f39d24eda0aef2052d4983281736"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/fes_anorccmb_cas6e6o_r4p8000/metadata.json",
+  "blob": "4a9c29e65693a8d453ddf2ad1743a66708a7c5e9",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/fes_anorccmb_cas6e6o_r4p8000/metadata.json",
+  "sha256": "7cadfa2df0f344e79449098a10df4c2d4d141d9d7bb699abfb2075d4c83021a0"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r0p8000/hamiltonian.npz",
+  "blob": "d13310ab5a127d85f92e576ed53a898ab4ac396d",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r0p8000/hamiltonian.npz",
+  "sha256": "cacac541f03827ee167d56eb1ff026edf2fa4620547e5ace9df366f9016150b6"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r0p8000/inputs/source_integrals.npz",
+  "blob": "861c454e37e1a2cff7f35e18040b6da5d21cbeb8",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r0p8000/inputs/source_integrals.npz",
+  "sha256": "915a7dbb7a794f67f2336c5f9c2fc81b6a37e00ab158d38bb528048114f09e30"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r0p8000/metadata.json",
+  "blob": "11b35b7cf0fc4ab047204b28211b2425d0dc12ca",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r0p8000/metadata.json",
+  "sha256": "97774d465f238c59340adffa87992dcfad7cb71e7c37962d83f2fa142fbe5776"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p0000/hamiltonian.npz",
+  "blob": "db12b4f175d9897368c5180341f8fabb2e879e6b",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p0000/hamiltonian.npz",
+  "sha256": "79b2f340ef60dd9ecbb1174866f0fe56e1839f26247a83ae1c66aa6cb475644b"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p0000/inputs/source_integrals.npz",
+  "blob": "4075d37ea6199e16b19316b5ae9528677c2e1181",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p0000/inputs/source_integrals.npz",
+  "sha256": "b401649a99f76c2f20ff6f2ba21bdad964947cc9e8dfda6296b8612fb3e09e97"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p0000/metadata.json",
+  "blob": "fc990f80fa7ff5c9241f1afe1f71667f390ad67a",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p0000/metadata.json",
+  "sha256": "094dca6f178157f8cb326bc29683f3d82e18fa6e5e49e1705d06bc4435988208"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p2000/hamiltonian.npz",
+  "blob": "a368aaf9d5a02b07ae88c6d2f945bcbbea6af7bc",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p2000/hamiltonian.npz",
+  "sha256": "fc2ad940acc22f432481d3289ef0489b64d6e5874dd7c05250067d93d4ffd071"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p2000/inputs/source_integrals.npz",
+  "blob": "a1a931bd3d6d45cd597e3a91aad529e94642dcba",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p2000/inputs/source_integrals.npz",
+  "sha256": "52c081bd2e5f5591b38b67d4d941b82f1a3b844b42b7ad34fd9a6b9aec745830"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p2000/metadata.json",
+  "blob": "990b7854b0207e0c4cda61cb9e9fe19b7ab470fd",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p2000/metadata.json",
+  "sha256": "8ddbc67bed78d7bc7bb3ef7de100a3e54d7b1e93ca8cfb0ce9c0de209bcc1433"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p4000/hamiltonian.npz",
+  "blob": "7c390eac0cff2b72d331e8c4dedd1529f3ac432b",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p4000/hamiltonian.npz",
+  "sha256": "71f66db0b9e0144c257133b1e725ada698dbe73be3671a714dd1ad28514d4906"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p4000/inputs/source_integrals.npz",
+  "blob": "2d1f2040780543deabf08f448fb063c1df269398",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p4000/inputs/source_integrals.npz",
+  "sha256": "93c0a621f1bbacf029b0b94e28c3c9e4ed7dad95a081acd216865a97888f682a"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p4000/metadata.json",
+  "blob": "d37aa1299bbd9b8366e2aff6607233f8ffca7e8d",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p4000/metadata.json",
+  "sha256": "570068fe69284c8a8252f3ef9583f5e376f75bda7ba5b5512f487fe6a5685ac5"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p6000/hamiltonian.npz",
+  "blob": "4b7d3043d9d55246d17917a6d1f34ef174ad78f8",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p6000/hamiltonian.npz",
+  "sha256": "beedbcafdc6f1d99d9f1d1c20de8cc859bcb25c441b9cbd4401639ee7f3a3e6a"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p6000/inputs/source_integrals.npz",
+  "blob": "1bba11559ce2d13c5a5e1a5224d0618f4340b55f",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p6000/inputs/source_integrals.npz",
+  "sha256": "c253ab561c0651d6649fe9b7f6e24e94cf1f5a524688dc798159fc894bdf3c44"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p6000/metadata.json",
+  "blob": "3cb40e2031798674c7a2e0acb32c1c49b6814e42",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p6000/metadata.json",
+  "sha256": "486dcdd8b1e4e6e2bf1be809c3ce6c04afd689e59ea01262920d7cfd5d28056f"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p8000/hamiltonian.npz",
+  "blob": "27f7418b01fc4981edc9b7003a443546f169f913",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p8000/hamiltonian.npz",
+  "sha256": "1b6e51cb34a1f60489b022eaa08bebfce3e500c3ef02e86b436cf086f444496d"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p8000/inputs/source_integrals.npz",
+  "blob": "f8b95139fbcc099ee3ac035f381bb14f7c69af5e",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p8000/inputs/source_integrals.npz",
+  "sha256": "9e4b8b0b128ea6ba4ba257e2575d95fe0c37dc5cf5b8540f7ad397067b35cbe2"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p8000/metadata.json",
+  "blob": "ccaab4996eb93f289feee2491084c843cc437279",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r1p8000/metadata.json",
+  "sha256": "35b1f085c83eafd98e9e375e1100cc8644aae3083a84d70a01a201677a4e83a2"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p0000/hamiltonian.npz",
+  "blob": "06e5c7f3c54b82579a7ff74b6722c97b7f9e8478",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p0000/hamiltonian.npz",
+  "sha256": "f42353900a4b590008cee9abac2be432e8148816d755444a0dfd32b8c50d4069"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p0000/inputs/source_integrals.npz",
+  "blob": "38d5114e5f25c1e1ebc03b894a900047c1c240af",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p0000/inputs/source_integrals.npz",
+  "sha256": "bbfbe8548f9717146bf8472e0aadde29aa11edea610601e7338107ea2006580d"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p0000/metadata.json",
+  "blob": "ec4745c6236a9f33e770f7356be42edac9696d37",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p0000/metadata.json",
+  "sha256": "e91b21e657c48adb78068e4a0c14505c53cc494a32ccc78a329c29f017842f73"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p2000/hamiltonian.npz",
+  "blob": "8fda04086f6679dfd03f5ecd047bac10c5c8702c",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p2000/hamiltonian.npz",
+  "sha256": "37da29e56611cb9b560e828640c9b9267f7d58756d1a801f5d16d789f59699bf"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p2000/inputs/source_integrals.npz",
+  "blob": "65ab4ab7a9153359129f87b9c2c0471fa69f5403",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p2000/inputs/source_integrals.npz",
+  "sha256": "430c8077863a0ca2600b292032a22348b4874c88983502e63d3e4e745af33e5a"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p2000/metadata.json",
+  "blob": "e4bdcf5c8f824546525d954585879690da904ce1",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p2000/metadata.json",
+  "sha256": "30882f4a13ea74f03930ea58cebab87d2c98a5d0c655dacd51fa40cc2443b599"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p4000/hamiltonian.npz",
+  "blob": "45b643ea190044a6d6f58884b0059d3df88c96a8",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p4000/hamiltonian.npz",
+  "sha256": "0d81243c9c72cf4cf0be7e669c5a28d5ecf53802bd239416cec55070a38b075a"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p4000/inputs/source_integrals.npz",
+  "blob": "437eb7f59089dfb8090422338799dff9f6f25e1c",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p4000/inputs/source_integrals.npz",
+  "sha256": "abf3015499d23d214b064a6109de1329656e330b9d6cc54c54c5c1eb37b7653f"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p4000/metadata.json",
+  "blob": "f5161c680ca2e98abeba98333983a4e23c24b97b",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p4000/metadata.json",
+  "sha256": "0413a0e6bd278c660c8a96650c1f37bad9d230b0f2c944bb3106ce325184aa6a"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p5000/hamiltonian.npz",
+  "blob": "7d11ea5191ff3808a825b6d4e3415431e7a62a3c",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p5000/hamiltonian.npz",
+  "sha256": "1be6ede08cbb5820f5a614b7a7858ff0fa555b96de07663f71ceb4af83117d68"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p5000/inputs/source_integrals.npz",
+  "blob": "68601f76062a474db00f4c25c7bde9c869d80488",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p5000/inputs/source_integrals.npz",
+  "sha256": "66a6a098bf4cd673a206f87dc0d67520e79d503db6f538f72906f22b6c4b48cf"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p5000/metadata.json",
+  "blob": "ff0b83843cda59038656aff506fd64f9860d59d6",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p5000/metadata.json",
+  "sha256": "5e5607285e99b960f64c089917b323785597294566b824324fd6288ade605640"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p8000/hamiltonian.npz",
+  "blob": "76b635408d10f9cc23473bdb2937b315035fe5d2",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p8000/hamiltonian.npz",
+  "sha256": "1f64a1019494c375b4ed413878a2ec071d215cb5769ca0bf00c6cc3ca370d44a"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p8000/inputs/source_integrals.npz",
+  "blob": "661939e99d65b02c8d996639a20f46b1b03b19c7",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p8000/inputs/source_integrals.npz",
+  "sha256": "80bf8219aec6a447a9d6446661feec3a11dd064d0b3ab1d459f35d16dc1a5036"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p8000/metadata.json",
+  "blob": "f23715ebe6073078b7ee5715d4ab2c8e2bf462f3",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r2p8000/metadata.json",
+  "sha256": "d11022a5f032224f699d2bf0780acb0d431b2c4a1cefd9dc4c528a6c989653fe"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r3p0000/hamiltonian.npz",
+  "blob": "39fceb90d260aff5645fc9cf96729b9b96923eb4",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r3p0000/hamiltonian.npz",
+  "sha256": "10fcc0cf7cbe2861efa0b03fc8bfa958fee639137c4630e570d7463f85e00ba5"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r3p0000/inputs/source_integrals.npz",
+  "blob": "a0eca8dbd03f83f06b7aed69575766a985c3a454",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r3p0000/inputs/source_integrals.npz",
+  "sha256": "b8c8385ecce3576d2cb4b71b22ea93a107600ec9a842995c5269aea605401ae8"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_ccpvdz_cas6e6o_fixed_size_asf_r3p0000/metadata.json",
+  "blob": "2edca416bd421b58f051e8d173c3bcb57c9c1465",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_ccpvdz_cas6e6o_fixed_size_asf_r3p0000/metadata.json",
+  "sha256": "9456ed3fdea7079a535df0992646a219e56350cfa53f361ba60e41d20ea72b25"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r0p8000/hamiltonian.npz",
+  "blob": "fbe2201521b2d8ab7d458d2f6d9ad8fececc507d",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r0p8000/hamiltonian.npz",
+  "sha256": "79f0a0ff4344e8dd1d3a6f8f3d1e5606dbe4aa5830162dd75ba72e8463349398"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r0p8000/inputs/source_integrals.npz",
+  "blob": "fc701cdeb90fb154051fcd6939d79e9b9c49f71c",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r0p8000/inputs/source_integrals.npz",
+  "sha256": "bc7086519a6e8c1c4fea0a53bb9b798d914b201cc7244a8ebaa81abf5ba8808d"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r0p8000/metadata.json",
+  "blob": "b671695cdb1b65dbc131efbd4b18b46b2ce0ce30",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r0p8000/metadata.json",
+  "sha256": "3162217beb82092ae68299465f5b0ddd3f0561058494890aa1337d4a5a1df5a5"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p0000/hamiltonian.npz",
+  "blob": "e128cb1b32f56723324fb20d8d1cf3e3d715664c",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p0000/hamiltonian.npz",
+  "sha256": "5d6b0e7bb0b7f07bfab919be4c302cb68dacec363b603a5035d7095fc5c6bdd0"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p0000/inputs/source_integrals.npz",
+  "blob": "e5571b413ebf6990b810042ade66c96bdb3432ce",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p0000/inputs/source_integrals.npz",
+  "sha256": "ff94d151fa9f840db3b706791c689b52b8224c07df16abf9850de306195e4f5d"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p0000/metadata.json",
+  "blob": "0bef4a3661326ba666f10e43bf899b59eefc6fa8",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p0000/metadata.json",
+  "sha256": "b3068b68c1f469b9d3d9c01b08892ebe35431a2ab2a7e709ee477df5d154025d"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p2000/hamiltonian.npz",
+  "blob": "7452d820e516f3666895e4cb34ca39261fc2fa73",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p2000/hamiltonian.npz",
+  "sha256": "b751120a13498811a8607756a3b5d414eef7cc45af913137eda4cf8deafbe0b4"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p2000/inputs/source_integrals.npz",
+  "blob": "1cd81e564534245fdcfe852ed7fd7d659b888cea",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p2000/inputs/source_integrals.npz",
+  "sha256": "e615242739c54da9bfd4e3d9dda7fc58b075e0c33bc5b5284d38bdfe6b5dc923"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p2000/metadata.json",
+  "blob": "1df47d12bfbb8fceb7b7b2b2c29eb22f2c15d4f9",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p2000/metadata.json",
+  "sha256": "4759c48f0d063b39f13be9ed82a3eeec104e90bfbcede4229944ab00242c704c"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p4000/hamiltonian.npz",
+  "blob": "54d337ce460845f1357e77c5ede0599d745c96e6",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p4000/hamiltonian.npz",
+  "sha256": "9fc99fbf57414c93195b07768a64325e3fb51ca440ff477d32faa870ad8c8cef"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p4000/inputs/source_integrals.npz",
+  "blob": "32193f8ba7ceea3c576038c24d344027bf3a21a7",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p4000/inputs/source_integrals.npz",
+  "sha256": "872cc55bcfc697a6e1870b2b5d09eb529ab8de33bf64231779ac11a6e85f2ca0"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p4000/metadata.json",
+  "blob": "a0172963c2d92b4b250dd80b8eab39ab2a17dbf3",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p4000/metadata.json",
+  "sha256": "2f7ec0dadd5940873cdd5e6801999b56cc7fd37d2b5eb1efb7e9aa51ffcb171c"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p6000/hamiltonian.npz",
+  "blob": "bc3f39f3b49f08c928e592ca2a5c90d24e41590e",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p6000/hamiltonian.npz",
+  "sha256": "1a8e6e17528247e8c079bad081c87db5b65f29851209fdd720566b23c76be3ef"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p6000/inputs/source_integrals.npz",
+  "blob": "b0bf365acfeab3d8bc4b887b0dd5dbf5ad4110a2",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p6000/inputs/source_integrals.npz",
+  "sha256": "d16b24b0bdc236f5604d88627e7e04dfdae527f4c4bd9970f4c10159a9c496ef"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p6000/metadata.json",
+  "blob": "e107d0785990a18426a09428862b9d25218750eb",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p6000/metadata.json",
+  "sha256": "1c2387b818bf19e199002fce3398d97617d1d3ce3a4ec1cb98cb290474392762"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p8000/hamiltonian.npz",
+  "blob": "14f646182b923ef3cd65c7ef8f1fa6c31304c4ab",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p8000/hamiltonian.npz",
+  "sha256": "bb3aa2636fbe1017697159a0bdd4e6fdb08862fe1c872ab8e2c4752fb828543c"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p8000/inputs/source_integrals.npz",
+  "blob": "440304c1ad6b4bf8e99c703f15ef429d50f94601",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p8000/inputs/source_integrals.npz",
+  "sha256": "439ee499bbbec5e0c90382e5e745f3e32623098bb08f7d2ac6335fe1109229fa"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r1p8000/metadata.json",
+  "blob": "28bd0d1e35a71403740cd1ed837175da3fd6b2c9",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r1p8000/metadata.json",
+  "sha256": "dc26350953532366a9350d007c578cdd150b7180ef7b7b11d49435a0f16247f5"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p0000/hamiltonian.npz",
+  "blob": "2bd63dd5ee41118b11cb602c408418e7fc90467d",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p0000/hamiltonian.npz",
+  "sha256": "e8c9b15795d29331ef762bfeff6f6edf9a9da9e3d88616f3518cd6ba89d6f60b"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p0000/inputs/source_integrals.npz",
+  "blob": "222facfd124c95eb576892b4b3e61fbd15414c39",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p0000/inputs/source_integrals.npz",
+  "sha256": "c7d25bd9483480ecd07b2aef1d820d62a5896ae09b44f063ec81df95d3265a48"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p0000/metadata.json",
+  "blob": "2655d489ad00cee810e3463a1ad0a32ea6e11b46",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p0000/metadata.json",
+  "sha256": "88c62d803cc88429ec569175f6bb36c850391080e6c3c72d946291287d59d2a1"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p2000/hamiltonian.npz",
+  "blob": "790ec98b0828177773b97d73c79a3abb8bea63c5",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p2000/hamiltonian.npz",
+  "sha256": "d5ecac22b57ce46c08771556e97d3ffe92f38303d554313a7367bda92a7b7f60"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p2000/inputs/source_integrals.npz",
+  "blob": "65b3202434e6da99b5572a6b5f4817dd961cbbfb",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p2000/inputs/source_integrals.npz",
+  "sha256": "d613e2fca2368951254bfa29e6581d95b28bd591e7ec4c93d41065a84888b0a3"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p2000/metadata.json",
+  "blob": "7ceddf269426132dd32d07493095d5640d8bc3ba",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p2000/metadata.json",
+  "sha256": "9386cbb7da9533f0db6051f6c02b3aec9a7a8e317e8ba941e972fb0381ccf1ae"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p4000/hamiltonian.npz",
+  "blob": "dbc08c9dccb396a8405e451f56899bc39cda8be2",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p4000/hamiltonian.npz",
+  "sha256": "70c4c69e9bb3e692d5d180d3b681782c8220fe4c8bf7c973aad1924b890e48b3"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p4000/inputs/source_integrals.npz",
+  "blob": "10dc4827edd1865f1bdd96d1c27d8f6320e35eb0",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p4000/inputs/source_integrals.npz",
+  "sha256": "121f8466e347eded7803ffbc045185991ecf7f0319bf25ee567b40ec256d00c3"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p4000/metadata.json",
+  "blob": "c1de801bc3af8912b764004177a9f6337de74f2d",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p4000/metadata.json",
+  "sha256": "e714616a15dc2d226736505a6e9155ba61e5f77e099372e01e238c0eb3faf498"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p6000/hamiltonian.npz",
+  "blob": "cb0643e34837e83ffa33bce40a936e9e922e04b9",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p6000/hamiltonian.npz",
+  "sha256": "77aabfa7a80d31f8d520356e1718418ec0676368c12ebdd38c9c4343bf165144"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p6000/inputs/source_integrals.npz",
+  "blob": "94453b8bb7d9a8166e703416e476112fba972131",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p6000/inputs/source_integrals.npz",
+  "sha256": "3aac8f2083b756b098de0a4fe539dbd6179be83cf5c42bcd9a45f701cf968558"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p6000/metadata.json",
+  "blob": "fc60303c219804dc4f21cef28bcb4f2e53b3eea4",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p6000/metadata.json",
+  "sha256": "404e03a0ccb547f1b85bbd3edbd148f0179166375ce6064339678c3911d3b7bc"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p8000/hamiltonian.npz",
+  "blob": "85352f67cb13a0ff3b5a01f786c26567a0f0fcf0",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p8000/hamiltonian.npz",
+  "sha256": "a8a4b2c8392659cd5082e80812935540e2d569d2e4c24bc536853b1b9d1f095e"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p8000/inputs/source_integrals.npz",
+  "blob": "f476155f16d1c4250e2461b26657e6c6ce06b02c",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p8000/inputs/source_integrals.npz",
+  "sha256": "a8eb7fd2b29351608c1f1243f54a17ec6c5dc9d4cc243a0fd09ad5fb5e785488"
+ },
+ {
+  "source": "bqc",
+  "path": "raw/bqc/n2_sto6g_cas4e4o_historical_r2p8000/metadata.json",
+  "blob": "ea0a0c93c4283e27373757f65872582563ef1abb",
+  "url": "https://raw.githubusercontent.com/AsthanaLab/BenchmarkQC/7e6cc6ec9ddc87095875b10cf4f811d64de955ac/datasets/benchmarkQC/systems/n2_sto6g_cas4e4o_historical_r2p8000/metadata.json",
+  "sha256": "a57820ab0972a668f4963eb02c92fc183a134729125758f6479f8322d5092cbc"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.5/H6_sto-3g_singlet_linear_r-0.5.hdf5",
+  "blob": "c21848edd482fb04e638b84c9819221db0f1afc0",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.5/H6_sto-3g_singlet_linear_r-0.5.hdf5",
+  "sha256": "c9206cc711679a8af3e833908e20dbae6b2bbc2876bf360e72dbaa72346c1e97"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.5/h_core.npy",
+  "blob": "f1c715d49f928fa333ac8c5e0f5b8c8844c42ea7",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.5/h_core.npy",
+  "sha256": "fc891e02feb2636ee704ba215a02c49e16be2b226a54b43868e475a09833174a"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.5/overlap.npy",
+  "blob": "836de7c227ac01ca124b8d1e2e0c8c5bd5f39311",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.5/overlap.npy",
+  "sha256": "063f3743920acbaf8509cb8eb8ee64068bb6de3994598ed72653602d2156fed6"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.5/tei.npy",
+  "blob": "cf67963b9426edd203d79cc26b7b8a08356906b6",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.5/tei.npy",
+  "sha256": "a90d06bf95530d1de79549a1ec1d91e76d61576f91cb083c3638c9dfafa61cdd"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.5/true_opdm.npy",
+  "blob": "9e58db670887bdffacb72f6a65c2b40b1bce49e8",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.5/true_opdm.npy",
+  "sha256": "31590d39877ca6f7295f7e74c8dd5ce23b1b2291d540fd3161dcc1649546b0e8"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.9/H6_sto-3g_singlet_linear_r-0.9.hdf5",
+  "blob": "af7aff8a4a9ab8b2031d76de4e012fc5d8866bd5",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.9/H6_sto-3g_singlet_linear_r-0.9.hdf5",
+  "sha256": "7808f9ac6bef3496406ff568ea887d6bb4fcad4a26c4539bad42785ef75c35fe"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.9/h_core.npy",
+  "blob": "80420e4dd86019800db6fd231f96c79f5b02e421",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.9/h_core.npy",
+  "sha256": "fbcd8d9db60005e09ed0cf192f3f39e214925e2bcb1a14e5174f5f8152198244"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.9/overlap.npy",
+  "blob": "c30fa50445dfab9522575a716edc52c8b9871451",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.9/overlap.npy",
+  "sha256": "f4f3f43a2c9fde0569907da62eeaf21e734c48002fde0aa1578628b59188a963"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.9/tei.npy",
+  "blob": "46697e9de339e9914d856f4cec4d95c4a0503bcd",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.9/tei.npy",
+  "sha256": "164b147763f04f33e97a1727d075f392bc3b64566ec6315de6ccc4cdc8f465ea"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_0.9/true_opdm.npy",
+  "blob": "e0ecf98445dfdb9ccc1cd9a7fdb579b8d8f9f0df",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_0.9/true_opdm.npy",
+  "sha256": "5c586071fb025f15832253e742743594582008b190f04adcf8dec822974dde20"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.3/H6_sto-3g_singlet_linear_r-1.3.hdf5",
+  "blob": "8452927d267bd99e79760adfb739713da7168ebe",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.3/H6_sto-3g_singlet_linear_r-1.3.hdf5",
+  "sha256": "b1e62f0ac70842292f7c695446ad04cbe32d3bbe8556ae53fa10ad964cae5b5a"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.3/h_core.npy",
+  "blob": "c32b74fe798e0e2be7cf1f519788a3a30ae0adab",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.3/h_core.npy",
+  "sha256": "75c41b02f65e42f5d33a5bac15d7fced1cddc7564e774f2349fdd39b168ece06"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.3/overlap.npy",
+  "blob": "417439a206058ac1593fb59dd16127cacba7dad4",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.3/overlap.npy",
+  "sha256": "2075a903e8309af5201d305a98d9ab735db799ef5bfe1ab1ee36eaa9dbcec871"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.3/tei.npy",
+  "blob": "619ceff8af5ea3a70edae455538b7e1c8afb5398",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.3/tei.npy",
+  "sha256": "7b3f9fc03cd5e22668a2ebbf877b88749dd3a37fab664a5d9a6912a9746a7fda"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.3/true_opdm.npy",
+  "blob": "43e2c39e78b62d10c65733fba5bf807a930ef7b2",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.3/true_opdm.npy",
+  "sha256": "78cf39f17da22b0455811e66d22a8066723912d440e5547f49158523bd7d7138"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.7/H6_sto-3g_singlet_linear_r-1.7000000000000002.hdf5",
+  "blob": "52f94f6a9aeddd671ad7388cdc242be141e74bfc",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.7/H6_sto-3g_singlet_linear_r-1.7000000000000002.hdf5",
+  "sha256": "af0f2cd1305222cea896ad1a1e2c24a37b6b9e955c576eace4bd7554e0906208"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.7/h_core.npy",
+  "blob": "b73ad1f41c48742c436095afb4ef20571349316d",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.7/h_core.npy",
+  "sha256": "f20efcb2b1c8fff9dc684df120a3899d9fa2f127d9fcef5a0476d9de47e82e16"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.7/overlap.npy",
+  "blob": "95e76df6b7b592bc0a6e3e6319e760c76a11850f",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.7/overlap.npy",
+  "sha256": "3e94269ce62340669894ff576df19a7511015fc053bf28cab5b9483c60f954b0"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.7/tei.npy",
+  "blob": "0325b2d59261903a8a1761ca3a04f749b8c44e7c",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.7/tei.npy",
+  "sha256": "e435fc62489d9fcd82da223426e0f22f26c239a513c6e7f64eeba3aefa934696"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_1.7/true_opdm.npy",
+  "blob": "6b28ce2c12440e9268c7bd3ce0b2bb5ce908e2ac",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_1.7/true_opdm.npy",
+  "sha256": "eca43cb595c2daaca6236344427db75bd2b62380cb6e5194d426e98fb5c73b38"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.1/H6_sto-3g_singlet_linear_r-2.1.hdf5",
+  "blob": "939a95c53d7c036efdd14549717a66ce35930be2",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.1/H6_sto-3g_singlet_linear_r-2.1.hdf5",
+  "sha256": "5273b2bf4fbc86dab12ed94da1ad889c6c2092418aee6f9f52227b2e5bf2fdce"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.1/h_core.npy",
+  "blob": "1087b59414660b2ff81d47de64f61fdcc3e052e6",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.1/h_core.npy",
+  "sha256": "250c191d12830a153a0d049aca45959061a43f6a41d09261bcdb33704ae12066"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.1/overlap.npy",
+  "blob": "fa6df54ff843a6379b8a93908a88a6a8fadf9fc3",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.1/overlap.npy",
+  "sha256": "cf63105c12456361f9298ffd35887511e4faccc834edd87d3f997a681117da30"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.1/tei.npy",
+  "blob": "c1dc48667e3938f979a28f17a64ae4e6373b7aa8",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.1/tei.npy",
+  "sha256": "60015bb5ceea5f81811d0475d323cc00577a90d70e4fe3faad6566acd170eeae"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.1/true_opdm.npy",
+  "blob": "8a82c59098a483621f03ac63fa94215e903871b1",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.1/true_opdm.npy",
+  "sha256": "50e1d553c0b7d4de642ced52b4bf1c69c72b7cc01cea0cf78d059c898e5cc402"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.5/H6_sto-3g_singlet_linear_r-2.5.hdf5",
+  "blob": "5ad4803f0f7b45d121efe51bfd3126f18668c862",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.5/H6_sto-3g_singlet_linear_r-2.5.hdf5",
+  "sha256": "175b968416522aa4133db82dd72f7a19dc76464b8a820de809edcc05533fe072"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.5/h_core.npy",
+  "blob": "f4daa2585d5b0ce8c7e8e380854b0dae18abcd5a",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.5/h_core.npy",
+  "sha256": "f68639ff9f50dad1f1469416db5e9d167f8c0c085468dd35ee33fa7709f97519"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.5/overlap.npy",
+  "blob": "19fdb6318a60619d3e79b22d2ef9951292061747",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.5/overlap.npy",
+  "sha256": "335c039f19fa6376df3d72a1304ab8e66a559769447f02579100b70675cdae48"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.5/tei.npy",
+  "blob": "fe021cd10c249d8e82d147446ead1f5076940269",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.5/tei.npy",
+  "sha256": "f3a19483a174aa2ac040b6ad87f6a920c1d5389a1cc91fdea36f03fb52f8a465"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_6_sto-3g/bond_distance_2.5/true_opdm.npy",
+  "blob": "fda1a5da300f62c38cade1d9da3c14d8f4fd6fb4",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_6_sto-3g/bond_distance_2.5/true_opdm.npy",
+  "sha256": "f0d15a818c1b00a84f39dd6c9f9d8261b686a86fb0fea0ea805cdc27f3c7c2c5"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.5/H8_sto-3g_singlet_linear_r-0.5.hdf5",
+  "blob": "c7d0ee76ff02004812d57f06d02db7ada9eb9bb4",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.5/H8_sto-3g_singlet_linear_r-0.5.hdf5",
+  "sha256": "55aa7fdd0093acadc41c9f7a964a6bbfeafa9fbad5a2ec0056432a8b6787d689"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.5/h_core.npy",
+  "blob": "c539423cdb8809fadfc8d9d9ec982ff6033d97a1",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.5/h_core.npy",
+  "sha256": "23f9ff5a7e78b30dfba58b47b7d487212deaf210276284de465c6349078bf221"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.5/overlap.npy",
+  "blob": "fd096df94120d0ed5090c1cd1fec773b290db614",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.5/overlap.npy",
+  "sha256": "543890be96f6c9f96f0f96b7c8e796a802ee9302505aacc40146ba47f1f5ad48"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.5/tei.npy",
+  "blob": "43f880e3a30b5009d78bbf8d561e4243b9de5047",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.5/tei.npy",
+  "sha256": "f1aa3c359c9839f6df4de7d254aca16a635a68661842cdf1734148bef8f1c4f4"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.5/true_opdm.npy",
+  "blob": "2b7c575f145882c85715a7e2c44e9212c4822299",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.5/true_opdm.npy",
+  "sha256": "f919c776a7dc8b3844a09f757b193a1f20534ece19936ca815cd6a11a193d644"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.9/H8_sto-3g_singlet_linear_r-0.9.hdf5",
+  "blob": "223169235638b81000920b97820e89e50edd6caa",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.9/H8_sto-3g_singlet_linear_r-0.9.hdf5",
+  "sha256": "5e87a2eac522cd3fc0046c1f08dd44e3e598031045b7b6f3c4495aa8ea6bc124"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.9/h_core.npy",
+  "blob": "480bd4be85814d609295186b1840ff0a77807f47",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.9/h_core.npy",
+  "sha256": "a442699602caa7002553d228976800695c8fce5ed365cadbbd883083251252ec"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.9/overlap.npy",
+  "blob": "fda418ad960394263366f39c442805aa379ff09c",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.9/overlap.npy",
+  "sha256": "fc2aca25e5d48f684896fe58e99fc304d4e007f0e17239acf81c52f223829e55"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.9/tei.npy",
+  "blob": "c35dff0c971e947e4ef5013dde76ad6fb1fd5db2",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.9/tei.npy",
+  "sha256": "d604a0f4796fb3764026c326d20a280c41b8e50b3484b6d103984684d894a5d6"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_0.9/true_opdm.npy",
+  "blob": "15b67dfcdf3966ecfa31bca65aaffc6c8085de34",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_0.9/true_opdm.npy",
+  "sha256": "57490c076fd15373861df2aff30944a1c18a3cc15e6905f0d362bf14d783013f"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.3/H8_sto-3g_singlet_linear_r-1.3.hdf5",
+  "blob": "e801da3cb338174457e77ca73d95ec84c28133d1",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.3/H8_sto-3g_singlet_linear_r-1.3.hdf5",
+  "sha256": "73a833b72c19a00dfcf326af37a49540db5374da12240b600ff27c5fb607c8b1"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.3/h_core.npy",
+  "blob": "f5015ffd927d8e1200e17c8ee01f3f56c48ad395",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.3/h_core.npy",
+  "sha256": "5a2957e634d2b55dd2363f75c9b25eedff3775d7ff48ebaa69e8c88fb5c7959e"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.3/overlap.npy",
+  "blob": "e28f94969909b140ca014715cc025d07fbcb8dde",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.3/overlap.npy",
+  "sha256": "694021721b91762e4e91f773304617d2ea12a92e3e995d3f97f65492bd27c84f"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.3/tei.npy",
+  "blob": "7f4413769ba78e8dab763205c789eff8f11583c2",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.3/tei.npy",
+  "sha256": "c544387b68456ea6914373214f62fefa588fc450c76e4fd8732f3bcf8f4613ef"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.3/true_opdm.npy",
+  "blob": "25382a405c4bfc615cc1e4b3f0b842a90ad57c4b",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.3/true_opdm.npy",
+  "sha256": "324ab432382ca6463de3028a50a33761cffe1ea5e94fc009e0216fd2c262a68d"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.7/H8_sto-3g_singlet_linear_r-1.7000000000000002.hdf5",
+  "blob": "2425a3c3e43872704f6df8d521c32ea925b6c5b2",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.7/H8_sto-3g_singlet_linear_r-1.7000000000000002.hdf5",
+  "sha256": "f3072b41170ba7efa177addf5efbf89b762ae08bb369d098545ece449f435955"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.7/h_core.npy",
+  "blob": "43e2987f5f05ab902828700e9b39b702b56e95c7",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.7/h_core.npy",
+  "sha256": "aca54e5212e4e0544edb19936a3c5468115cab5afd9f61156348ee15183a2e41"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.7/overlap.npy",
+  "blob": "c5a2c9a8d879459fc8e9675277cb71df3b2e5f3a",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.7/overlap.npy",
+  "sha256": "219c49c406f3bb0508bc59d825a09907b1408cf4de5c32fd914ad8daecfa6fb8"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.7/tei.npy",
+  "blob": "72e2462a896b7791498d81c792964aaeebfd4eb6",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.7/tei.npy",
+  "sha256": "152ce89cce5b4cb0d086784495fa4ce9ca18764033b13b771e719487e2da3800"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_1.7/true_opdm.npy",
+  "blob": "7d86318816eff9a3994f816cd0237176901adf76",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_1.7/true_opdm.npy",
+  "sha256": "5602233ad571029523e5fc92bf0669818df262866401b142f188140381fce340"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.1/H8_sto-3g_singlet_linear_r-2.1.hdf5",
+  "blob": "07644e4919a52a4b7a367b039303f4c9f46c7341",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.1/H8_sto-3g_singlet_linear_r-2.1.hdf5",
+  "sha256": "cde5a2c7eccf6bc89c4857252c22ad07736c0c3fb44385f3cdc1a8af3b4a36d4"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.1/h_core.npy",
+  "blob": "e59a828d8446ed8a2b457f03c1a5b6e907eb4767",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.1/h_core.npy",
+  "sha256": "2d4558a3a4b00fa32d3fb9fd9b8fc338632d69243e5bac100dc07db4e07b189e"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.1/overlap.npy",
+  "blob": "9644f27dc445c4103fdf76b2b01f4d09d6380771",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.1/overlap.npy",
+  "sha256": "08d205f949b892904ef719d12d67a9d1b68cad2778d31318cb1ce9dee50dd91a"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.1/tei.npy",
+  "blob": "08b24bafab3336e76f2d5137f578cffa7a523cc9",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.1/tei.npy",
+  "sha256": "b2066ec0e36d40c04517c8e5b8e97cd934995398c35a317fbaca11f5428bf31f"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.1/true_opdm.npy",
+  "blob": "fd552500b590e0128b3bcbeb7a462a57220173b5",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.1/true_opdm.npy",
+  "sha256": "960008e220f3fe00ace34e5e22b94a236e5f40371bfe4144f513d2267c8170af"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.5/H8_sto-3g_singlet_linear_r-2.5.hdf5",
+  "blob": "a61fcea87f842e2e44b6ce63ad1b30c6055b9a2e",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.5/H8_sto-3g_singlet_linear_r-2.5.hdf5",
+  "sha256": "9930a06d6035e5175cc347f9cbe71dd28b3bcd75b2f34b0731d138510382188d"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.5/h_core.npy",
+  "blob": "7bc0a1541dd6410d6d6ffe7468ce3b80a0301b76",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.5/h_core.npy",
+  "sha256": "fb72f5d6c6e6d6a7f30affe31c82b3ac3227effbf26df19722a67980f94f0ae8"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.5/overlap.npy",
+  "blob": "92646410d868ab0fb5124d19d37338d0d1d4a4ba",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.5/overlap.npy",
+  "sha256": "25f33353cf68c0a6c305bff98fc53401247038529e23ae5b450661596614b778"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.5/tei.npy",
+  "blob": "c5f18a3aaf35c0430a43b275e520ee665c345a1a",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.5/tei.npy",
+  "sha256": "c48fe0495633703efa1cb76275713b1715c435469a166969f43f1a312945730e"
+ },
+ {
+  "source": "recirq",
+  "path": "raw/recirq/h_8_sto-3g/bond_distance_2.5/true_opdm.npy",
+  "blob": "539a24b84a2826aee999751ff69edf7e3b198690",
+  "url": "https://raw.githubusercontent.com/quantumlib/ReCirq/e9f8b5aea594e4f32889696a7907bbde7bb6bf71/recirq/hfvqe/molecular_data/hydrogen_chains/h_8_sto-3g/bond_distance_2.5/true_opdm.npy",
+  "sha256": "fe3b1b350b2e641c1e5d47ad0bc9f75f40fa7efc344b47110a8f60a50ab5a530"
+ }
+]

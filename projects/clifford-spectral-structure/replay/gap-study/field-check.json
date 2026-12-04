@@ -1,0 +1,1543 @@
+{
+ "intervals": [
+  {
+   "width": 1e-05,
+   "leaves": [
+    [
+     -1e-05,
+     1e-05,
+     9.51512584965576e-11
+    ]
+   ],
+   "witnessCount": 2,
+   "certifiedFraction": 1.0,
+   "samples": [
+    {
+     "t": -1e-05,
+     "discardError": 8.881784197001252e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -9.6875e-06,
+     "discardError": 9.059419880941277e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -9.375000000000001e-06,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -9.0625e-06,
+     "discardError": 8.171241461241152e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -8.750000000000001e-06,
+     "discardError": 9.947598300641403e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -8.4375e-06,
+     "discardError": 8.881784197001252e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -8.125000000000001e-06,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -7.8125e-06,
+     "discardError": 8.171241461241152e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -7.500000000000001e-06,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -7.1875e-06,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -6.875000000000001e-06,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -6.5625e-06,
+     "discardError": 8.881784197001252e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -6.25e-06,
+     "discardError": 6.750155989720952e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -5.9375e-06,
+     "discardError": 9.059419880941277e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -5.625e-06,
+     "discardError": 9.059419880941277e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -5.3125e-06,
+     "discardError": 8.171241461241152e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -5e-06,
+     "discardError": 9.059419880941277e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -4.6875000000000004e-06,
+     "discardError": 7.283063041541027e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -4.3750000000000005e-06,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -4.0625000000000005e-06,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -3.7500000000000005e-06,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -3.4375000000000005e-06,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -3.1250000000000006e-06,
+     "discardError": 6.750155989720952e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -2.8125000000000006e-06,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -2.4999999999999998e-06,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -2.1875000000000007e-06,
+     "discardError": 6.750155989720952e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -1.8749999999999998e-06,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -1.5625000000000007e-06,
+     "discardError": 8.171241461241152e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -1.2499999999999999e-06,
+     "discardError": 9.059419880941277e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -9.375000000000008e-07,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -6.249999999999999e-07,
+     "discardError": 7.815970093361102e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -3.125000000000008e-07,
+     "discardError": 7.815970093361102e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.0,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 3.125000000000008e-07,
+     "discardError": 7.638334409421077e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 6.249999999999999e-07,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 9.375000000000008e-07,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 1.2499999999999999e-06,
+     "discardError": 6.750155989720952e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 1.5625000000000007e-06,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 1.8749999999999998e-06,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 2.1875000000000007e-06,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 2.4999999999999998e-06,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 2.8125000000000006e-06,
+     "discardError": 7.283063041541027e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 3.1249999999999997e-06,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 3.4375000000000005e-06,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 3.7499999999999997e-06,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 4.0625000000000005e-06,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 4.375e-06,
+     "discardError": 8.881784197001252e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 4.6875000000000004e-06,
+     "discardError": 8.171241461241152e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 5.000000000000001e-06,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 5.312500000000002e-06,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 5.6249999999999995e-06,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 5.9375e-06,
+     "discardError": 7.638334409421077e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 6.250000000000001e-06,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 6.562500000000002e-06,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 6.874999999999999e-06,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 7.1875e-06,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 7.500000000000001e-06,
+     "discardError": 7.283063041541027e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 7.812500000000002e-06,
+     "discardError": 7.815970093361102e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 8.125e-06,
+     "discardError": 6.217248937900877e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 8.4375e-06,
+     "discardError": 8.171241461241152e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 8.750000000000001e-06,
+     "discardError": 6.572520305780927e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 9.062500000000002e-06,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 9.375e-06,
+     "discardError": 8.171241461241152e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 9.6875e-06,
+     "discardError": 6.572520305780927e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 1e-05,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": true
+    }
+   ]
+  },
+  {
+   "width": 0.0001,
+   "leaves": [
+    [
+     -0.0001,
+     -8.750000000000001e-05,
+     4.6139165726492027e-10
+    ],
+    [
+     -8.750000000000001e-05,
+     -7.500000000000001e-05,
+     2.582049678511559e-10
+    ],
+    [
+     -7.500000000000001e-05,
+     -5e-05,
+     5.320005546650756e-10
+    ],
+    [
+     -5e-05,
+     0.0,
+     8.968323598167217e-10
+    ],
+    [
+     0.0,
+     5e-05,
+     4.06499252824738e-10
+    ],
+    [
+     5e-05,
+     0.0001,
+     2.442839108016567e-10
+    ]
+   ],
+   "witnessCount": 7,
+   "certifiedFraction": 1.0,
+   "samples": [
+    {
+     "t": -0.0001,
+     "discardError": 3.410605131648481e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -9.687500000000001e-05,
+     "discardError": 3.161915174132446e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -9.375e-05,
+     "discardError": 2.8066438062523957e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -9.062500000000001e-05,
+     "discardError": 2.540190280342358e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -8.75e-05,
+     "discardError": 2.3803181647963356e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -8.4375e-05,
+     "discardError": 2.2737367544323206e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -8.125e-05,
+     "discardError": 2.113864638886298e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -7.8125e-05,
+     "discardError": 2.007283228522283e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -7.500000000000001e-05,
+     "discardError": 1.971756091734278e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -7.1875e-05,
+     "discardError": 1.9184653865522705e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -6.875e-05,
+     "discardError": 1.7763568394002505e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -6.562500000000001e-05,
+     "discardError": 1.509903313490213e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -6.25e-05,
+     "discardError": 1.5276668818842154e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -5.9375e-05,
+     "discardError": 1.474376176702208e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -5.6250000000000005e-05,
+     "discardError": 1.3855583347321954e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -5.3125000000000004e-05,
+     "discardError": 1.4033219031261979e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -5e-05,
+     "discardError": 1.3145040611561853e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -4.6875e-05,
+     "discardError": 1.1723955140041653e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -4.375e-05,
+     "discardError": 1.2079226507921703e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -4.0625000000000005e-05,
+     "discardError": 1.2434497875801753e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -3.7500000000000003e-05,
+     "discardError": 1.0480505352461478e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -3.4374999999999995e-05,
+     "discardError": 1.0835776720341528e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -3.125e-05,
+     "discardError": 1.0835776720341528e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -2.8125000000000006e-05,
+     "discardError": 1.0125233984581428e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -2.4999999999999998e-05,
+     "discardError": 9.414691248821327e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -2.1875000000000003e-05,
+     "discardError": 9.769962616701378e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -1.8749999999999995e-05,
+     "discardError": 9.237055564881302e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -1.5625e-05,
+     "discardError": 1.0658141036401503e-13,
+     "passCertificate": true
+    },
+    {
+     "t": -1.2500000000000006e-05,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -9.374999999999997e-06,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -6.250000000000003e-06,
+     "discardError": 6.750155989720952e-14,
+     "passCertificate": true
+    },
+    {
+     "t": -3.1249999999999946e-06,
+     "discardError": 6.750155989720952e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.0,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 3.1249999999999946e-06,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 6.250000000000003e-06,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 9.374999999999997e-06,
+     "discardError": 6.750155989720952e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 1.2500000000000006e-05,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 1.5625e-05,
+     "discardError": 7.283063041541027e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 1.8749999999999995e-05,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 2.1875000000000003e-05,
+     "discardError": 6.572520305780927e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 2.4999999999999998e-05,
+     "discardError": 7.638334409421077e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 2.8125000000000006e-05,
+     "discardError": 7.815970093361102e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 3.1250000000000014e-05,
+     "discardError": 5.5067062021407764e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 3.4374999999999995e-05,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 3.7500000000000003e-05,
+     "discardError": 5.684341886080802e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 4.062500000000001e-05,
+     "discardError": 7.638334409421077e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 4.374999999999999e-05,
+     "discardError": 6.217248937900877e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 4.6875e-05,
+     "discardError": 5.861977570020827e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 5.000000000000001e-05,
+     "discardError": 5.3290705182007514e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 5.312499999999999e-05,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 5.625e-05,
+     "discardError": 5.3290705182007514e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 5.937500000000001e-05,
+     "discardError": 4.796163466380676e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 6.250000000000001e-05,
+     "discardError": 6.927791673660977e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 6.5625e-05,
+     "discardError": 5.5067062021407764e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 6.875e-05,
+     "discardError": 5.5067062021407764e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 7.187500000000001e-05,
+     "discardError": 5.5067062021407764e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 7.5e-05,
+     "discardError": 6.217248937900877e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 7.8125e-05,
+     "discardError": 5.684341886080802e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 8.125000000000001e-05,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 8.437499999999999e-05,
+     "discardError": 5.684341886080802e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 8.75e-05,
+     "discardError": 7.815970093361102e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 9.062500000000001e-05,
+     "discardError": 6.572520305780927e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 9.375000000000002e-05,
+     "discardError": 4.085620730620576e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 9.6875e-05,
+     "discardError": 5.5067062021407764e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.0001,
+     "discardError": 4.440892098500626e-14,
+     "passCertificate": true
+    }
+   ]
+  },
+  {
+   "width": 0.001,
+   "leaves": [
+    [
+     -0.001,
+     -0.000875,
+     1.6363023726340452e-09
+    ],
+    [
+     -0.000875,
+     -0.00075,
+     1.2625289756022978e-09
+    ],
+    [
+     -0.00075,
+     -0.000625,
+     4.8596552220795155e-09
+    ],
+    [
+     -0.000625,
+     -0.0005,
+     2.4906851511771068e-08
+    ],
+    [
+     -0.0005,
+     -0.000375,
+     1.5121065211168008e-08
+    ],
+    [
+     -0.000375,
+     -0.00025,
+     9.453342672319142e-09
+    ],
+    [
+     -0.00025,
+     -0.000125,
+     8.548526775955082e-08
+    ],
+    [
+     -0.000125,
+     0.0,
+     7.79866522606687e-08
+    ],
+    [
+     0.0,
+     0.000125,
+     1.857332715914016e-09
+    ],
+    [
+     0.000125,
+     0.00025,
+     8.840608580747618e-10
+    ],
+    [
+     0.00025,
+     0.000375,
+     9.434426754259687e-10
+    ],
+    [
+     0.000375,
+     0.0005,
+     4.085239406791095e-09
+    ],
+    [
+     0.0005,
+     0.000625,
+     1.0460232952619472e-08
+    ],
+    [
+     0.000625,
+     0.00075,
+     6.6908273539923845e-09
+    ],
+    [
+     0.00075,
+     0.000875,
+     4.088901210920602e-08
+    ],
+    [
+     0.000875,
+     0.001,
+     5.540508345448355e-08
+    ]
+   ],
+   "witnessCount": 17,
+   "certifiedFraction": 0.125,
+   "samples": [
+    {
+     "t": -0.001,
+     "discardError": 5.684341886080802e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00096875,
+     "discardError": 4.085620730620576e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0009375,
+     "discardError": 5.3290705182007514e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00090625,
+     "discardError": 5.3290705182007514e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.000875,
+     "discardError": 6.217248937900877e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00084375,
+     "discardError": 5.1514348342607263e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0008125000000000001,
+     "discardError": 5.861977570020827e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00078125,
+     "discardError": 6.039613253960852e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00075,
+     "discardError": 7.283063041541027e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00071875,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0006875,
+     "discardError": 1.0302869668521453e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00065625,
+     "discardError": 1.2256862191861728e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.000625,
+     "discardError": 1.7408297026122455e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00059375,
+     "discardError": 2.575717417130363e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0005625000000000001,
+     "discardError": 6.199485369506874e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00053125,
+     "discardError": 1.4104273304837989e-12,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0005,
+     "discardError": 3.4638958368304884e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00046875,
+     "discardError": 1.9539925233402755e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00043749999999999995,
+     "discardError": 1.4210854715202004e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00040625000000000004,
+     "discardError": 1.1901590823981678e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.000375,
+     "discardError": 1.0480505352461478e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00034375,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00031250000000000006,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00028125000000000003,
+     "discardError": 6.217248937900877e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00025,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00021874999999999998,
+     "discardError": 1.2079226507921703e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00018749999999999995,
+     "discardError": 1.758593271006248e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00015625000000000003,
+     "discardError": 4.050093593832571e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.000125,
+     "discardError": 1.7976731214730535e-12,
+     "passCertificate": false
+    },
+    {
+     "t": -9.374999999999997e-05,
+     "discardError": 2.8066438062523957e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -6.250000000000006e-05,
+     "discardError": 1.5276668818842154e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -3.125000000000003e-05,
+     "discardError": 1.0835776720341528e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 3.125000000000003e-05,
+     "discardError": 5.5067062021407764e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 6.250000000000006e-05,
+     "discardError": 7.105427357601002e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 9.375000000000008e-05,
+     "discardError": 4.085620730620576e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0001250000000000001,
+     "discardError": 4.973799150320701e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.00015624999999999992,
+     "discardError": 4.440892098500626e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.00018749999999999995,
+     "discardError": 4.796163466380676e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.00021874999999999998,
+     "discardError": 6.039613253960852e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.00025,
+     "discardError": 5.3290705182007514e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.00028125000000000003,
+     "discardError": 4.440892098500626e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.00031250000000000006,
+     "discardError": 4.440892098500626e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.0003437500000000001,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.0003749999999999999,
+     "discardError": 5.5067062021407764e-14,
+     "passCertificate": true
+    },
+    {
+     "t": 0.00040624999999999993,
+     "discardError": 5.5067062021407764e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.00043749999999999995,
+     "discardError": 6.927791673660977e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.00046875,
+     "discardError": 6.039613253960852e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0005,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.00053125,
+     "discardError": 1.545430450278218e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0005625000000000001,
+     "discardError": 5.044853423896711e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0005937500000000001,
+     "discardError": 1.4210854715202004e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0006250000000000001,
+     "discardError": 9.059419880941277e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0006562499999999999,
+     "discardError": 1.509903313490213e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0006875,
+     "discardError": 1.2256862191861728e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.00071875,
+     "discardError": 2.0605739337042905e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.00075,
+     "discardError": 2.5934809855243657e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.00078125,
+     "discardError": 4.0678571622265736e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0008125000000000001,
+     "discardError": 9.57456336436735e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0008437500000000001,
+     "discardError": 5.099920485918119e-12,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0008749999999999999,
+     "discardError": 9.912071163853398e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0009062499999999999,
+     "discardError": 6.838973831690964e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0009375,
+     "discardError": 1.9539925233402755e-12,
+     "passCertificate": false
+    },
+    {
+     "t": 0.00096875,
+     "discardError": 2.211564265053312e-12,
+     "passCertificate": false
+    },
+    {
+     "t": 0.001,
+     "discardError": 9.9298347322474e-13,
+     "passCertificate": false
+    }
+   ]
+  },
+  {
+   "width": 0.01,
+   "leaves": [
+    [
+     -0.01,
+     -0.00875,
+     9.777488469089209e-08
+    ],
+    [
+     -0.00875,
+     -0.0075,
+     9.107529436530953e-08
+    ],
+    [
+     -0.0075,
+     -0.00625,
+     2.998299138000996e-08
+    ],
+    [
+     -0.00625,
+     -0.005,
+     1.37560060730274e-07
+    ],
+    [
+     -0.005,
+     -0.00375,
+     1.3516269024851266e-07
+    ],
+    [
+     -0.00375,
+     -0.0025,
+     7.09903964522264e-08
+    ],
+    [
+     -0.0025,
+     -0.00125,
+     8.328244168740828e-08
+    ],
+    [
+     -0.00125,
+     0.0,
+     4.806271096688573e-08
+    ],
+    [
+     0.0,
+     0.00125,
+     5.988964819238805e-07
+    ],
+    [
+     0.00125,
+     0.0025,
+     6.972231629669453e-07
+    ],
+    [
+     0.0025,
+     0.00375,
+     3.57870615243739e-07
+    ],
+    [
+     0.00375,
+     0.005,
+     1.2219446748973514e-07
+    ],
+    [
+     0.005,
+     0.00625,
+     1.7172424047405335e-07
+    ],
+    [
+     0.00625,
+     0.0075,
+     1.5662813924619954e-07
+    ],
+    [
+     0.0075,
+     0.00875,
+     3.1941533015587136e-08
+    ],
+    [
+     0.00875,
+     0.01,
+     1.5436645259639233e-08
+    ]
+   ],
+   "witnessCount": 17,
+   "certifiedFraction": 0.0,
+   "samples": [
+    {
+     "t": -0.01,
+     "discardError": 1.2789769243681803e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0096875,
+     "discardError": 8.72191208145523e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.009375,
+     "discardError": 1.723066134218243e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.009062500000000001,
+     "discardError": 3.9612757518625585e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00875,
+     "discardError": 2.113864638886298e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0084375,
+     "discardError": 4.050093593832571e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.008125,
+     "discardError": 4.0323300254385686e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0078125,
+     "discardError": 1.9184653865522705e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0075,
+     "discardError": 5.684341886080802e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0071875,
+     "discardError": 5.1514348342607263e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.006875,
+     "discardError": 4.796163466380676e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.006562500000000001,
+     "discardError": 6.572520305780927e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00625,
+     "discardError": 4.440892098500626e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0059375,
+     "discardError": 4.618527782440651e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.005625,
+     "discardError": 6.572520305780927e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0053125,
+     "discardError": 1.3358203432289883e-12,
+     "passCertificate": false
+    },
+    {
+     "t": -0.005,
+     "discardError": 7.283063041541027e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0046875,
+     "discardError": 2.829736445164599e-12,
+     "passCertificate": false
+    },
+    {
+     "t": -0.004375,
+     "discardError": 9.237055564881302e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0040625,
+     "discardError": 6.039613253960852e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.00375,
+     "discardError": 4.440892098500626e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0034375000000000005,
+     "discardError": 9.752199048307375e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.003125,
+     "discardError": 7.460698725481052e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0028125,
+     "discardError": 3.765876499528531e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0025000000000000005,
+     "discardError": 1.474376176702208e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0021875,
+     "discardError": 2.7355895326763857e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.001875,
+     "discardError": 1.0302869668521453e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0015624999999999997,
+     "discardError": 4.440892098500626e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0012499999999999994,
+     "discardError": 4.618527782440651e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0009375000000000008,
+     "discardError": 4.085620730620576e-14,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0006250000000000006,
+     "discardError": 1.652011860642233e-13,
+     "passCertificate": false
+    },
+    {
+     "t": -0.0003125000000000003,
+     "discardError": 7.105427357601002e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0,
+     "discardError": 8.704148513061227e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0003125000000000003,
+     "discardError": 8.881784197001252e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0006250000000000006,
+     "discardError": 9.414691248821327e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0009375000000000008,
+     "discardError": 1.9610979506978765e-12,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0012499999999999994,
+     "discardError": 3.078426402680634e-12,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0015624999999999997,
+     "discardError": 1.1901590823981678e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.001875,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0021875,
+     "discardError": 8.526512829121202e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0025000000000000005,
+     "discardError": 1.2807532812075806e-12,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0028125000000000008,
+     "discardError": 1.652011860642233e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0031249999999999993,
+     "discardError": 2.948752353404416e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0034374999999999996,
+     "discardError": 2.291500322826323e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.00375,
+     "discardError": 1.3500311979441904e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0040625,
+     "discardError": 4.671818487622659e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.004375,
+     "discardError": 9.237055564881302e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.004687500000000001,
+     "discardError": 4.938272013532696e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.004999999999999999,
+     "discardError": 1.652011860642233e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0053124999999999995,
+     "discardError": 2.717825964282383e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.005625,
+     "discardError": 8.348877145181177e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0059375,
+     "discardError": 9.059419880941277e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.00625,
+     "discardError": 3.6415315207705135e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.006562500000000001,
+     "discardError": 1.652011860642233e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.006875000000000001,
+     "discardError": 7.993605777301127e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.007187500000000001,
+     "discardError": 5.826450433232822e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0075000000000000015,
+     "discardError": 1.3145040611561853e-13,
+     "passCertificate": false
+    },
+    {
+     "t": 0.007812500000000002,
+     "discardError": 6.217248937900877e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.008124999999999999,
+     "discardError": 6.927791673660977e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.008437499999999999,
+     "discardError": 5.1514348342607263e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.008749999999999999,
+     "discardError": 4.796163466380676e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0090625,
+     "discardError": 5.5067062021407764e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.009375,
+     "discardError": 4.440892098500626e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.0096875,
+     "discardError": 5.3290705182007514e-14,
+     "passCertificate": false
+    },
+    {
+     "t": 0.01,
+     "discardError": 1.0835776720341528e-13,
+     "passCertificate": false
+    }
+   ]
+  }
+ ],
+ "control": {
+  "endpoints": [
+   5.000000001110254e-12,
+   5.000000001110254e-12
+  ],
+  "intervalBound": 2.000015000000012e-06,
+  "midpointDisplacement": 1e-06
+ }
+}

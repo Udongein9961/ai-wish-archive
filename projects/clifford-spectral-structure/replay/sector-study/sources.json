@@ -1,0 +1,19 @@
+{
+  "url": "https://raw.githubusercontent.com/AlexisRalli/VQE-code/1913f9967ea6363d59209c569ef80fa3be097eb1/Projects/CS_VQE/data/Hamiltonians_pre_tapering.zip",
+  "gitBlob": "c09044d339505abf25ede45c04f6b0c85d2855f2",
+  "zipSha256": "27c2bcee7885ad7ccab04e64f5e955b33150da2752e23a86304029158d758360",
+  "decodedTablesSha256": "7f4181bf5e411d0c203fef15cc13850a74dc7a3ce223cf09fdc2465aa3429278",
+  "reducedSha256": "3ee74fe85506f8a785186c84bcc95611b5364bc654893e33990a86b198fc7c5b",
+  "names": {
+    "Ne1_STO-3G_singlet": "Ne1_STO-3G_singlet_NeNe",
+    "H1-F1_STO-3G_singlet": "H1-F1_STO-3G_singlet_HFHF",
+    "H1-Li1_STO-3G_singlet": "H1-Li1_STO-3G_singlet_LiHLiH",
+    "H1-He1_STO-3G_singlet": "H1-He1_STO-3G_singlet_1+_HeH+_STO-3GHeH+_STO-3G",
+    "H3_STO-3G_singlet_1+": "H3_STO-3G_singlet_1+_H3+H3+",
+    "H1-He1_3-21G_singlet_1+": "H1-He1_3-21G_singlet_1+_HeH+_3-21GHeH+_3-21G",
+    "H2_6-31G_singlet": "H2_6-31G_singlet_H2_6-31GH2_6-31G",
+    "H2_3-21G_singlet": "H2_3-21G_singlet_H2_3-21GH2_3-21G",
+    "H1-O1_STO-3G_singlet": "H1-O1_STO-3G_singlet_-1-_OH-OH-",
+    "Be1_STO-3G_singlet": "Be1_STO-3G_singlet_BeBe"
+  }
+}

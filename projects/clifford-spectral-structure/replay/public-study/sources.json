@@ -1,0 +1,20 @@
+{
+  "chemistry": {
+    "file": "hamiltonians.txt",
+    "authors": "William M. Kirby, Andrew Tranter and Peter J. Love",
+    "paper": "https://doi.org/10.22331/q-2021-05-14-456",
+    "repository": "https://github.com/wmkirby1/ContextualSubspaceVQE",
+    "revision": "4d1503f731535e5f9724c0b607aa00991c22c4f1",
+    "raw": "https://raw.githubusercontent.com/wmkirby1/ContextualSubspaceVQE/4d1503f731535e5f9724c0b607aa00991c22c4f1/hamiltonians.txt",
+    "sha256": "3ee74fe85506f8a785186c84bcc95611b5364bc654893e33990a86b198fc7c5b",
+    "license": "chemistry-LICENSE"
+  },
+  "wavelets": {
+    "file": "filters.json",
+    "producer": "PyWavelets 1.8.0, Wavelet.dec_lo and Wavelet.dec_hi",
+    "source": "https://github.com/PyWavelets/pywt/tree/v1.8.0",
+    "documentation": "https://pywavelets.readthedocs.io/en/latest/ref/wavelets.html",
+    "sha256": "2be612832d2ba84e4ceb299f2fc5a58527d3a7cbace686a3eabee518246be8d4",
+    "license": "wavelets-LICENSE"
+  }
+}

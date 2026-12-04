@@ -1,0 +1,85 @@
+{
+ "nativeRational": [
+  {
+   "point": 0.8,
+   "row": 1.5361000618570193e-14,
+   "generator": 3.0516963984059023e-14
+  },
+  {
+   "point": 1.4,
+   "row": 5.991676568891094e-11,
+   "generator": 4.277244460960539e-10
+  },
+  {
+   "point": 1.6,
+   "row": 5.576131697140425e-12,
+   "generator": 1.5485030838008904e-11
+  },
+  {
+   "point": 3.0,
+   "row": 9.213634073268318e-13,
+   "generator": 2.7981248974782516e-12
+  }
+ ],
+ "hydrogenChain": [
+  {
+   "point": 0.5,
+   "distance": 6.452742341573645e-15,
+   "sourceReversalDiscrepancy": 1.3322676295501878e-15,
+   "blockSpectrumError": 1.1102230246251565e-14
+  },
+  {
+   "point": 0.9,
+   "distance": 4.3239567584341095e-15,
+   "sourceReversalDiscrepancy": 8.881784197001252e-16,
+   "blockSpectrumError": 2.6645352591003757e-15
+  },
+  {
+   "point": 1.3,
+   "distance": 6.619826011932972e-15,
+   "sourceReversalDiscrepancy": 4.440892098500626e-16,
+   "blockSpectrumError": 2.886579864025407e-15
+  },
+  {
+   "point": 1.7,
+   "distance": 1.1228619113698727e-14,
+   "sourceReversalDiscrepancy": 4.440892098500626e-16,
+   "blockSpectrumError": 1.2212453270876722e-15
+  },
+  {
+   "point": 2.1,
+   "distance": 1.472966281233676e-13,
+   "sourceReversalDiscrepancy": 2.220446049250313e-16,
+   "blockSpectrumError": 1.5543122344752192e-15
+  },
+  {
+   "point": 2.5,
+   "distance": 1.0246356497806407e-12,
+   "sourceReversalDiscrepancy": 2.220446049250313e-16,
+   "blockSpectrumError": 5.551115123125783e-16
+  }
+ ],
+ "planted": {
+  "certified": false,
+  "lower": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ],
+   "3": [
+    0,
+    1
+   ]
+  },
+  "base": {
+   "1": 1.479934737422357e-15,
+   "2": 2.8332578758002878e-15,
+   "3": 2.9323553486301393e-15
+  },
+  "rho": 4.9628397815856556e-14
+ }
+}

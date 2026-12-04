@@ -1,0 +1,50 @@
+[
+  {
+    "distance": 1.2,
+    "method": "frozen",
+    "routes": [
+      "covered",
+      "covered",
+      "covered",
+      "direct"
+    ],
+    "accepted": true,
+    "evaluatedLeafMax": 9.64489440927325e-10
+  },
+  {
+    "distance": 1.2,
+    "method": "corrected",
+    "routes": [
+      "rejected",
+      "rejected",
+      "rejected",
+      "direct"
+    ],
+    "accepted": false,
+    "evaluatedLeafMax": 3.776771386760639e-09
+  },
+  {
+    "distance": 1.4,
+    "method": "frozen",
+    "routes": [
+      "covered",
+      "covered",
+      "covered",
+      "direct"
+    ],
+    "accepted": true,
+    "evaluatedLeafMax": 3.6392052629832923e-10
+  },
+  {
+    "distance": 1.4,
+    "method": "corrected",
+    "routes": [
+      "covered",
+      "covered",
+      "covered",
+      "direct"
+    ],
+    "accepted": true,
+    "evaluatedLeafMax": 5.904954777003066e-10
+  }
+]

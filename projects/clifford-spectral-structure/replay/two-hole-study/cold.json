@@ -1,0 +1,3446 @@
+{
+ "molvqe21_ch2o_equi_cc_pvtz_2": [
+  {
+   "rep": 0,
+   "mode": "holes",
+   "setup": 0.4743000026792288,
+   "steps": [
+    1.411900004313793
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldParity",
+   "setup": 0.13970000145491213,
+   "steps": [
+    1.5846000023884699
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "fieldFull",
+   "setup": 0.10699999984353781,
+   "steps": [
+    1.479099999414757
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "holeParity",
+   "setup": 0.3788999965763651,
+   "steps": [
+    1.3676999951712787
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "native",
+   "setup": 0.07519999780924991,
+   "steps": [
+    1.4627999989897944
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldSpin",
+   "setup": 2.3689000008744188,
+   "steps": [
+    1.5118000010261312
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "cachedSD",
+   "setup": 119.52959999325685,
+   "steps": [
+    1.5859000050113536
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "holes",
+   "setup": 0.3954999992856756,
+   "steps": [
+    1.5353999988292344
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldParity",
+   "setup": 0.14229999942472205,
+   "steps": [
+    1.648199999181088
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "holeParity",
+   "setup": 0.37929999962216243,
+   "steps": [
+    1.3593999974546023
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldSpin",
+   "setup": 2.245199997560121,
+   "steps": [
+    1.4711999974679202
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "cachedSD",
+   "setup": 119.10879999777535,
+   "steps": [
+    1.4745000007678755
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldFull",
+   "setup": 0.15870000061113387,
+   "steps": [
+    1.6912999999476597
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "native",
+   "setup": 0.0720999960321933,
+   "steps": [
+    1.4603999952669255
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "cachedSD",
+   "setup": 119.58049999520881,
+   "steps": [
+    1.5125999998417683
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "holeParity",
+   "setup": 0.4045999958179891,
+   "steps": [
+    1.5503999966313131
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldSpin",
+   "setup": 2.281799999764189,
+   "steps": [
+    1.535900002636481
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "native",
+   "setup": 0.08969999908003956,
+   "steps": [
+    1.4747999957762659
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldFull",
+   "setup": 0.0999000039882958,
+   "steps": [
+    1.5016000033938326
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "fieldParity",
+   "setup": 0.09819999831961468,
+   "steps": [
+    1.571400003740564
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "holes",
+   "setup": 0.4499000060604885,
+   "steps": [
+    1.4309999969555065
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holes",
+   "setup": 0.4307999988668598,
+   "steps": [
+    1.3896999953431077
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldSpin",
+   "setup": 2.367900000535883,
+   "steps": [
+    1.4897000000928529
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "cachedSD",
+   "setup": 121.1951000004774,
+   "steps": [
+    1.4983000000938773
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "native",
+   "setup": 0.1843999998527579,
+   "steps": [
+    1.5448999984073453
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holeParity",
+   "setup": 0.44319999869912863,
+   "steps": [
+    1.521900005172938
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldParity",
+   "setup": 0.112599998828955,
+   "steps": [
+    1.5481000009458512
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "fieldFull",
+   "setup": 0.10119999933522195,
+   "steps": [
+    1.4780999990762211
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "native",
+   "setup": 0.0957000011112541,
+   "steps": [
+    1.465100001951214
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldParity",
+   "setup": 0.11890000314451754,
+   "steps": [
+    1.5652999936719425
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "fieldFull",
+   "setup": 0.10880000627366826,
+   "steps": [
+    1.4898000008543022
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "cachedSD",
+   "setup": 119.57350000011502,
+   "steps": [
+    1.4828999992460012
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldSpin",
+   "setup": 2.3313999990932643,
+   "steps": [
+    1.646600001549814
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "holeParity",
+   "setup": 0.36160000308882445,
+   "steps": [
+    1.4099999971222132
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "holes",
+   "setup": 0.36279999767430127,
+   "steps": [
+    1.3068999978713691
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldParity",
+   "setup": 0.11649999942164868,
+   "steps": [
+    1.5309000009438023
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "fieldSpin",
+   "setup": 2.236699998320546,
+   "steps": [
+    1.4365999959409237
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "cachedSD",
+   "setup": 120.034300001862,
+   "steps": [
+    1.5217999971355312
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "native",
+   "setup": 0.11950000043725595,
+   "steps": [
+    1.5767000004416332
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldFull",
+   "setup": 0.12760000390699133,
+   "steps": [
+    1.5123999983188696
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "holeParity",
+   "setup": 0.4010999982710928,
+   "steps": [
+    1.4393999954336323
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "holes",
+   "setup": 0.35149999894201756,
+   "steps": [
+    1.2959999949089251
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "cachedSD",
+   "setup": 119.2739000034635,
+   "steps": [
+    1.5160999973886646
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "holes",
+   "setup": 0.39650000690016896,
+   "steps": [
+    1.4661999957752414
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldSpin",
+   "setup": 2.311500000359956,
+   "steps": [
+    1.5262999950209633
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "native",
+   "setup": 0.0794000006862916,
+   "steps": [
+    1.4752999995835125
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldFull",
+   "setup": 0.1190999973914586,
+   "steps": [
+    1.58680000458844
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "fieldParity",
+   "setup": 0.11020000238204375,
+   "steps": [
+    1.557600000523962
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "holeParity",
+   "setup": 0.3950000027543865,
+   "steps": [
+    1.401000001351349
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  }
+ ],
+ "molvqe21_co_equi_cc_pvtz_2": [
+  {
+   "rep": 0,
+   "mode": "holes",
+   "setup": 0.3660000002128072,
+   "steps": [
+    1.313000000664033
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldParity",
+   "setup": 0.1081000009435229,
+   "steps": [
+    1.56309999874793
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "fieldFull",
+   "setup": 0.1412999990861863,
+   "steps": [
+    1.4968999967095442
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "holeParity",
+   "setup": 0.38779999886173755,
+   "steps": [
+    1.3678999966941774
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "native",
+   "setup": 0.07899999764049426,
+   "steps": [
+    1.4818999989074655
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldSpin",
+   "setup": 2.2680999973090366,
+   "steps": [
+    1.5039999998407438
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "cachedSD",
+   "setup": 120.81310000212397,
+   "steps": [
+    1.4643000031355768
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "holes",
+   "setup": 0.3952999977627769,
+   "steps": [
+    1.4604000025428832
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldParity",
+   "setup": 0.1281000004382804,
+   "steps": [
+    1.6017000016290694
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "holeParity",
+   "setup": 0.3752999982680194,
+   "steps": [
+    1.3571000017691404
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldSpin",
+   "setup": 2.3746000006212853,
+   "steps": [
+    1.6121000007842667
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "cachedSD",
+   "setup": 120.01040000177454,
+   "steps": [
+    1.5148999955272302
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldFull",
+   "setup": 0.17519999528303742,
+   "steps": [
+    1.6636000000289641
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "native",
+   "setup": 0.11349999840604141,
+   "steps": [
+    1.5371000044979155
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "cachedSD",
+   "setup": 120.10680000093998,
+   "steps": [
+    1.5226999967126176
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "holeParity",
+   "setup": 0.40779999835649505,
+   "steps": [
+    1.5830999982426874
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldSpin",
+   "setup": 2.2658000016235746,
+   "steps": [
+    1.5668000050936826
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "native",
+   "setup": 0.07760000153211877,
+   "steps": [
+    1.4831000007689
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldFull",
+   "setup": 0.1021999996737577,
+   "steps": [
+    1.5390000044135377
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "fieldParity",
+   "setup": 0.10450000263517722,
+   "steps": [
+    1.5886999972281046
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "holes",
+   "setup": 0.39489999471697956,
+   "steps": [
+    1.3295999960973859
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holes",
+   "setup": 0.3608999977586791,
+   "steps": [
+    1.2964999987161718
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldSpin",
+   "setup": 2.22829999984242,
+   "steps": [
+    1.4372000005096197
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "cachedSD",
+   "setup": 120.2973000035854,
+   "steps": [
+    1.5413000000989996
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "native",
+   "setup": 0.10779999865917489,
+   "steps": [
+    1.6204000057769008
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holeParity",
+   "setup": 0.3862000012304634,
+   "steps": [
+    1.4602999945054762
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldParity",
+   "setup": 0.13469999976223335,
+   "steps": [
+    1.6830000022309832
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "fieldFull",
+   "setup": 0.10710000060498714,
+   "steps": [
+    1.4947000017855316
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "native",
+   "setup": 0.08030000026337802,
+   "steps": [
+    1.4813999951002188
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldParity",
+   "setup": 0.09869999485090375,
+   "steps": [
+    1.559399999678135
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "fieldFull",
+   "setup": 0.10240000119665638,
+   "steps": [
+    1.4826999977231026
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "cachedSD",
+   "setup": 120.69299999711802,
+   "steps": [
+    1.5244999958667904
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldSpin",
+   "setup": 2.382200000283774,
+   "steps": [
+    1.7099000033340417
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "holeParity",
+   "setup": 0.4044999950565398,
+   "steps": [
+    1.452399999834597
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "holes",
+   "setup": 0.3578999967430718,
+   "steps": [
+    1.3170999955036677
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldParity",
+   "setup": 0.12460000289138407,
+   "steps": [
+    1.6004000062821433
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "fieldSpin",
+   "setup": 2.235100000689272,
+   "steps": [
+    1.4575000022887252
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "cachedSD",
+   "setup": 122.42010000045411,
+   "steps": [
+    1.5459999995073304
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "native",
+   "setup": 0.12849999620812014,
+   "steps": [
+    1.5531999961240217
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldFull",
+   "setup": 0.11770000128308311,
+   "steps": [
+    1.6076999963843264
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "holeParity",
+   "setup": 0.4178000017418526,
+   "steps": [
+    1.4911999969626777
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "holes",
+   "setup": 0.3667999990284443,
+   "steps": [
+    1.3199999957578257
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "cachedSD",
+   "setup": 121.97849999938626,
+   "steps": [
+    1.5273000026354566
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "holes",
+   "setup": 0.4019999978481792,
+   "steps": [
+    1.6130000003613532
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldSpin",
+   "setup": 2.3321000044234097,
+   "steps": [
+    1.5770000027259812
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "native",
+   "setup": 0.08070000330917537,
+   "steps": [
+    1.535900002636481
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldFull",
+   "setup": 0.11390000145183876,
+   "steps": [
+    1.5783999988343567
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "fieldParity",
+   "setup": 0.13139999646227807,
+   "steps": [
+    1.630200000363402
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "holeParity",
+   "setup": 0.4084999964106828,
+   "steps": [
+    1.4086000010138378
+   ],
+   "maxError": 5.684341886080802e-14,
+   "misses": null
+  }
+ ],
+ "molvqe21_h5_near_equi_sto3g_1": [
+  {
+   "rep": 0,
+   "mode": "fieldParity",
+   "setup": 0.12889999925391749,
+   "steps": [
+    0.5282999991322868
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "holeParity",
+   "setup": 0.287499999103602,
+   "steps": [
+    0.40609999996377155
+   ],
+   "maxError": 8.881784197001252e-15,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "holes",
+   "setup": 0.2519999979995191,
+   "steps": [
+    0.34020000020973384
+   ],
+   "maxError": 1.3322676295501878e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldFull",
+   "setup": 0.1114999977289699,
+   "steps": [
+    0.4474000015761703
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "fieldSpin",
+   "setup": 1.2732999966829084,
+   "steps": [
+    0.7213999997475185
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "cachedSD",
+   "setup": 55.462700001953635,
+   "steps": [
+    0.3470999945420772
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "native",
+   "setup": 0.0810999990790151,
+   "steps": [
+    0.39370000013150275
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldParity",
+   "setup": 0.11399999493733048,
+   "steps": [
+    0.473300002340693
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "holeParity",
+   "setup": 0.2865000060410239,
+   "steps": [
+    0.4040000058012083
+   ],
+   "maxError": 8.881784197001252e-15,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldSpin",
+   "setup": 1.2471000009099953,
+   "steps": [
+    0.6601999994018115
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "native",
+   "setup": 0.06330000178422779,
+   "steps": [
+    0.36700000055134296
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "cachedSD",
+   "setup": 55.36779999965802,
+   "steps": [
+    0.34890000097220764
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldFull",
+   "setup": 0.11439999798312783,
+   "steps": [
+    0.3986000010627322
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "holes",
+   "setup": 0.2647000001161359,
+   "steps": [
+    0.35600000410340726
+   ],
+   "maxError": 1.3322676295501878e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "cachedSD",
+   "setup": 54.787400003988296,
+   "steps": [
+    0.3540999969118275
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldSpin",
+   "setup": 1.2884999960078858,
+   "steps": [
+    0.7115999978850596
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "fieldParity",
+   "setup": 0.08479999814881012,
+   "steps": [
+    0.4198000024189241
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "fieldFull",
+   "setup": 0.08280000474769622,
+   "steps": [
+    0.37900000461377203
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "native",
+   "setup": 0.05749999399995431,
+   "steps": [
+    0.38270000368356705
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "holeParity",
+   "setup": 0.2721999990171753,
+   "steps": [
+    0.40240000089397654
+   ],
+   "maxError": 8.881784197001252e-15,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "holes",
+   "setup": 0.25939999613910913,
+   "steps": [
+    0.3502999970805831
+   ],
+   "maxError": 1.3322676295501878e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holeParity",
+   "setup": 0.27119999867863953,
+   "steps": [
+    0.41649999911896884
+   ],
+   "maxError": 8.881784197001252e-15,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldFull",
+   "setup": 0.09510000381851569,
+   "steps": [
+    0.39090000063879415
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "fieldSpin",
+   "setup": 1.2338999949861318,
+   "steps": [
+    0.654499999654945
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "cachedSD",
+   "setup": 55.044599997927435,
+   "steps": [
+    0.33790000452427194
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "native",
+   "setup": 0.08200000593205914,
+   "steps": [
+    0.38930000300752
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holes",
+   "setup": 0.27159999444847926,
+   "steps": [
+    0.35660000139614567
+   ],
+   "maxError": 1.3322676295501878e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldParity",
+   "setup": 0.09780000254977494,
+   "steps": [
+    0.44799999886890873
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "holeParity",
+   "setup": 0.2766999969026074,
+   "steps": [
+    0.3952999977627769
+   ],
+   "maxError": 8.881784197001252e-15,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldSpin",
+   "setup": 1.3285999957588501,
+   "steps": [
+    0.6868999989819713
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "fieldParity",
+   "setup": 0.08529999468009919,
+   "steps": [
+    0.4245999953127466
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "holes",
+   "setup": 0.258100000792183,
+   "steps": [
+    0.33960000291699544
+   ],
+   "maxError": 1.3322676295501878e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldFull",
+   "setup": 0.08660000457894057,
+   "steps": [
+    0.3763999993680045
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "native",
+   "setup": 0.05999999848427251,
+   "steps": [
+    0.36859999818261713
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "cachedSD",
+   "setup": 54.89520000264747,
+   "steps": [
+    0.3617999973357655
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "holes",
+   "setup": 0.2722999997786246,
+   "steps": [
+    0.3615000023273751
+   ],
+   "maxError": 1.3322676295501878e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "holeParity",
+   "setup": 0.2595999976620078,
+   "steps": [
+    0.4123999970033765
+   ],
+   "maxError": 8.881784197001252e-15,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "cachedSD",
+   "setup": 54.73830000119051,
+   "steps": [
+    0.3488000002107583
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldSpin",
+   "setup": 1.3158000001567416,
+   "steps": [
+    0.6954999989829957
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "fieldFull",
+   "setup": 0.10130000009667128,
+   "steps": [
+    0.3834999952232465
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "fieldParity",
+   "setup": 0.08929999603424221,
+   "steps": [
+    0.4526999982772395
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "native",
+   "setup": 0.06260000373004004,
+   "steps": [
+    0.367300002835691
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "holeParity",
+   "setup": 0.2993000016431324,
+   "steps": [
+    0.43400000140536577
+   ],
+   "maxError": 8.881784197001252e-15,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldFull",
+   "setup": 0.10270000348100439,
+   "steps": [
+    0.38689999928465113
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "fieldParity",
+   "setup": 0.08679999882588163,
+   "steps": [
+    0.43149999692104757
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "cachedSD",
+   "setup": 55.42489999788813,
+   "steps": [
+    0.34720000257948413
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "native",
+   "setup": 0.08769999840296805,
+   "steps": [
+    0.39259999903151765
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "holes",
+   "setup": 0.27150000096298754,
+   "steps": [
+    0.36499999987427145
+   ],
+   "maxError": 1.3322676295501878e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldSpin",
+   "setup": 1.2856000030296855,
+   "steps": [
+    0.7342000026255846
+   ],
+   "maxError": 9.769962616701378e-15,
+   "misses": 1
+  }
+ ],
+ "molvqe21_h6_near_equi_cc_pvtz_2": [
+  {
+   "rep": 0,
+   "mode": "holes",
+   "setup": 0.4160000025876798,
+   "steps": [
+    1.3846000001649372
+   ],
+   "maxError": 3.197442310920451e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldParity",
+   "setup": 0.12599999899975955,
+   "steps": [
+    1.2940000015078112
+   ],
+   "maxError": 2.6645352591003757e-14,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "fieldFull",
+   "setup": 0.1033000007737428,
+   "steps": [
+    1.6102000008686446
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "holeParity",
+   "setup": 0.44470000284491107,
+   "steps": [
+    1.072899998689536
+   ],
+   "maxError": 2.220446049250313e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "native",
+   "setup": 0.09929999941959977,
+   "steps": [
+    1.5567000009468757
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldSpin",
+   "setup": 2.2954000014578924,
+   "steps": [
+    1.5133000051719137
+   ],
+   "maxError": 2.1316282072803006e-14,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "cachedSD",
+   "setup": 122.20240000169724,
+   "steps": [
+    1.5617000026395544
+   ],
+   "maxError": 1.9539925233402755e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "holes",
+   "setup": 0.4144000049564056,
+   "steps": [
+    1.4253999979700893
+   ],
+   "maxError": 3.197442310920451e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldParity",
+   "setup": 0.1388000018778257,
+   "steps": [
+    1.3144999975338578
+   ],
+   "maxError": 2.6645352591003757e-14,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "holeParity",
+   "setup": 0.3755000070668757,
+   "steps": [
+    0.9924000041792169
+   ],
+   "maxError": 2.220446049250313e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldSpin",
+   "setup": 2.3538000023108907,
+   "steps": [
+    1.5002000000094995
+   ],
+   "maxError": 2.1316282072803006e-14,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "cachedSD",
+   "setup": 122.1439000000828,
+   "steps": [
+    1.5515000050072558
+   ],
+   "maxError": 1.9539925233402755e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldFull",
+   "setup": 0.15940000594127923,
+   "steps": [
+    1.5844000008655712
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "native",
+   "setup": 0.07819999882485718,
+   "steps": [
+    1.5341999969678
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "cachedSD",
+   "setup": 122.69639999431092,
+   "steps": [
+    1.5378000025521033
+   ],
+   "maxError": 1.9539925233402755e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "holeParity",
+   "setup": 0.43120000191265717,
+   "steps": [
+    1.2700000006589107
+   ],
+   "maxError": 2.220446049250313e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldSpin",
+   "setup": 2.3720000026514754,
+   "steps": [
+    1.5876999968895689
+   ],
+   "maxError": 2.1316282072803006e-14,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "native",
+   "setup": 0.07689999620197341,
+   "steps": [
+    1.515700001618825
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldFull",
+   "setup": 0.10109999857377261,
+   "steps": [
+    1.6047999961301684
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "fieldParity",
+   "setup": 0.10709999332902953,
+   "steps": [
+    1.2372999990475364
+   ],
+   "maxError": 2.6645352591003757e-14,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "holes",
+   "setup": 0.38189999759197235,
+   "steps": [
+    1.344800002698321
+   ],
+   "maxError": 3.197442310920451e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holes",
+   "setup": 0.38720000156899914,
+   "steps": [
+    1.360700000077486
+   ],
+   "maxError": 3.197442310920451e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldSpin",
+   "setup": 2.3292999976547435,
+   "steps": [
+    1.4316999950096942
+   ],
+   "maxError": 2.1316282072803006e-14,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "cachedSD",
+   "setup": 122.36880000273231,
+   "steps": [
+    1.5614999938406982
+   ],
+   "maxError": 1.9539925233402755e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "native",
+   "setup": 0.18170000112149864,
+   "steps": [
+    1.5696000045863912
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holeParity",
+   "setup": 0.3997000021627173,
+   "steps": [
+    1.1480000030132942
+   ],
+   "maxError": 2.220446049250313e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldParity",
+   "setup": 0.10830000246642157,
+   "steps": [
+    1.2395000012475066
+   ],
+   "maxError": 2.6645352591003757e-14,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "fieldFull",
+   "setup": 0.10910000128205866,
+   "steps": [
+    1.5840000050957315
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "native",
+   "setup": 0.09979999595088884,
+   "steps": [
+    1.541400000860449
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldParity",
+   "setup": 0.10509999992791563,
+   "steps": [
+    1.22640000336105
+   ],
+   "maxError": 2.6645352591003757e-14,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "fieldFull",
+   "setup": 0.10489999840501696,
+   "steps": [
+    1.5550000025541522
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "cachedSD",
+   "setup": 122.81859999347944,
+   "steps": [
+    1.5805999937583692
+   ],
+   "maxError": 1.9539925233402755e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldSpin",
+   "setup": 2.37129999732133,
+   "steps": [
+    1.6094000020530075
+   ],
+   "maxError": 2.1316282072803006e-14,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "holeParity",
+   "setup": 0.3763999993680045,
+   "steps": [
+    1.2955999991390854
+   ],
+   "maxError": 2.220446049250313e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "holes",
+   "setup": 0.36640000325860456,
+   "steps": [
+    1.3961000004201196
+   ],
+   "maxError": 3.197442310920451e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldParity",
+   "setup": 0.14059999375604093,
+   "steps": [
+    1.2589999969350174
+   ],
+   "maxError": 2.6645352591003757e-14,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "fieldSpin",
+   "setup": 2.283599998918362,
+   "steps": [
+    1.4860999945085496
+   ],
+   "maxError": 2.1316282072803006e-14,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "cachedSD",
+   "setup": 123.21410000004107,
+   "steps": [
+    1.6030000042519532
+   ],
+   "maxError": 1.9539925233402755e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "native",
+   "setup": 0.1992999968933873,
+   "steps": [
+    1.6680000044289045
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldFull",
+   "setup": 0.14869999722577631,
+   "steps": [
+    1.648800003749784
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "holeParity",
+   "setup": 0.44809999963035807,
+   "steps": [
+    1.2952000033692457
+   ],
+   "maxError": 2.220446049250313e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "holes",
+   "setup": 0.43139999615959823,
+   "steps": [
+    1.4007000063429587
+   ],
+   "maxError": 3.197442310920451e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "cachedSD",
+   "setup": 123.32449999667006,
+   "steps": [
+    1.639399997657165
+   ],
+   "maxError": 1.9539925233402755e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "holes",
+   "setup": 0.42550000216579065,
+   "steps": [
+    1.599700000951998
+   ],
+   "maxError": 3.197442310920451e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldSpin",
+   "setup": 2.3628000053577125,
+   "steps": [
+    1.6382000030716881
+   ],
+   "maxError": 2.1316282072803006e-14,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "native",
+   "setup": 0.0838999985717237,
+   "steps": [
+    1.5491999947698787
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldFull",
+   "setup": 0.1053000014508143,
+   "steps": [
+    1.570600004924927
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "fieldParity",
+   "setup": 0.1427000024705194,
+   "steps": [
+    1.3687999962712638
+   ],
+   "maxError": 2.6645352591003757e-14,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "holeParity",
+   "setup": 0.432099994213786,
+   "steps": [
+    1.1143000010633841
+   ],
+   "maxError": 2.220446049250313e-14,
+   "misses": null
+  }
+ ],
+ "molvqe21_hexatriene_equi_cc_pvtz_2": [
+  {
+   "rep": 0,
+   "mode": "holes",
+   "setup": 0.38869999843882397,
+   "steps": [
+    1.350400001683738
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldParity",
+   "setup": 0.11950000043725595,
+   "steps": [
+    1.6427000009571202
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "fieldFull",
+   "setup": 0.11180000001331791,
+   "steps": [
+    1.5551000033156015
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "holeParity",
+   "setup": 0.3951999970013276,
+   "steps": [
+    1.4013999971211888
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "native",
+   "setup": 0.10520000068936497,
+   "steps": [
+    1.5469999998458661
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldSpin",
+   "setup": 2.3604000016348436,
+   "steps": [
+    1.5538000006927177
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "cachedSD",
+   "setup": 124.85849999939092,
+   "steps": [
+    1.5477999986615032
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "holes",
+   "setup": 0.4133000038564205,
+   "steps": [
+    1.5948000000207685
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldParity",
+   "setup": 0.15350000467151403,
+   "steps": [
+    1.6710999989300035
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "holeParity",
+   "setup": 0.3939000016544014,
+   "steps": [
+    1.4259999952628277
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldSpin",
+   "setup": 2.4395000000367872,
+   "steps": [
+    1.5543999979854561
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "cachedSD",
+   "setup": 124.03269999776967,
+   "steps": [
+    1.574199995957315
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldFull",
+   "setup": 0.20020000374643132,
+   "steps": [
+    1.6522999940207228
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "native",
+   "setup": 0.07699999696342275,
+   "steps": [
+    1.5512999962083995
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "cachedSD",
+   "setup": 124.42300000111572,
+   "steps": [
+    1.5696000045863912
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "holeParity",
+   "setup": 0.44380000326782465,
+   "steps": [
+    1.6240999975707382
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldSpin",
+   "setup": 2.376700002059806,
+   "steps": [
+    1.5705999976489693
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "native",
+   "setup": 0.10140000085812062,
+   "steps": [
+    1.5610000045853667
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldFull",
+   "setup": 0.127500003145542,
+   "steps": [
+    1.5774999992572702
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "fieldParity",
+   "setup": 0.10830000246642157,
+   "steps": [
+    1.67679999867687
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "holes",
+   "setup": 0.4258999979356304,
+   "steps": [
+    1.3849000024492852
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holes",
+   "setup": 0.3972999984398484,
+   "steps": [
+    1.3679999974556267
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldSpin",
+   "setup": 2.386200001637917,
+   "steps": [
+    1.5077999996719882
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "cachedSD",
+   "setup": 124.72559999878285,
+   "steps": [
+    1.5516999992541969
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "native",
+   "setup": 0.19579999934649095,
+   "steps": [
+    1.6513000009581447
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holeParity",
+   "setup": 0.42920000123558566,
+   "steps": [
+    1.5697999988333322
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldParity",
+   "setup": 0.13690000196220353,
+   "steps": [
+    1.6670000040903687
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "fieldFull",
+   "setup": 0.10969999857479706,
+   "steps": [
+    1.5647000036551617
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "native",
+   "setup": 0.10980000661220402,
+   "steps": [
+    1.5714999972260557
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldParity",
+   "setup": 0.14569999621016905,
+   "steps": [
+    1.657399996474851
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "fieldFull",
+   "setup": 0.11030000314349309,
+   "steps": [
+    1.5532000033999793
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "cachedSD",
+   "setup": 124.0239999970072,
+   "steps": [
+    1.5581999978167005
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldSpin",
+   "setup": 2.4502999949618243,
+   "steps": [
+    1.6600000017206185
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "holeParity",
+   "setup": 0.39960000140126795,
+   "steps": [
+    1.5239999993355013
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "holes",
+   "setup": 0.3845999963232316,
+   "steps": [
+    1.3615999996545725
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldParity",
+   "setup": 0.2558999985922128,
+   "steps": [
+    1.8129999953089282
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "fieldSpin",
+   "setup": 2.3475999987567775,
+   "steps": [
+    1.5700999938417226
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "cachedSD",
+   "setup": 124.11110000539338,
+   "steps": [
+    1.5892000010353513
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "native",
+   "setup": 0.1097999993362464,
+   "steps": [
+    1.6682000059518032
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldFull",
+   "setup": 0.12299999798415229,
+   "steps": [
+    1.6191999966395088
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "holeParity",
+   "setup": 0.42750000284286216,
+   "steps": [
+    1.4870999948470853
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "holes",
+   "setup": 0.3679000001284294,
+   "steps": [
+    1.338699999905657
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "cachedSD",
+   "setup": 124.44949999917299,
+   "steps": [
+    1.5456999972229823
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "holes",
+   "setup": 0.4107999993721023,
+   "steps": [
+    1.5371000044979155
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldSpin",
+   "setup": 2.3576999956276268,
+   "steps": [
+    1.6193999981624074
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "native",
+   "setup": 0.08230000094044954,
+   "steps": [
+    1.5512999962083995
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldFull",
+   "setup": 0.134299996716436,
+   "steps": [
+    1.585700003488455
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "fieldParity",
+   "setup": 0.10870000551221892,
+   "steps": [
+    1.6362000023946166
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "holeParity",
+   "setup": 0.40440000157104805,
+   "steps": [
+    1.4009000005898997
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  }
+ ],
+ "molvqe21_m_benzyne_equi_cc_pvtz_2": [
+  {
+   "rep": 0,
+   "mode": "holes",
+   "setup": 0.396399998862762,
+   "steps": [
+    1.3446000011754222
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldParity",
+   "setup": 0.11760000052163377,
+   "steps": [
+    1.6484000007039867
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "fieldFull",
+   "setup": 0.11320000339765102,
+   "steps": [
+    1.5676999973948114
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "holeParity",
+   "setup": 0.43000000005122274,
+   "steps": [
+    1.5037999983178452
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "native",
+   "setup": 0.08630000229459256,
+   "steps": [
+    1.5795999934198335
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldSpin",
+   "setup": 2.325499997823499,
+   "steps": [
+    1.4780999990762211
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "cachedSD",
+   "setup": 124.30560000211699,
+   "steps": [
+    1.5350999965448864
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "holes",
+   "setup": 0.4202999989502132,
+   "steps": [
+    1.553599999169819
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldParity",
+   "setup": 0.16589999722782522,
+   "steps": [
+    1.7949999964912422
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "holeParity",
+   "setup": 0.41539999801898375,
+   "steps": [
+    1.4843000026303343
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldSpin",
+   "setup": 2.471800005878322,
+   "steps": [
+    1.6812000030768104
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "cachedSD",
+   "setup": 125.13630000466947,
+   "steps": [
+    1.5672000008635223
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldFull",
+   "setup": 0.16229999891947955,
+   "steps": [
+    1.675999999861233
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "native",
+   "setup": 0.1055999964592047,
+   "steps": [
+    1.5911999944364652
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "cachedSD",
+   "setup": 123.75920000340557,
+   "steps": [
+    1.5352000045822933
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "holeParity",
+   "setup": 0.43590000132098794,
+   "steps": [
+    1.611100000445731
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldSpin",
+   "setup": 2.4217999962274916,
+   "steps": [
+    1.527299995359499
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "native",
+   "setup": 0.08359999628737569,
+   "steps": [
+    1.543300000776071
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldFull",
+   "setup": 0.10540000221226364,
+   "steps": [
+    1.564000005600974
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "fieldParity",
+   "setup": 0.11010000162059441,
+   "steps": [
+    1.614799999515526
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "holes",
+   "setup": 0.4087999986950308,
+   "steps": [
+    1.3736000037170015
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holes",
+   "setup": 0.4208999962429516,
+   "steps": [
+    1.3861999977962114
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldSpin",
+   "setup": 2.3900000014691614,
+   "steps": [
+    1.5093000038177706
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "cachedSD",
+   "setup": 124.33100000635022,
+   "steps": [
+    1.5476000044145621
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "native",
+   "setup": 0.18560000171419233,
+   "steps": [
+    1.644000003580004
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holeParity",
+   "setup": 0.4063000014866702,
+   "steps": [
+    1.5226999967126176
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldParity",
+   "setup": 0.11200000153621659,
+   "steps": [
+    1.6309999991790392
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "fieldFull",
+   "setup": 0.13649999891640618,
+   "steps": [
+    1.5853000004426576
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "native",
+   "setup": 0.12509999942267314,
+   "steps": [
+    1.5865999957895838
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldParity",
+   "setup": 0.11349999840604141,
+   "steps": [
+    1.6378000000258908
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "fieldFull",
+   "setup": 0.11360000644344836,
+   "steps": [
+    1.5690000000176951
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "cachedSD",
+   "setup": 124.41540000145324,
+   "steps": [
+    1.600000003236346
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldSpin",
+   "setup": 2.4563000042689964,
+   "steps": [
+    1.6175999990082346
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "holeParity",
+   "setup": 0.41360000614076853,
+   "steps": [
+    1.6959999993559904
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "holes",
+   "setup": 0.39880000258563086,
+   "steps": [
+    1.369899997371249
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldParity",
+   "setup": 0.13509999553207308,
+   "steps": [
+    1.6700999985914677
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "fieldSpin",
+   "setup": 2.3604000016348436,
+   "steps": [
+    1.5692000015405938
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "cachedSD",
+   "setup": 125.29070000164211,
+   "steps": [
+    1.582199998665601
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "native",
+   "setup": 0.1294999965466559,
+   "steps": [
+    1.6149000002769753
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldFull",
+   "setup": 0.1405000002705492,
+   "steps": [
+    1.6276000023935921
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "holeParity",
+   "setup": 0.4165999998804182,
+   "steps": [
+    1.5175000007729977
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "holes",
+   "setup": 0.37600000359816477,
+   "steps": [
+    1.3374000045587309
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "cachedSD",
+   "setup": 123.65560000034748,
+   "steps": [
+    1.5799999964656308
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "holes",
+   "setup": 0.41400000191060826,
+   "steps": [
+    1.6361000016331673
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldSpin",
+   "setup": 2.3753999994369224,
+   "steps": [
+    1.6008999955374748
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "native",
+   "setup": 0.09970000246539712,
+   "steps": [
+    1.579900002980139
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldFull",
+   "setup": 0.15970000094966963,
+   "steps": [
+    1.5985999998520128
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "fieldParity",
+   "setup": 0.10740000288933516,
+   "steps": [
+    1.6304000018863007
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "holeParity",
+   "setup": 0.46920000022510067,
+   "steps": [
+    1.519700002972968
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": null
+  }
+ ],
+ "molvqe21_n2_equi_cc_pvtz_2": [
+  {
+   "rep": 0,
+   "mode": "holes",
+   "setup": 0.4417000018293038,
+   "steps": [
+    1.35529999533901
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldParity",
+   "setup": 0.1382000045850873,
+   "steps": [
+    1.0990000009769574
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "fieldFull",
+   "setup": 0.10690000635804608,
+   "steps": [
+    1.5100000018719584
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "holeParity",
+   "setup": 0.39990000368561596,
+   "steps": [
+    0.7780999949318357
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "native",
+   "setup": 0.09090000094147399,
+   "steps": [
+    1.50529999518767
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 0,
+   "mode": "fieldSpin",
+   "setup": 2.3119000034057535,
+   "steps": [
+    1.4907000004313886
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 0,
+   "mode": "cachedSD",
+   "setup": 124.08090000099037,
+   "steps": [
+    1.5064999970491044
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "holes",
+   "setup": 0.44010000419802964,
+   "steps": [
+    1.4330999983940274
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldParity",
+   "setup": 0.16180000238819048,
+   "steps": [
+    1.0628000018186867
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "holeParity",
+   "setup": 0.41319999581901357,
+   "steps": [
+    0.7874000002630055
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldSpin",
+   "setup": 2.3713000045972876,
+   "steps": [
+    1.4480000027106144
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "cachedSD",
+   "setup": 125.23559999681311,
+   "steps": [
+    1.4986000023782253
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 1,
+   "mode": "fieldFull",
+   "setup": 0.16170000162674114,
+   "steps": [
+    1.659299996390473
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 1,
+   "mode": "native",
+   "setup": 0.17579999985173345,
+   "steps": [
+    1.5585000001010485
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "cachedSD",
+   "setup": 124.16319999465486,
+   "steps": [
+    1.5132000044104643
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "holeParity",
+   "setup": 0.4478999981074594,
+   "steps": [
+    0.9224999957950786
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldSpin",
+   "setup": 2.3423999955412,
+   "steps": [
+    1.5096999995876104
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "native",
+   "setup": 0.0794000006862916,
+   "steps": [
+    1.4894999985699542
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 2,
+   "mode": "fieldFull",
+   "setup": 0.14229999942472205,
+   "steps": [
+    1.5948000000207685
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "fieldParity",
+   "setup": 0.10590000601951033,
+   "steps": [
+    1.0439000034239143
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 2,
+   "mode": "holes",
+   "setup": 0.4236999957356602,
+   "steps": [
+    1.382099995680619
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holes",
+   "setup": 0.40129999979399145,
+   "steps": [
+    1.3411999971140176
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldSpin",
+   "setup": 2.348199996049516,
+   "steps": [
+    1.4535000009345822
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "cachedSD",
+   "setup": 124.96229999669595,
+   "steps": [
+    1.5002000000094995
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "native",
+   "setup": 0.19609999435488135,
+   "steps": [
+    1.5771000034874305
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "holeParity",
+   "setup": 0.4307000053813681,
+   "steps": [
+    0.9625000020605512
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 3,
+   "mode": "fieldParity",
+   "setup": 0.12099999730708078,
+   "steps": [
+    1.017999995383434
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 3,
+   "mode": "fieldFull",
+   "setup": 0.12969999806955457,
+   "steps": [
+    1.5877999976510182
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "native",
+   "setup": 0.09139999747276306,
+   "steps": [
+    1.4866999990772456
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldParity",
+   "setup": 0.10439999459777027,
+   "steps": [
+    0.981999997748062
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "fieldFull",
+   "setup": 0.1024999946821481,
+   "steps": [
+    1.5015000026323833
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "cachedSD",
+   "setup": 125.28670000028796,
+   "steps": [
+    1.5034000025480054
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "fieldSpin",
+   "setup": 2.457700000377372,
+   "steps": [
+    1.5529000011156313
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 4,
+   "mode": "holeParity",
+   "setup": 0.4315000041970052,
+   "steps": [
+    1.004600002488587
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 4,
+   "mode": "holes",
+   "setup": 0.37770000199088827,
+   "steps": [
+    1.3659999967785552
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldParity",
+   "setup": 0.14399999781744555,
+   "steps": [
+    1.0353000034228899
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "fieldSpin",
+   "setup": 2.317499995115213,
+   "steps": [
+    1.501899998402223
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "cachedSD",
+   "setup": 124.80820000200765,
+   "steps": [
+    1.5644999948563054
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "native",
+   "setup": 0.13159999798517674,
+   "steps": [
+    1.5397999959532171
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "fieldFull",
+   "setup": 0.1666999960434623,
+   "steps": [
+    1.5800000037415884
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 5,
+   "mode": "holeParity",
+   "setup": 0.4228999969200231,
+   "steps": [
+    0.8729999972274527
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 5,
+   "mode": "holes",
+   "setup": 0.37760000122943893,
+   "steps": [
+    1.3018999961786903
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "cachedSD",
+   "setup": 123.61499999678927,
+   "steps": [
+    1.536200004920829
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "holes",
+   "setup": 0.4236000022501685,
+   "steps": [
+    1.520999998319894
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldSpin",
+   "setup": 2.4319000003742985,
+   "steps": [
+    1.5592999989166856
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "native",
+   "setup": 0.10130000009667128,
+   "steps": [
+    1.5083000034792349
+   ],
+   "maxError": 0.0,
+   "misses": null
+  },
+  {
+   "rep": 6,
+   "mode": "fieldFull",
+   "setup": 0.13670000043930486,
+   "steps": [
+    1.5806999945198186
+   ],
+   "maxError": 0.0,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "fieldParity",
+   "setup": 0.10710000060498714,
+   "steps": [
+    1.026300000376068
+   ],
+   "maxError": 2.842170943040401e-14,
+   "misses": 1
+  },
+  {
+   "rep": 6,
+   "mode": "holeParity",
+   "setup": 0.41290000081062317,
+   "steps": [
+    0.7587000000057742
+   ],
+   "maxError": 4.263256414560601e-14,
+   "misses": null
+  }
+ ]
+}

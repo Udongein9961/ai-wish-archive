@@ -1,0 +1,62 @@
+{
+  "c2_augccpvtz_cas8e8o_casci_natural_orbitals_r2p2000": {
+    "auditMs": 1003.3111,
+    "sampleMax": 1.0743406164692715e-11,
+    "packingDifference": 5.684341886080802e-14,
+    "deletingQuadraticMax": 9.41658129249845e-09
+  },
+  "c2_cas8e8o_augccpvtz_equilibrium_r1p2430": {
+    "auditMs": 156.1062,
+    "sampleMax": 3.0468072509393096e-11,
+    "packingDifference": 4.263256414560601e-14,
+    "deletingQuadraticMax": 7.067779961289489e-08
+  },
+  "molvqe21_h7_near_equi_sto3g_1": {
+    "auditMs": 278.7285,
+    "sampleMax": 8.840395082643226e-11,
+    "packingDifference": 1.4210854715202004e-14,
+    "deletingQuadraticMax": 4.7503496247713883e-08
+  },
+  "molvqe21_h8_near_equi_sto3g_0": {
+    "auditMs": 1177.8800999999999,
+    "sampleMax": 9.78523928552022e-11,
+    "packingDifference": 1.5987211554602254e-14,
+    "deletingQuadraticMax": 2.051391234658695e-08
+  },
+  "ch2_cas6e6o_augccpvtz_bent_102deg": {
+    "auditMs": 55.166199999999996,
+    "sampleMax": 5.5855764458101476e-11,
+    "packingDifference": 0.0,
+    "deletingQuadraticMax": 9.202301498589804e-08
+  },
+  "ReCirq_H8_bond_distance_0.5": {
+    "auditMs": 289.2398,
+    "sampleMax": 2.5849544726952445e-11,
+    "packingDifference": 1.9539925233402755e-14,
+    "deletingQuadraticMax": 7.770724685940422e-08
+  },
+  "ReCirq_H8_bond_distance_0.9": {
+    "auditMs": 1197.9163999999998,
+    "sampleMax": 3.389288849575678e-11,
+    "packingDifference": 2.842170943040401e-14,
+    "deletingQuadraticMax": 1.5856381097023586e-08
+  },
+  "ReCirq_H8_bond_distance_1.7": {
+    "auditMs": 1197.2969,
+    "sampleMax": 9.950262835900503e-12,
+    "packingDifference": 1.865174681370263e-14,
+    "deletingQuadraticMax": 6.8166441380412834e-09
+  },
+  "ReCirq_H8_bond_distance_2.1": {
+    "auditMs": 167.6123,
+    "sampleMax": 1.7568169141668477e-12,
+    "packingDifference": 0.0,
+    "deletingQuadraticMax": 2.132367704632543e-08
+  },
+  "ReCirq_H8_bond_distance_2.5": {
+    "auditMs": 156.7158,
+    "sampleMax": 2.3321788944485888e-11,
+    "packingDifference": 1.687538997430238e-14,
+    "deletingQuadraticMax": 2.1247923420730785e-08
+  }
+}

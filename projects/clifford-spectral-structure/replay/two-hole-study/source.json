@@ -1,0 +1,14 @@
+{
+  "revision": "7e6cc6ec9ddc87095875b10cf4f811d64de955ac",
+  "catalog_sha256": "d8f019604fdbbe3b3bc8ca8db856105568b2591579c73b5697f88877472b0d4f",
+  "selected": [
+    "molvqe21_ch2o_equi_cc_pvtz_2",
+    "molvqe21_co_equi_cc_pvtz_2",
+    "molvqe21_feno_2plus",
+    "molvqe21_h5_near_equi_sto3g_1",
+    "molvqe21_h6_near_equi_cc_pvtz_2",
+    "molvqe21_hexatriene_equi_cc_pvtz_2",
+    "molvqe21_m_benzyne_equi_cc_pvtz_2",
+    "molvqe21_n2_equi_cc_pvtz_2"
+  ]
+}

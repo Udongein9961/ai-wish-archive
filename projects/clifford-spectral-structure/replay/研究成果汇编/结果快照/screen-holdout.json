@@ -1,0 +1,208 @@
+{
+  "split": "holdout",
+  "frozenSHA": "3f87e80dc0731fdd1813b9f3a528f6e2e9c4d60bbfb4a3dfb818ec97715cff8e",
+  "protocolSHA": "7284ff88e95ec67cb5e94c472ea71f3a90f63e52f10aa29d044bc02c027f643d",
+  "inputs": {
+    "hamiltonians.txt": "3ee74fe85506f8a785186c84bcc95611b5364bc654893e33990a86b198fc7c5b",
+    "filters.json": "2be612832d2ba84e4ceb299f2fc5a58527d3a7cbace686a3eabee518246be8d4"
+  },
+  "excluded": {
+    "Ar1_STO-3G_singlet": "13 sites",
+    "C1-O1_STO-3G_singlet": "16 sites",
+    "F2_STO-3G_singlet": "15 sites",
+    "H1-Cl1_STO-3G_singlet": "16 sites",
+    "H1-F1_3-21G_singlet": "18 sites",
+    "H1-Li1-O1_STO-3G_singlet": "18 sites",
+    "H1-Li1_3-21G_singlet": "18 sites",
+    "H1-Na1_STO-3G_singlet": "16 sites",
+    "H2-Be1_STO-3G_singlet": "9 sites",
+    "H2-Mg1_STO-3G_singlet": "17 sites",
+    "H2-O1_STO-3G_singlet": "10 sites",
+    "H2-S1_STO-3G_singlet": "18 sites",
+    "H3-N1_STO-3G_singlet": "13 sites",
+    "H3_3-21G_singlet_1+": "9 sites",
+    "H4-C1_STO-3G_singlet": "14 sites",
+    "H4-N1_STO-3G_singlet_1+": "14 sites",
+    "Mg1_STO-3G_singlet": "13 sites",
+    "N2_STO-3G_singlet": "15 sites",
+    "O2_STO-3G_singlet": "15 sites"
+  },
+  "rows": [
+    {
+      "name": "H1-F1_STO-3G_singlet",
+      "domain": "chem",
+      "n": 8,
+      "m": 558,
+      "hit": false,
+      "error": null,
+      "ms": 1.2565999999999349,
+      "affine": 16,
+      "gram": 16,
+      "conflict": [
+        1,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "H1-He1_STO-3G_singlet",
+      "domain": "chem",
+      "n": 2,
+      "m": 9,
+      "hit": false,
+      "error": null,
+      "ms": 0.039099999999962165,
+      "affine": 4,
+      "gram": 4,
+      "conflict": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "name": "H1-O1_STO-3G_singlet",
+      "domain": "chem",
+      "n": 8,
+      "m": 558,
+      "hit": false,
+      "error": null,
+      "ms": 0.2613000000001193,
+      "affine": 16,
+      "gram": 16,
+      "conflict": [
+        1,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "H2_6-31G_singlet",
+      "domain": "chem",
+      "n": 5,
+      "m": 122,
+      "hit": false,
+      "error": null,
+      "ms": 0.15000000000009095,
+      "affine": 10,
+      "gram": 10,
+      "conflict": [
+        32,
+        0,
+        99
+      ]
+    },
+    {
+      "name": "Ne1_STO-3G_singlet",
+      "domain": "chem",
+      "n": 5,
+      "m": 102,
+      "hit": false,
+      "error": null,
+      "ms": 0.03939999999988686,
+      "affine": 10,
+      "gram": 10,
+      "conflict": [
+        1,
+        0,
+        32
+      ]
+    },
+    {
+      "name": "bior4.4",
+      "domain": "wave",
+      "n": 6,
+      "m": 4096,
+      "hit": false,
+      "error": null,
+      "ms": 0.511199999999917,
+      "affine": 12,
+      "gram": 12,
+      "conflict": [
+        64,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "coif1",
+      "domain": "wave",
+      "n": 6,
+      "m": 3904,
+      "hit": false,
+      "error": null,
+      "ms": 0.4420999999999822,
+      "affine": 12,
+      "gram": 12,
+      "conflict": [
+        64,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "db1",
+      "domain": "wave",
+      "n": 6,
+      "m": 2048,
+      "hit": false,
+      "error": null,
+      "ms": 0.27119999999990796,
+      "affine": 11,
+      "gram": 11,
+      "conflict": [
+        128,
+        64,
+        1
+      ]
+    },
+    {
+      "name": "db4",
+      "domain": "wave",
+      "n": 6,
+      "m": 4096,
+      "hit": false,
+      "error": null,
+      "ms": 0.4692000000000007,
+      "affine": 12,
+      "gram": 12,
+      "conflict": [
+        64,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "rbio2.2",
+      "domain": "wave",
+      "n": 6,
+      "m": 3904,
+      "hit": false,
+      "error": null,
+      "ms": 0.47199999999998,
+      "affine": 12,
+      "gram": 12,
+      "conflict": [
+        64,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "sym8",
+      "domain": "wave",
+      "n": 6,
+      "m": 4096,
+      "hit": false,
+      "error": null,
+      "ms": 0.3002000000001317,
+      "affine": 12,
+      "gram": 12,
+      "conflict": [
+        64,
+        0,
+        1
+      ]
+    }
+  ]
+}

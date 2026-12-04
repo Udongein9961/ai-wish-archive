@@ -1,0 +1,168 @@
+[
+  {
+    "name": "bior2.2",
+    "terms": 95,
+    "hit": false,
+    "error": null,
+    "ms": 0.7438999999999396,
+    "affine": 11,
+    "gram": 11,
+    "conflict": [
+      64,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "bior4.4",
+    "terms": 208,
+    "hit": false,
+    "error": null,
+    "ms": 0.10950000000002547,
+    "affine": 11,
+    "gram": 11,
+    "conflict": [
+      64,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "bior6.8",
+    "terms": 298,
+    "hit": false,
+    "error": null,
+    "ms": 0.28530000000000655,
+    "affine": 11,
+    "gram": 11,
+    "conflict": [
+      64,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "coif1",
+    "terms": 71,
+    "hit": false,
+    "error": null,
+    "ms": 0.07569999999998345,
+    "affine": 10,
+    "gram": 10,
+    "conflict": [
+      66,
+      64,
+      195
+    ]
+  },
+  {
+    "name": "coif3",
+    "terms": 198,
+    "hit": false,
+    "error": null,
+    "ms": 0.05820000000005621,
+    "affine": 10,
+    "gram": 10,
+    "conflict": [
+      66,
+      64,
+      130
+    ]
+  },
+  {
+    "name": "db1",
+    "terms": 2,
+    "hit": true,
+    "error": 4.440892098500624e-16,
+    "ms": 0.0523000000000593,
+    "affine": 1,
+    "gram": 0,
+    "conflict": null,
+    "groups": 2,
+    "multiplicity": 64
+  },
+  {
+    "name": "db2",
+    "terms": 94,
+    "hit": false,
+    "error": null,
+    "ms": 0.031400000000076034,
+    "affine": 10,
+    "gram": 10,
+    "conflict": [
+      2,
+      0,
+      194
+    ]
+  },
+  {
+    "name": "db4",
+    "terms": 138,
+    "hit": false,
+    "error": null,
+    "ms": 0.034799999999904685,
+    "affine": 10,
+    "gram": 10,
+    "conflict": [
+      2,
+      0,
+      194
+    ]
+  },
+  {
+    "name": "db8",
+    "terms": 198,
+    "hit": false,
+    "error": null,
+    "ms": 0.09100000000000819,
+    "affine": 10,
+    "gram": 10,
+    "conflict": [
+      2,
+      0,
+      194
+    ]
+  },
+  {
+    "name": "rbio2.2",
+    "terms": 95,
+    "hit": false,
+    "error": null,
+    "ms": 0.04589999999996053,
+    "affine": 11,
+    "gram": 11,
+    "conflict": [
+      64,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "sym4",
+    "terms": 138,
+    "hit": false,
+    "error": null,
+    "ms": 0.03379999999992833,
+    "affine": 10,
+    "gram": 10,
+    "conflict": [
+      2,
+      0,
+      194
+    ]
+  },
+  {
+    "name": "sym8",
+    "terms": 198,
+    "hit": false,
+    "error": null,
+    "ms": 0.036100000000033106,
+    "affine": 10,
+    "gram": 10,
+    "conflict": [
+      2,
+      0,
+      194
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "source": "results.json",
+    "copy": "结果快照/results.json",
+    "sha256": "e88a9a428ce613c9b375031e24c2394e8354093e59442618224a74866a904dae"
+  },
+  {
+    "source": "svd-check.json",
+    "copy": "结果快照/svd-check.json",
+    "sha256": "ca3b0dfed091d8517adc505b8c8a14b533c15bf2224f12d5c03c236173f18e26"
+  },
+  {
+    "source": "public-study/screen-holdout.json",
+    "copy": "结果快照/screen-holdout.json",
+    "sha256": "8e6421ec2feb6ebfbecbb9c4cd3c7dec261d8d4c62e26829ba322060444c37b4"
+  },
+  {
+    "source": "public-study/costs.json",
+    "copy": "结果快照/costs.json",
+    "sha256": "fb1fa3cf438fd6916f6c12a53d3d471528ec4dcb9123b877a4af75f0cdf79b90"
+  },
+  {
+    "source": "hole-transfer/projector-online-probe.json",
+    "copy": "结果快照/projector-online-probe.json",
+    "sha256": "54c17e1118e01d8b230992dc8262c7781959f1e20b0ded571a524578321d62f8"
+  },
+  {
+    "source": "hole-transfer/rank-guard.json",
+    "copy": "结果快照/rank-guard.json",
+    "sha256": "0dab1099471214160391d058eef0c5492292576bcf79282614a5f4878cc14bcf"
+  },
+  {
+    "source": "hole-transfer/rank-crossings.json",
+    "copy": "结果快照/rank-crossings.json",
+    "sha256": "aa7888d2cf44b03e8118021c2bca78ca715f811b3dc9c096377403a49056a661"
+  },
+  {
+    "source": "hole-transfer/rank-equitable.json",
+    "copy": "结果快照/rank-equitable.json",
+    "sha256": "ec653e4381164aa75fc13376e125d12d259ce816875bec7f1cd77e4812d2bd06"
+  },
+  {
+    "source": "hole-transfer/rank-lines.json",
+    "copy": "结果快照/rank-lines.json",
+    "sha256": "c0c5fb6cec12580c9ca60eb41833374b0917ca45f0f50139be440c2d48e3ac9e"
+  },
+  {
+    "source": "hole-transfer/rank-spin-line.json",
+    "copy": "结果快照/rank-spin-line.json",
+    "sha256": "b111fde2a05eb1930c918a26891730ecf841c146a1fc75d86fefcebb59ab3077"
+  },
+  {
+    "source": "hole-transfer/rank-spin-verify.json",
+    "copy": "结果快照/rank-spin-verify.json",
+    "sha256": "557c877ed6ef89d7184905e5d59ea46855b2ed723b0d405c347ee693049bda39"
+  },
+  {
+    "source": "hole-transfer/rank-blind-line.json",
+    "copy": "结果快照/rank-blind-line.json",
+    "sha256": "e9fa244aaaf9697c3673af94ee837de211b399c78c0efe9956dd3bef6f4c3567"
+  },
+  {
+    "source": "hole-transfer/rank-dense-line.json",
+    "copy": "结果快照/rank-dense-line.json",
+    "sha256": "767e97c85de2baa8c6796035ac306fd3c08af2281ede2e378f03681572d17ee5"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "sectors": {
+    "(1, 1)": {
+      "witness": {
+        "origin": 0,
+        "columns": [
+          5,
+          10
+        ],
+        "sites": [
+          2,
+          3
+        ],
+        "phase": 0
+      },
+      "originalToPublishedDistance": 2.5198880740388176
+    },
+    "(1, -1)": {
+      "witness": {
+        "origin": 1,
+        "columns": [
+          5,
+          10
+        ],
+        "sites": [
+          2,
+          3
+        ],
+        "phase": 1
+      },
+      "originalToPublishedDistance": 1.5058888270564348
+    },
+    "(-1, 1)": {
+      "witness": {
+        "origin": 2,
+        "columns": [
+          5,
+          10
+        ],
+        "sites": [
+          2,
+          3
+        ],
+        "phase": 2
+      },
+      "originalToPublishedDistance": 1.1551716130400282
+    },
+    "(-1, -1)": {
+      "witness": {
+        "origin": 3,
+        "columns": [
+          5,
+          10
+        ],
+        "sites": [
+          2,
+          3
+        ],
+        "phase": 3
+      },
+      "originalToPublishedDistance": 1.6514567491299204e-15,
+      "bound": 2.707793478882731e-15,
+      "exact": 1.249000902703301e-16,
+      "accepted": true,
+      "error": 8.881784197001252e-16
+    }
+  },
+  "allSectorsSpectralError": 1.3322676295501878e-15
+}

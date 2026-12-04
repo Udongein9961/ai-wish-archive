@@ -1,0 +1,29 @@
+{
+ "name": "H2O",
+ "r": 0.5,
+ "changed": [
+  0,
+  2
+ ],
+ "delta": 3e-07,
+ "observations": [
+  {
+   "input": "original",
+   "frozen": 4,
+   "maximal": 4,
+   "maxError": 3.126388037344441e-13
+  },
+  {
+   "input": "perturbed",
+   "frozen": 2,
+   "maximal": 2,
+   "maxError": 2.7000623958883807e-13
+  },
+  {
+   "input": "restored",
+   "frozen": 2,
+   "maximal": 4,
+   "maxError": 3.836930773104541e-13
+  }
+ ]
+}

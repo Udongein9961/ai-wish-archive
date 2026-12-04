@@ -1,0 +1,77 @@
+{
+  "target": "molvqe21_m_benzyne_equi_cc_pvtz_2",
+  "width": 0.0001,
+  "sectors": [
+    {
+      "route": "covered",
+      "bound": 9.29264464466995e-10,
+      "calls": 3,
+      "leaves": [
+        {
+          "lo": -0.0001,
+          "hi": 0.0,
+          "bound": 9.29264464466995e-10,
+          "residual": 9.291661797186965e-10,
+          "sigmaLower": 0.9998942338246501,
+          "rounding": 9.767106515763973e-14
+        },
+        {
+          "lo": 0.0,
+          "hi": 0.0001,
+          "bound": 9.039764583779553e-10,
+          "residual": 9.038908131367875e-10,
+          "sigmaLower": 0.9999052572217221,
+          "rounding": 9.763309097210798e-14
+        }
+      ],
+      "nearPairs": 0,
+      "times": [
+        -0.0001,
+        0.0,
+        0.0001
+      ],
+      "sizes": [
+        93,
+        96
+      ]
+    },
+    {
+      "route": "covered",
+      "bound": 2.7630221069799696e-10,
+      "calls": 2,
+      "leaves": [
+        {
+          "lo": -0.0001,
+          "hi": 0.0001,
+          "bound": 2.7630221069799696e-10,
+          "residual": 2.763021930436183e-10,
+          "sigmaLower": 0.9999999361048265,
+          "rounding": 9.066684459366131e-14
+        }
+      ],
+      "nearPairs": 0,
+      "times": [
+        -0.0001,
+        0.0001
+      ],
+      "sizes": [
+        19,
+        16
+      ]
+    },
+    {
+      "route": "direct",
+      "bound": 0.0,
+      "calls": 0,
+      "leaves": [],
+      "nearPairs": 0,
+      "times": [],
+      "sizes": [
+        1
+      ]
+    }
+  ],
+  "source": 1.5021076681710388e-12,
+  "upper": 9.307665721351661e-10,
+  "sha256": "e7d2d2bf28cbaa3e533a9b3e831232780508b488c377a5736285be0ca5a3002f"
+}

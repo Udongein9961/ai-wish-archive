@@ -1,0 +1,4100 @@
+{
+ "BeH2-Boys": [
+  {
+   "r": 0.5,
+   "labMotion": {
+    "nonmonomial": 1.491196671473789,
+    "signedPermutationLower": null,
+    "metricDefect": 7.473396152874745e-14,
+    "labCommutators": [
+     2.2648549702353193e-14,
+     2.1760371282653068e-14,
+     2.2426505097428162e-14,
+     2.2426505097428162e-14,
+     2.1538326677728037e-14,
+     2.298161660974074e-14,
+     2.1871393585115584e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 1.4146463893638384e-06,
+   "publisherGroundGap": null,
+   "gradient": 6.708817033756491e-08,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      1225
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.589825698983541e-14,
+     "spectrumError": 2.2382096176443156e-13,
+     "estimatedCut": 6.610754966983488e-13
+    },
+    "align": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.589825698983541e-14,
+     "spectrumError": 2.2382096176443156e-13,
+     "estimatedCut": 6.610754966983488e-13
+    },
+    "sector": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.589825698983541e-14,
+     "spectrumError": 2.2382096176443156e-13,
+     "estimatedCut": 6.610754966983488e-13
+    },
+    "reuse": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.589825698983541e-14,
+     "spectrumError": 2.2382096176443156e-13,
+     "estimatedCut": 6.610754966983488e-13
+    },
+    "refined": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.589825698983541e-14,
+     "spectrumError": 2.2382096176443156e-13,
+     "estimatedCut": 6.610754966983488e-13,
+     "exteriorRowResidual": 2.214105781185957e-13,
+     "orthogonality": 1.7807137938773174e-15
+    },
+    "lab": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 3.5287238333536126e-14,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 3.4072022982036646e-13
+    },
+    "known": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 3.492469770513898e-14,
+     "spectrumError": 2.0961010704922955e-13,
+     "estimatedCut": 4.2787203725761143e-13
+    },
+    "upstream": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 1.2693661627248962e-14,
+     "spectrumError": 2.1671553440683056e-13,
+     "estimatedCut": 8.391027651411242e-14
+    }
+   },
+   "spreadImprovement": [
+    8.881784197001252e-16,
+    3.0589496059651573
+   ]
+  },
+  {
+   "r": 0.7,
+   "labMotion": {
+    "nonmonomial": 1.7496627918173824,
+    "signedPermutationLower": 0.8828310810816867,
+    "metricDefect": 7.722103486910815e-15,
+    "labCommutators": [
+     6.661338147750939e-15,
+     4.6074255521944e-15,
+     6.217248937900877e-15,
+     6.328271240363392e-15,
+     4.565792188770956e-15,
+     6.8833827526759706e-15,
+     4.260480856999038e-15
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 1.5554370325077116e-06,
+   "publisherGroundGap": null,
+   "gradient": 6.533015460390544e-07,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      1225
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 2.3092638912203256e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 9.15976342619844e-14,
+     "spectrumError": 1.3855583347321954e-13,
+     "estimatedCut": 1.0460791352643364e-12
+    },
+    "align": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 9.15976342619844e-14,
+     "spectrumError": 1.3855583347321954e-13,
+     "estimatedCut": 1.0460791352643364e-12
+    },
+    "sector": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 9.15976342619844e-14,
+     "spectrumError": 1.3855583347321954e-13,
+     "estimatedCut": 1.0460791352643364e-12
+    },
+    "reuse": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 9.15976342619844e-14,
+     "spectrumError": 1.3855583347321954e-13,
+     "estimatedCut": 1.0460791352643364e-12
+    },
+    "refined": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 9.15976342619844e-14,
+     "spectrumError": 1.3855583347321954e-13,
+     "estimatedCut": 1.0460791352643364e-12,
+     "exteriorRowResidual": 2.3353928846876115e-13,
+     "orthogonality": 1.6117415728448211e-15
+    },
+    "lab": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.498047436080901e-14,
+     "spectrumError": 1.1723955140041653e-13,
+     "estimatedCut": 4.0553960288785744e-13
+    },
+    "known": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 3.275403032942595e-14,
+     "spectrumError": 1.2789769243681803e-13,
+     "estimatedCut": 4.368625917582877e-13
+    },
+    "upstream": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 1.2399686933362235e-14,
+     "spectrumError": 1.4566126083082054e-13,
+     "estimatedCut": 7.205426102375916e-14
+    }
+   },
+   "spreadImprovement": [
+    0.0,
+    3.5915177444885202
+   ]
+  },
+  {
+   "r": 0.9,
+   "labMotion": {
+    "nonmonomial": 1.668311420733881,
+    "signedPermutationLower": 0.4106280182031484,
+    "metricDefect": 4.398879579638625e-15,
+    "labCommutators": [
+     2.282896094385478e-15,
+     1.9984014443252818e-15,
+     2.220446049250313e-15,
+     1.887379141862766e-15,
+     1.942890293094024e-15,
+     2.275957200481571e-15,
+     1.942890293094024e-15
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 6.287334226584562e-07,
+   "publisherGroundGap": null,
+   "gradient": 7.418251173266507e-08,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      1225
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 1.5987211554602254e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 3.329049250275485e-14,
+     "spectrumError": 1.3500311979441904e-13,
+     "estimatedCut": 4.383563810410746e-13
+    },
+    "align": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 3.329049250275485e-14,
+     "spectrumError": 1.3500311979441904e-13,
+     "estimatedCut": 4.383563810410746e-13
+    },
+    "sector": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 3.329049250275485e-14,
+     "spectrumError": 1.3500311979441904e-13,
+     "estimatedCut": 4.383563810410746e-13
+    },
+    "reuse": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 3.329049250275485e-14,
+     "spectrumError": 1.3500311979441904e-13,
+     "estimatedCut": 4.383563810410746e-13
+    },
+    "refined": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 3.329049250275485e-14,
+     "spectrumError": 1.3500311979441904e-13,
+     "estimatedCut": 4.383563810410746e-13,
+     "exteriorRowResidual": 1.192159903276962e-13,
+     "orthogonality": 6.196546303012524e-16
+    },
+    "lab": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 1.3886388084653377e-14,
+     "spectrumError": 1.4566126083082054e-13,
+     "estimatedCut": 2.068923608864024e-13
+    },
+    "known": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 1.2237998525609753e-14,
+     "spectrumError": 1.2789769243681803e-13,
+     "estimatedCut": 2.293431577440495e-13
+    },
+    "upstream": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 7.262030568440336e-15,
+     "spectrumError": 1.5631940186722204e-13,
+     "estimatedCut": 3.3028352984546624e-14
+    }
+   },
+   "spreadImprovement": [
+    0.0,
+    3.715524789646004
+   ]
+  },
+  {
+   "r": 1.1,
+   "labMotion": {
+    "nonmonomial": 1.433384827305175,
+    "signedPermutationLower": 0.7289220200259725,
+    "metricDefect": 4.199681637410693e-15,
+    "labCommutators": [
+     3.1086244689504383e-15,
+     3.344546861683284e-15,
+     3.2057689836051395e-15,
+     3.191891195797325e-15,
+     3.3306690738754696e-15,
+     3.1086244689504383e-15,
+     3.247402347028583e-15
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 2.195060213594502e-07,
+   "publisherGroundGap": null,
+   "gradient": 2.2920851599121186e-08,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      1225
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 1.7053025658242404e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 6.130290643610523e-14,
+     "spectrumError": 1.9539925233402755e-13,
+     "estimatedCut": 7.233850056689847e-13
+    },
+    "align": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 6.130290643610523e-14,
+     "spectrumError": 1.9539925233402755e-13,
+     "estimatedCut": 7.233850056689847e-13
+    },
+    "sector": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 6.130290643610523e-14,
+     "spectrumError": 1.9539925233402755e-13,
+     "estimatedCut": 7.233850056689847e-13
+    },
+    "reuse": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 6.130290643610523e-14,
+     "spectrumError": 1.9539925233402755e-13,
+     "estimatedCut": 7.233850056689847e-13
+    },
+    "refined": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 6.130290643610523e-14,
+     "spectrumError": 1.9539925233402755e-13,
+     "estimatedCut": 7.233850056689847e-13,
+     "exteriorRowResidual": 1.2130358528791421e-13,
+     "orthogonality": 1.0276188559806998e-15
+    },
+    "lab": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 1.3029901860085455e-14,
+     "spectrumError": 1.5987211554602254e-13,
+     "estimatedCut": 2.2639522771070827e-13
+    },
+    "known": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 6.3814638173914534e-15,
+     "spectrumError": 1.4921397450962104e-13,
+     "estimatedCut": 1.5092994869735095e-13
+    },
+    "upstream": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.4363228685648798e-15,
+     "spectrumError": 1.6697754290362354e-13,
+     "estimatedCut": 1.1317812556997427e-14
+    }
+   },
+   "spreadImprovement": [
+    0.0,
+    4.1743464948807905
+   ]
+  },
+  {
+   "r": 1.3,
+   "labMotion": {
+    "nonmonomial": 0.010017674328338692,
+    "signedPermutationLower": 0.7497279986474602,
+    "metricDefect": 3.593069376590051e-15,
+    "labCommutators": [
+     3.2751579226442118e-15,
+     3.191891195797325e-15,
+     3.2751579226442118e-15,
+     3.2751579226442118e-15,
+     3.191891195797325e-15,
+     3.2751579226442118e-15,
+     3.191891195797325e-15
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 2.876216411706878e-07,
+   "publisherGroundGap": null,
+   "gradient": 2.982086430071492e-07,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      1225
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 1.3855583347321954e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.120464263657275e-14,
+     "spectrumError": 1.4566126083082054e-13,
+     "estimatedCut": 5.720466040075962e-13
+    },
+    "align": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.120464263657275e-14,
+     "spectrumError": 1.4566126083082054e-13,
+     "estimatedCut": 5.720466040075962e-13
+    },
+    "sector": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.120464263657275e-14,
+     "spectrumError": 1.4566126083082054e-13,
+     "estimatedCut": 5.720466040075962e-13
+    },
+    "reuse": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.120464263657275e-14,
+     "spectrumError": 1.4566126083082054e-13,
+     "estimatedCut": 5.720466040075962e-13
+    },
+    "refined": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.120464263657275e-14,
+     "spectrumError": 1.4566126083082054e-13,
+     "estimatedCut": 5.720466040075962e-13,
+     "exteriorRowResidual": 1.1884409494117506e-13,
+     "orthogonality": 1.3986905080452636e-15
+    },
+    "lab": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 7.182606419443941e-15,
+     "spectrumError": 1.3855583347321954e-13,
+     "estimatedCut": 1.556929895470237e-13
+    },
+    "known": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 7.353155495547484e-15,
+     "spectrumError": 1.3855583347321954e-13,
+     "estimatedCut": 2.01463092014786e-13
+    },
+    "upstream": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 8.854804920793953e-16,
+     "spectrumError": 1.3145040611561853e-13,
+     "estimatedCut": 6.976619435733812e-15
+    }
+   },
+   "spreadImprovement": [
+    8.881784197001252e-16,
+    5.212241553513099
+   ]
+  },
+  {
+   "r": 1.5,
+   "labMotion": {
+    "nonmonomial": 0.2748648232000489,
+    "signedPermutationLower": 0.26354624409123323,
+    "metricDefect": 4.9333395219204526e-15,
+    "labCommutators": [
+     3.969047313034935e-15,
+     3.6914915568786455e-15,
+     3.9968028886505635e-15,
+     3.9968028886505635e-15,
+     3.7192471324942744e-15,
+     3.969047313034935e-15,
+     3.6637359812630166e-15
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 2.808480839000538e-07,
+   "publisherGroundGap": null,
+   "gradient": 9.834591361495811e-07,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      1225
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 1.4210854715202004e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.0004934382636274e-13,
+     "spectrumError": 8.171241461241152e-14,
+     "estimatedCut": 1.8270109469708517e-12
+    },
+    "align": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.0004934382636274e-13,
+     "spectrumError": 8.171241461241152e-14,
+     "estimatedCut": 1.8270109469708517e-12
+    },
+    "sector": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.0004934382636274e-13,
+     "spectrumError": 8.171241461241152e-14,
+     "estimatedCut": 1.8270109469708517e-12
+    },
+    "reuse": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.0004934382636274e-13,
+     "spectrumError": 8.171241461241152e-14,
+     "estimatedCut": 1.8270109469708517e-12
+    },
+    "refined": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.0004934382636274e-13,
+     "spectrumError": 8.171241461241152e-14,
+     "estimatedCut": 1.8270109469708517e-12,
+     "exteriorRowResidual": 9.707811988484648e-14,
+     "orthogonality": 1.1680586624741342e-15
+    },
+    "lab": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.7100924249609695e-15,
+     "spectrumError": 8.171241461241152e-14,
+     "estimatedCut": 1.2798745499882954e-13
+    },
+    "known": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.9502177689689015e-15,
+     "spectrumError": 9.592326932761353e-14,
+     "estimatedCut": 1.5582144643314327e-13
+    },
+    "upstream": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.998157022473615e-16,
+     "spectrumError": 9.592326932761353e-14,
+     "estimatedCut": 3.960550757711148e-15
+    }
+   },
+   "spreadImprovement": [
+    0.0,
+    6.586707411604895
+   ]
+  },
+  {
+   "r": 1.7,
+   "labMotion": {
+    "nonmonomial": 0.14766712802877158,
+    "signedPermutationLower": 0.12609811277932373,
+    "metricDefect": 4.218993127160549e-15,
+    "labCommutators": [
+     1.7208456881689926e-15,
+     1.5543122344752192e-15,
+     1.6930901125533637e-15,
+     1.7208456881689926e-15,
+     1.6653345369377348e-15,
+     1.6930901125533637e-15,
+     1.5543122344752192e-15
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 2.7451120843124954e-07,
+   "publisherGroundGap": null,
+   "gradient": 1.5085867073340534e-07,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      1225
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 1.3855583347321954e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.382602397240524e-13,
+     "spectrumError": 1.1368683772161603e-13,
+     "estimatedCut": 3.5817680159294485e-12
+    },
+    "align": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.382602397240524e-13,
+     "spectrumError": 1.1368683772161603e-13,
+     "estimatedCut": 3.5817680159294485e-12
+    },
+    "sector": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.382602397240524e-13,
+     "spectrumError": 1.1368683772161603e-13,
+     "estimatedCut": 3.5817680159294485e-12
+    },
+    "reuse": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.382602397240524e-13,
+     "spectrumError": 1.1368683772161603e-13,
+     "estimatedCut": 3.5817680159294485e-12
+    },
+    "refined": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.382602397240524e-13,
+     "spectrumError": 1.1368683772161603e-13,
+     "estimatedCut": 3.5817680159294485e-12,
+     "exteriorRowResidual": 8.281207140208153e-14,
+     "orthogonality": 1.1999724599187929e-15
+    },
+    "lab": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.7816717872455206e-15,
+     "spectrumError": 1.5276668818842154e-13,
+     "estimatedCut": 8.269570752413062e-14
+    },
+    "known": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.5019911564958135e-15,
+     "spectrumError": 9.592326932761353e-14,
+     "estimatedCut": 1.1718854033369232e-13
+    },
+    "upstream": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 1.3260356497256359e-15,
+     "spectrumError": 8.881784197001252e-14,
+     "estimatedCut": 4.832339341086162e-15
+    }
+   },
+   "spreadImprovement": [
+    0.0,
+    8.070289300635444
+   ]
+  },
+  {
+   "r": 1.9,
+   "labMotion": {
+    "nonmonomial": 0.6515246351378791,
+    "signedPermutationLower": 0.48653818449399727,
+    "metricDefect": 4.897237134004043e-15,
+    "labCommutators": [
+     1.970645868709653e-15,
+     2.3284308386244156e-15,
+     1.970645868709653e-15,
+     1.970645868709653e-15,
+     1.915134717478395e-15,
+     1.970645868709653e-15,
+     1.915134717478395e-15
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 2.6803278130316244e-07,
+   "publisherGroundGap": null,
+   "gradient": 1.888013529446562e-06,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      1225
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 1.4210854715202004e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.699003075999641e-14,
+     "spectrumError": 1.2079226507921703e-13,
+     "estimatedCut": 5.373320506466538e-13
+    },
+    "align": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.699003075999641e-14,
+     "spectrumError": 1.2079226507921703e-13,
+     "estimatedCut": 5.373320506466538e-13
+    },
+    "sector": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.699003075999641e-14,
+     "spectrumError": 1.2079226507921703e-13,
+     "estimatedCut": 5.373320506466538e-13
+    },
+    "reuse": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.699003075999641e-14,
+     "spectrumError": 1.2079226507921703e-13,
+     "estimatedCut": 5.373320506466538e-13
+    },
+    "refined": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.699003075999641e-14,
+     "spectrumError": 1.2079226507921703e-13,
+     "estimatedCut": 5.373320506466538e-13,
+     "exteriorRowResidual": 9.603351407084754e-14,
+     "orthogonality": 1.4581728506600256e-15
+    },
+    "lab": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 4.884955949757479e-15,
+     "spectrumError": 1.2079226507921703e-13,
+     "estimatedCut": 1.1660873201478403e-13
+    },
+    "known": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 5.174181212943778e-15,
+     "spectrumError": 1.4210854715202004e-13,
+     "estimatedCut": 1.7678712705874493e-13
+    },
+    "upstream": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.9800726358482296e-16,
+     "spectrumError": 9.592326932761353e-14,
+     "estimatedCut": 2.5376777318690125e-15
+    }
+   },
+   "spreadImprovement": [
+    0.0,
+    9.614031471927127
+   ]
+  },
+  {
+   "r": 2.1,
+   "labMotion": {
+    "nonmonomial": 1.0143600646257023,
+    "signedPermutationLower": 0.3128805239448322,
+    "metricDefect": 4.37689355304548e-15,
+    "labCommutators": [
+     1.3322676295501878e-15,
+     9.471590178833367e-16,
+     1.3322676295501878e-15,
+     1.3322676295501878e-15,
+     9.471590178833367e-16,
+     1.3322676295501878e-15,
+     9.471590178833367e-16
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 4.405364961712621e-11,
+   "publisherGroundGap": null,
+   "gradient": 2.3379025511991512e-08,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      1225
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 1.2434497875801753e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.1964966416479794e-14,
+     "spectrumError": 7.638334409421077e-14,
+     "estimatedCut": 2.2501614124734196e-13
+    },
+    "align": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.1964966416479794e-14,
+     "spectrumError": 7.638334409421077e-14,
+     "estimatedCut": 2.2501614124734196e-13
+    },
+    "sector": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.1964966416479794e-14,
+     "spectrumError": 7.638334409421077e-14,
+     "estimatedCut": 2.2501614124734196e-13
+    },
+    "reuse": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.1964966416479794e-14,
+     "spectrumError": 7.638334409421077e-14,
+     "estimatedCut": 2.2501614124734196e-13
+    },
+    "refined": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.1964966416479794e-14,
+     "spectrumError": 7.638334409421077e-14,
+     "estimatedCut": 2.2501614124734196e-13,
+     "exteriorRowResidual": 1.0078085837148799e-13,
+     "orthogonality": 1.3297575201955103e-15
+    },
+    "lab": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.9027389652749714e-15,
+     "spectrumError": 8.526512829121202e-14,
+     "estimatedCut": 8.52114893996293e-14
+    },
+    "known": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 3.5341437598978275e-15,
+     "spectrumError": 1.2434497875801753e-13,
+     "estimatedCut": 9.267422401717295e-14
+    },
+    "upstream": {
+     "sizes": [
+      169,
+      156,
+      152,
+      152,
+      152,
+      148,
+      148,
+      148
+     ],
+     "rowUpper": 2.7050463793681157e-16,
+     "spectrumError": 1.1723955140041653e-13,
+     "estimatedCut": 1.9972460200557577e-15
+    }
+   },
+   "spreadImprovement": [
+    3.552713678800501e-15,
+    11.16337939792875
+   ]
+  }
+ ],
+ "H2O-Boys": [
+  {
+   "r": 0.5,
+   "labMotion": {
+    "nonmonomial": 9.344120696316556e-11,
+    "signedPermutationLower": null,
+    "metricDefect": 1.1829626227606854e-13,
+    "labCommutators": [
+     5.861977570020827e-14,
+     5.839773109528323e-14,
+     5.839773109528323e-14,
+     5.88418203051333e-14,
+     5.861977570020827e-14,
+     5.839773109528323e-14,
+     5.839773109528323e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 4.561435673622327e-10,
+   "publisherGroundGap": null,
+   "gradient": 6.108204884217872e-11,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      441
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 3.552713678800501e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.8540547252292234e-13,
+     "spectrumError": 2.7000623958883807e-13,
+     "estimatedCut": 2.9785787095891115e-12
+    },
+    "align": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.8540547252292234e-13,
+     "spectrumError": 2.7000623958883807e-13,
+     "estimatedCut": 2.9785787095891115e-12
+    },
+    "sector": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.8540547252292234e-13,
+     "spectrumError": 2.7000623958883807e-13,
+     "estimatedCut": 2.9785787095891115e-12
+    },
+    "reuse": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.8540547252292234e-13,
+     "spectrumError": 2.7000623958883807e-13,
+     "estimatedCut": 2.9785787095891115e-12
+    },
+    "refined": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.8540547252292234e-13,
+     "spectrumError": 2.7000623958883807e-13,
+     "estimatedCut": 2.9785787095891115e-12,
+     "exteriorRowResidual": 6.544449594965758e-13,
+     "orthogonality": 1.279341968430858e-15
+    },
+    "lab": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 4.702641906160917e-14,
+     "spectrumError": 2.5579538487363607e-13,
+     "estimatedCut": 6.944546491491375e-13
+    },
+    "known": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.925222655563625e-14,
+     "spectrumError": 2.7000623958883807e-13,
+     "estimatedCut": 7.179418754555424e-13
+    },
+    "upstream": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.761510882039374e-14,
+     "spectrumError": 2.6290081223123707e-13,
+     "estimatedCut": 1.415012391239992e-13
+    }
+   },
+   "spreadImprovement": [
+    1.540494988305463,
+    1.7664921598783954
+   ]
+  },
+  {
+   "r": 0.7,
+   "labMotion": {
+    "nonmonomial": 3.716691586362555e-08,
+    "signedPermutationLower": 9.196345537095275e-09,
+    "metricDefect": 4.996074408450918e-14,
+    "labCommutators": [
+     2.1170565300820954e-14,
+     2.2648549702353193e-14,
+     2.2648549702353193e-14,
+     2.1163626406917047e-14,
+     2.1170565300820954e-14,
+     2.2648549702353193e-14,
+     2.2648549702353193e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 2.653308683875366e-10,
+   "publisherGroundGap": null,
+   "gradient": 3.277617685615344e-08,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      441
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 3.410605131648481e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.0880754234461026e-14,
+     "spectrumError": 3.339550858072471e-13,
+     "estimatedCut": 4.413287372783278e-13
+    },
+    "align": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.0880754234461026e-14,
+     "spectrumError": 3.339550858072471e-13,
+     "estimatedCut": 4.413287372783278e-13
+    },
+    "sector": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.0880754234461026e-14,
+     "spectrumError": 3.339550858072471e-13,
+     "estimatedCut": 4.413287372783278e-13
+    },
+    "reuse": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.0880754234461026e-14,
+     "spectrumError": 3.339550858072471e-13,
+     "estimatedCut": 4.413287372783278e-13
+    },
+    "refined": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.0880754234461026e-14,
+     "spectrumError": 3.339550858072471e-13,
+     "estimatedCut": 4.413287372783278e-13,
+     "exteriorRowResidual": 7.510048806163106e-13,
+     "orthogonality": 2.062925202307619e-15
+    },
+    "lab": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.790364401078794e-14,
+     "spectrumError": 4.050093593832571e-13,
+     "estimatedCut": 3.4698086260081066e-13
+    },
+    "known": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.43914133992678e-14,
+     "spectrumError": 4.689582056016661e-13,
+     "estimatedCut": 2.9493623358907916e-13
+    },
+    "upstream": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.4557241140136664e-15,
+     "spectrumError": 2.7000623958883807e-13,
+     "estimatedCut": 3.670647055085461e-14
+    }
+   },
+   "spreadImprovement": [
+    2.019646431502501,
+    1.9070442302264379
+   ]
+  },
+  {
+   "r": 0.9,
+   "labMotion": {
+    "nonmonomial": 7.194512191813837e-08,
+    "signedPermutationLower": 1.5332012211453747e-08,
+    "metricDefect": 9.834472237090624e-15,
+    "labCommutators": [
+     2.3314683517128287e-14,
+     2.353672812205332e-14,
+     2.042810365310288e-14,
+     2.0872192862952943e-14,
+     2.3314683517128287e-14,
+     2.353672812205332e-14,
+     2.042810365310288e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 1.8187051864515524e-10,
+   "publisherGroundGap": null,
+   "gradient": 1.1133269161824131e-07,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      441
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 4.263256414560601e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.727458138121765e-12,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 1.9948056393831758e-11
+    },
+    "align": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.727458138121765e-12,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 1.9948056393831758e-11
+    },
+    "sector": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.727458138121765e-12,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 1.9948056393831758e-11
+    },
+    "reuse": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.727458138121765e-12,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 1.9948056393831758e-11
+    },
+    "refined": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.727458138121765e-12,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 1.9948056393831758e-11,
+     "exteriorRowResidual": 9.555401317912678e-13,
+     "orthogonality": 1.4716953750161155e-15
+    },
+    "lab": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.177857636700866e-14,
+     "spectrumError": 3.552713678800501e-13,
+     "estimatedCut": 2.856865679698575e-13
+    },
+    "known": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.500293505127428e-14,
+     "spectrumError": 3.410605131648481e-13,
+     "estimatedCut": 3.9388992406531015e-13
+    },
+    "upstream": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.644270880706979e-15,
+     "spectrumError": 3.552713678800501e-13,
+     "estimatedCut": 1.6398129195090717e-14
+    }
+   },
+   "spreadImprovement": [
+    1.564530803485793,
+    2.1308538721903307
+   ]
+  },
+  {
+   "r": 1.06,
+   "labMotion": {
+    "nonmonomial": 1.010368739442584e-07,
+    "signedPermutationLower": 2.254948651853561e-08,
+    "metricDefect": 7.864727093875885e-15,
+    "labCommutators": [
+     1.9539925233402755e-14,
+     1.9539925233402755e-14,
+     1.6209256159527285e-14,
+     1.5987211554602254e-14,
+     1.9539925233402755e-14,
+     1.9539925233402755e-14,
+     1.6209256159527285e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 1.2867928944615414e-10,
+   "publisherGroundGap": null,
+   "gradient": 3.2069286887630516e-07,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      441
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 3.410605131648481e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.120621862407223e-13,
+     "spectrumError": 3.836930773104541e-13,
+     "estimatedCut": 3.9487238117184245e-12
+    },
+    "align": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.120621862407223e-13,
+     "spectrumError": 3.836930773104541e-13,
+     "estimatedCut": 3.9487238117184245e-12
+    },
+    "sector": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.120621862407223e-13,
+     "spectrumError": 3.836930773104541e-13,
+     "estimatedCut": 3.9487238117184245e-12
+    },
+    "reuse": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.120621862407223e-13,
+     "spectrumError": 3.836930773104541e-13,
+     "estimatedCut": 3.9487238117184245e-12
+    },
+    "refined": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.120621862407223e-13,
+     "spectrumError": 3.836930773104541e-13,
+     "estimatedCut": 3.9487238117184245e-12,
+     "exteriorRowResidual": 1.4317407878969614e-12,
+     "orthogonality": 2.4525946381569454e-15
+    },
+    "lab": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.213682138777702e-14,
+     "spectrumError": 2.4158453015843406e-13,
+     "estimatedCut": 3.489538302268812e-13
+    },
+    "known": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.481562349664188e-14,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 4.1841587325406315e-13
+    },
+    "upstream": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.5234999934609032e-15,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 8.773385953649e-15
+    }
+   },
+   "spreadImprovement": [
+    2.0205945990016243,
+    2.3572450518913577
+   ]
+  },
+  {
+   "r": 1.26,
+   "labMotion": {
+    "nonmonomial": 1.353698714050909e-07,
+    "signedPermutationLower": 7.009355096391606e-08,
+    "metricDefect": 6.305711259439348e-15,
+    "labCommutators": [
+     1.9317880628477724e-14,
+     1.9317880628477724e-14,
+     1.9317880628477724e-14,
+     1.9317880628477724e-14,
+     1.9317880628477724e-14,
+     1.9317880628477724e-14,
+     1.9317880628477724e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 7.646860922250198e-11,
+   "publisherGroundGap": null,
+   "gradient": 1.922956209675288e-07,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      441
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 4.973799150320701e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.075339450831919e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.5527862567183292e-12
+    },
+    "align": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.075339450831919e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.5527862567183292e-12
+    },
+    "sector": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.075339450831919e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.5527862567183292e-12
+    },
+    "reuse": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.075339450831919e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.5527862567183292e-12
+    },
+    "refined": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.075339450831919e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.5527862567183292e-12,
+     "exteriorRowResidual": 7.763499886324398e-13,
+     "orthogonality": 1.4534899299871647e-15
+    },
+    "lab": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.0337435407345546e-14,
+     "spectrumError": 2.984279490192421e-13,
+     "estimatedCut": 1.5612566786408427e-13
+    },
+    "known": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.2533023815822393e-14,
+     "spectrumError": 2.5579538487363607e-13,
+     "estimatedCut": 2.1928031098349524e-13
+    },
+    "upstream": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.9989265541104065e-15,
+     "spectrumError": 3.055333763768431e-13,
+     "estimatedCut": 9.617792808560833e-15
+    }
+   },
+   "spreadImprovement": [
+    2.644135518449933,
+    2.719362342844219
+   ]
+  },
+  {
+   "r": 1.5,
+   "labMotion": {
+    "nonmonomial": 1.1468958259271626e-07,
+    "signedPermutationLower": 6.575124234059282e-08,
+    "metricDefect": 4.194861569350799e-15,
+    "labCommutators": [
+     1.4072076837123859e-14,
+     1.3641865415081611e-14,
+     1.3655743202889425e-14,
+     1.4058199049316045e-14,
+     1.4072076837123859e-14,
+     1.3641865415081611e-14,
+     1.3655743202889425e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 4.4352077566145454e-11,
+   "publisherGroundGap": null,
+   "gradient": 4.5416612335572807e-07,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      441
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 3.410605131648481e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.596018441456539e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.4372812185106752e-12
+    },
+    "align": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.596018441456539e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.4372812185106752e-12
+    },
+    "sector": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.596018441456539e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.4372812185106752e-12
+    },
+    "reuse": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.596018441456539e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.4372812185106752e-12
+    },
+    "refined": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.596018441456539e-13,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 1.4372812185106752e-12,
+     "exteriorRowResidual": 7.247650108345428e-13,
+     "orthogonality": 1.7399138010063891e-15
+    },
+    "lab": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.8013606220995758e-14,
+     "spectrumError": 3.410605131648481e-13,
+     "estimatedCut": 2.0018884013789174e-13
+    },
+    "known": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.927086993284181e-14,
+     "spectrumError": 2.7711166694643907e-13,
+     "estimatedCut": 2.166257477471091e-13
+    },
+    "upstream": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 7.768004655528913e-16,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 3.749092558507665e-15
+    }
+   },
+   "spreadImprovement": [
+    3.4683289059277396,
+    3.287359829796727
+   ]
+  },
+  {
+   "r": 1.7,
+   "labMotion": {
+    "nonmonomial": 1.774039595824076e-07,
+    "signedPermutationLower": 6.749595663580492e-08,
+    "metricDefect": 5.311079636508567e-15,
+    "labCommutators": [
+     1.404432126150823e-14,
+     1.5987211554602254e-14,
+     1.5987211554602254e-14,
+     1.404432126150823e-14,
+     1.404432126150823e-14,
+     1.5987211554602254e-14,
+     1.5987211554602254e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 2.9046987037872896e-11,
+   "publisherGroundGap": null,
+   "gradient": 4.4374552943427995e-07,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      441
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 3.126388037344441e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.01771587098682e-13,
+     "spectrumError": 2.984279490192421e-13,
+     "estimatedCut": 8.795332418375107e-13
+    },
+    "align": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.01771587098682e-13,
+     "spectrumError": 2.984279490192421e-13,
+     "estimatedCut": 8.795332418375107e-13
+    },
+    "sector": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.01771587098682e-13,
+     "spectrumError": 2.984279490192421e-13,
+     "estimatedCut": 8.795332418375107e-13
+    },
+    "reuse": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.01771587098682e-13,
+     "spectrumError": 2.984279490192421e-13,
+     "estimatedCut": 8.795332418375107e-13
+    },
+    "refined": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.01771587098682e-13,
+     "spectrumError": 2.984279490192421e-13,
+     "estimatedCut": 8.795332418375107e-13,
+     "exteriorRowResidual": 9.350963195276982e-13,
+     "orthogonality": 1.2165196601657517e-15
+    },
+    "lab": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.875744543607511e-14,
+     "spectrumError": 2.7711166694643907e-13,
+     "estimatedCut": 2.1065976044388375e-13
+    },
+    "known": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.6447946353184037e-14,
+     "spectrumError": 2.6290081223123707e-13,
+     "estimatedCut": 2.613961612492978e-13
+    },
+    "upstream": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 5.92635765849438e-16,
+     "spectrumError": 2.7000623958883807e-13,
+     "estimatedCut": 3.9190717547023514e-15
+    }
+   },
+   "spreadImprovement": [
+    4.227441743618202,
+    3.8740972432238703
+   ]
+  },
+  {
+   "r": 1.9,
+   "labMotion": {
+    "nonmonomial": 2.2362931936229223e-08,
+    "signedPermutationLower": 7.636842946840855e-08,
+    "metricDefect": 4.694321881813083e-15,
+    "labCommutators": [
+     1.354472090042691e-14,
+     1.4654943925052066e-14,
+     1.454392162258955e-14,
+     1.3489209749195652e-14,
+     1.354472090042691e-14,
+     1.4654943925052066e-14,
+     1.454392162258955e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 1.7848833522293717e-11,
+   "publisherGroundGap": null,
+   "gradient": 6.056800635092374e-08,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      441
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 2.8421709430404007e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.9496809574189402e-13,
+     "spectrumError": 2.913225216616411e-13,
+     "estimatedCut": 1.4950742036714676e-12
+    },
+    "align": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.9496809574189402e-13,
+     "spectrumError": 2.913225216616411e-13,
+     "estimatedCut": 1.4950742036714676e-12
+    },
+    "sector": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.9496809574189402e-13,
+     "spectrumError": 2.913225216616411e-13,
+     "estimatedCut": 1.4950742036714676e-12
+    },
+    "reuse": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.9496809574189402e-13,
+     "spectrumError": 2.913225216616411e-13,
+     "estimatedCut": 1.4950742036714676e-12
+    },
+    "refined": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.9496809574189402e-13,
+     "spectrumError": 2.913225216616411e-13,
+     "estimatedCut": 1.4950742036714676e-12,
+     "exteriorRowResidual": 7.794145662262738e-13,
+     "orthogonality": 1.3666266808612193e-15
+    },
+    "lab": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.8709621940441445e-14,
+     "spectrumError": 2.913225216616411e-13,
+     "estimatedCut": 1.8438542715030628e-13
+    },
+    "known": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 1.8272490382747432e-14,
+     "spectrumError": 2.8421709430404007e-13,
+     "estimatedCut": 2.343837236539837e-13
+    },
+    "upstream": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.299396125480129e-16,
+     "spectrumError": 2.8421709430404007e-13,
+     "estimatedCut": 3.342740150094517e-15
+    }
+   },
+   "spreadImprovement": [
+    0.6656204542145314,
+    3.552713678800501e-15
+   ]
+  },
+  {
+   "r": 2.1,
+   "labMotion": {
+    "nonmonomial": 2.9344557315912422e-08,
+    "signedPermutationLower": 2.281560979096177e-09,
+    "metricDefect": 5.123131963768469e-15,
+    "labCommutators": [
+     1.6653345369377348e-14,
+     1.6431300764452317e-14,
+     1.3322676295501878e-14,
+     1.354472090042691e-14,
+     1.6653345369377348e-14,
+     1.6431300764452317e-14,
+     1.3322676295501878e-14
+    ]
+   },
+   "sourceFrameError": null,
+   "publicSpectrumGap": 2.0040857862113626e-11,
+   "publisherGroundGap": null,
+   "gradient": 3.487237429528122e-08,
+   "aoMetric": null,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      441
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 2.913225216616411e-13,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.0864173024254914e-13,
+     "spectrumError": 2.1316282072803006e-13,
+     "estimatedCut": 1.5333322032433452e-12
+    },
+    "align": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.0864173024254914e-13,
+     "spectrumError": 2.1316282072803006e-13,
+     "estimatedCut": 1.5333322032433452e-12
+    },
+    "sector": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.0864173024254914e-13,
+     "spectrumError": 2.1316282072803006e-13,
+     "estimatedCut": 1.5333322032433452e-12
+    },
+    "reuse": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.0864173024254914e-13,
+     "spectrumError": 2.1316282072803006e-13,
+     "estimatedCut": 1.5333322032433452e-12
+    },
+    "refined": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.0864173024254914e-13,
+     "spectrumError": 2.1316282072803006e-13,
+     "estimatedCut": 1.5333322032433452e-12,
+     "exteriorRowResidual": 8.379330643564597e-13,
+     "orthogonality": 2.0361513718197312e-15
+    },
+    "lab": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.572577935146194e-14,
+     "spectrumError": 2.984279490192421e-13,
+     "estimatedCut": 1.8153762316525746e-13
+    },
+    "known": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 2.964018157360536e-14,
+     "spectrumError": 2.5579538487363607e-13,
+     "estimatedCut": 2.5212338570200144e-13
+    },
+    "upstream": {
+     "sizes": [
+      133,
+      128,
+      92,
+      88
+     ],
+     "rowUpper": 3.62720909854451e-16,
+     "spectrumError": 2.3447910280083306e-13,
+     "estimatedCut": 2.3959658666867985e-15
+    }
+   },
+   "spreadImprovement": [
+    0.7164227753677874,
+    0.0
+   ]
+  }
+ ],
+ "N2": [
+  {
+   "r": 0.8,
+   "labMotion": {
+    "nonmonomial": 1.1937994817085598,
+    "signedPermutationLower": null,
+    "metricDefect": 6.940575503590427e-15,
+    "labCommutators": [
+     9.13174039595148e-14,
+     5.588550040541521e-15,
+     9.131740395951462e-14,
+     1.1299083732487493e-13,
+     6.439293542825908e-15,
+     1.129908373248751e-13,
+     6.439293542825908e-15
+    ]
+   },
+   "sourceFrameError": 5.684341886080802e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 1.4210854715202004e-14,
+   "gradient": null,
+   "aoMetric": 1.7763568394002505e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 5.845884590680339e-13,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 3.267327116566076e-12
+    },
+    "one": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 7.195313408673881e-13,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 4.211966614946086e-12
+    },
+    "align": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 6.506177293024877e-13,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 3.944728118243426e-12
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 6.506177293024877e-13,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 3.944728118243426e-12
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 6.506177293024877e-13,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 3.944728118243426e-12
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 6.506177293024877e-13,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 3.944728118243426e-12,
+     "exteriorRowResidual": 4.378545027375626e-14,
+     "orthogonality": 1.0402798821148748e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.832695461025145e-13,
+     "spectrumError": 7.105427357601002e-14,
+     "estimatedCut": 2.4403923838365694e-12
+    }
+   }
+  },
+  {
+   "r": 1.0,
+   "labMotion": {
+    "nonmonomial": 0.9094698112385977,
+    "signedPermutationLower": 0.254609595493506,
+    "metricDefect": 5.950075327653995e-15,
+    "labCommutators": [
+     1.2245656900447797e-13,
+     4.440892098500626e-15,
+     1.2245656900447797e-13,
+     1.2627823771783493e-13,
+     4.6629367034256575e-15,
+     1.2627823771783493e-13,
+     4.6629367034256575e-15
+    ]
+   },
+   "sourceFrameError": 7.105427357601002e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 0.0,
+   "gradient": null,
+   "aoMetric": 1.887379141862766e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 4.007982869274667e-13,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.9888154733232152e-12
+    },
+    "one": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 1.7142404927875094e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 7.796811046767258e-12
+    },
+    "align": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.3529786221905973e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 6.195437368960535e-12
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.3529786221905973e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 6.195437368960535e-12
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.3529786221905973e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 6.195437368960535e-12
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.3529786221905973e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 6.195437368960535e-12,
+     "exteriorRowResidual": 3.476564971890915e-14,
+     "orthogonality": 1.1086017583548008e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 3.3277340131122077e-13,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.668362226753907e-12
+    }
+   }
+  },
+  {
+   "r": 1.2,
+   "labMotion": {
+    "nonmonomial": 0.7452598322019482,
+    "signedPermutationLower": 0.20849435625765417,
+    "metricDefect": 3.773867121359618e-13,
+    "labCommutators": [
+     1.6304759273788256e-07,
+     1.757201742261668e-07,
+     6.682598640090614e-08,
+     4.310285917465984e-08,
+     1.6304759275084618e-07,
+     1.7572017424711502e-07,
+     6.682598637685447e-08
+    ]
+   },
+   "sourceFrameError": 4.263256414560601e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 2.842170943040401e-14,
+   "gradient": null,
+   "aoMetric": 2.4424906541753444e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 0.0
+    },
+    "align": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 0.0
+    },
+    "sector": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 0.0
+    },
+    "reuse": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 0.0
+    },
+    "refined": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 0.0,
+     "exteriorRowResidual": 5.515827390697577e-14,
+     "orthogonality": 1.0930992676971843e-15
+    },
+    "lab": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 0.0
+    }
+   }
+  },
+  {
+   "r": 1.4,
+   "labMotion": {
+    "nonmonomial": 0.7452998620129572,
+    "signedPermutationLower": 3.2595100662265845e-05,
+    "metricDefect": 7.375129480502282e-15,
+    "labCommutators": [
+     2.4187647489982244e-10,
+     1.6778877008393608e-10,
+     2.4187647489712635e-10,
+     2.418764748978118e-10,
+     1.640642356723753e-10,
+     2.418764748991368e-10,
+     1.3667800978975593e-10
+    ]
+   },
+   "sourceFrameError": 4.263256414560601e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 1.4210854715202004e-14,
+   "gradient": null,
+   "aoMetric": 2.220446049250313e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 0.0
+    },
+    "align": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 0.0
+    },
+    "sector": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 0.0
+    },
+    "reuse": {
+     "sizes": [
+      400
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 0.0
+    },
+    "refined": {
+     "sizes": [
+      112,
+      96,
+      96,
+      96
+     ],
+     "rowUpper": 3.09822748047418e-10,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 3.098227480473079e-10,
+     "exteriorRowResidual": 5.957107226036768e-14,
+     "orthogonality": 1.129235672198682e-15
+    },
+    "lab": {
+     "sizes": [
+      112,
+      96,
+      96,
+      96
+     ],
+     "rowUpper": 2.8132737258715716e-10,
+     "spectrumError": 9.947598300641403e-14,
+     "estimatedCut": 2.8132737258705717e-10
+    }
+   }
+  },
+  {
+   "r": 1.6,
+   "labMotion": {
+    "nonmonomial": 0.21449171430744274,
+    "signedPermutationLower": 1.660911202800742,
+    "metricDefect": 4.662478760269017e-15,
+    "labCommutators": [
+     3.843419993430675e-11,
+     4.152398659914535e-13,
+     3.8434199934306735e-11,
+     3.8434199934306735e-11,
+     2.340660364736726e-13,
+     3.843419993430675e-11,
+     1.9597651446111088e-13
+    ]
+   },
+   "sourceFrameError": 7.105427357601002e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 4.263256414560601e-14,
+   "gradient": null,
+   "aoMetric": 1.1102230246251565e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      208,
+      192
+     ],
+     "rowUpper": 1.1547876371536563e-12,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 1.0471074729235935e-11
+    },
+    "one": {
+     "sizes": [
+      208,
+      192
+     ],
+     "rowUpper": 7.449397399087069e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 7.088122141725386e-11
+    },
+    "align": {
+     "sizes": [
+      112,
+      96,
+      96,
+      96
+     ],
+     "rowUpper": 7.387125037197641e-12,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 6.71493511423367e-11
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 5.620595819468607e-10,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 5.620595819466609e-10
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 5.620595819468607e-10,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 5.620595819466609e-10
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 5.620595819468607e-10,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 5.620595819466609e-10,
+     "exteriorRowResidual": 3.324807844031759e-14,
+     "orthogonality": 1.0248333120557987e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 3.639943399718506e-10,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 3.6399433997172123e-10
+    }
+   }
+  },
+  {
+   "r": 1.8,
+   "labMotion": {
+    "nonmonomial": 0.44362358328434187,
+    "signedPermutationLower": 1.749190132119915,
+    "metricDefect": 4.333617815950949e-15,
+    "labCommutators": [
+     2.589903642737882e-14,
+     2.3869795029440866e-15,
+     2.589903642737883e-14,
+     2.589127671436732e-14,
+     2.4980018054066022e-15,
+     2.5891276714367317e-14,
+     2.4980018054066022e-15
+    ]
+   },
+   "sourceFrameError": 5.684341886080802e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 2.842170943040401e-14,
+   "gradient": null,
+   "aoMetric": 1.7763568394002505e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      208,
+      192
+     ],
+     "rowUpper": 1.4977435771395343e-14,
+     "spectrumError": 5.684341886080802e-14,
+     "estimatedCut": 1.548151398624594e-13
+    },
+    "one": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 1.4740694648483584e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 8.128877716709923e-12
+    },
+    "align": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.2704383888807606e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 7.139155036978554e-12
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.2704383888807606e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 7.139155036978554e-12
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.2704383888807606e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 7.139155036978554e-12
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.2704383888807606e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 7.139155036978554e-12,
+     "exteriorRowResidual": 8.717485758661326e-14,
+     "orthogonality": 2.296492567206615e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 3.1056001261362126e-13,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.6207691960336727e-12
+    }
+   }
+  },
+  {
+   "r": 2.0,
+   "labMotion": {
+    "nonmonomial": 0.19653850686658247,
+    "signedPermutationLower": 0.059076614812947736,
+    "metricDefect": 7.97104620855602e-15,
+    "labCommutators": [
+     2.7684009303315673e-15,
+     2.561193914110475e-15,
+     2.7684009303315673e-15,
+     2.5976669002566985e-15,
+     2.562769815025513e-15,
+     2.597666900256705e-15,
+     2.1649348980190553e-15
+    ]
+   },
+   "sourceFrameError": 5.684341886080802e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 0.0,
+   "gradient": null,
+   "aoMetric": 2.55351295663786e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      208,
+      192
+     ],
+     "rowUpper": 1.1637869571316929e-14,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 1.515679641471575e-13
+    },
+    "one": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 3.915271317052752e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 3.120722884023478e-11
+    },
+    "align": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 3.703650766665751e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.845897634793282e-11
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 3.703650766665751e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.845897634793282e-11
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 3.703650766665751e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.845897634793282e-11
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 3.703650766665751e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.845897634793282e-11,
+     "exteriorRowResidual": 3.2063857567933496e-14,
+     "orthogonality": 1.5741062384707544e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.8417578147551077e-14,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.5415867593423683e-13
+    }
+   }
+  },
+  {
+   "r": 2.2,
+   "labMotion": {
+    "nonmonomial": 1.2937375473421842,
+    "signedPermutationLower": 0.4088347022547965,
+    "metricDefect": 3.586399074336217e-15,
+    "labCommutators": [
+     4.709228079327982e-15,
+     1.5543122344752192e-15,
+     4.70922807932798e-15,
+     6.578437451801936e-15,
+     3.004960111139088e-15,
+     6.578437451801936e-15,
+     3.004960111139085e-15
+    ]
+   },
+   "sourceFrameError": 4.263256414560601e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 2.842170943040401e-14,
+   "gradient": null,
+   "aoMetric": 8.881784197001252e-16,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      208,
+      192
+     ],
+     "rowUpper": 6.7384996899543614e-15,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 1.1703120052531267e-13
+    },
+    "one": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 1.862994169223456e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.5729101891424465e-11
+    },
+    "align": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.8156412574052361e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.2960849629416049e-11
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.8156412574052361e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.2960849629416049e-11
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.8156412574052361e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.2960849629416049e-11
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.8156412574052361e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.2960849629416049e-11,
+     "exteriorRowResidual": 4.368039862021699e-14,
+     "orthogonality": 1.5077058025631339e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 3.5866815740291827e-14,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 3.089743535587863e-13
+    }
+   }
+  },
+  {
+   "r": 2.4,
+   "labMotion": {
+    "nonmonomial": 1.3442698002443598,
+    "signedPermutationLower": 0.10097213535877425,
+    "metricDefect": 6.846023440697615e-15,
+    "labCommutators": [
+     7.444913689034805e-15,
+     1.918973782290519e-15,
+     7.444913689034802e-15,
+     6.0385921523477445e-15,
+     2.4076241008335115e-15,
+     6.038592152347747e-15,
+     2.4076241008335115e-15
+    ]
+   },
+   "sourceFrameError": 2.842170943040401e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 1.4210854715202004e-14,
+   "gradient": null,
+   "aoMetric": 1.5543122344752192e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      208,
+      192
+     ],
+     "rowUpper": 2.0474984518340037e-14,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.528588564781325e-13
+    },
+    "one": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 4.269655085598699e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.5235909999925505e-11
+    },
+    "align": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.245841473612903e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.5248721273279415e-11
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.245841473612903e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.5248721273279415e-11
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.245841473612903e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.5248721273279415e-11
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.245841473612903e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.5248721273279415e-11,
+     "exteriorRowResidual": 3.9804619908794836e-14,
+     "orthogonality": 1.3331842122435572e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.424581586836538e-14,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 3.228485283906478e-13
+    }
+   }
+  },
+  {
+   "r": 2.5,
+   "labMotion": {
+    "nonmonomial": 0.8629207820512904,
+    "signedPermutationLower": 0.93089266655595,
+    "metricDefect": 2.7079980714555937e-15,
+    "labCommutators": [
+     4.430189209996868e-15,
+     1.1986259025430101e-15,
+     4.430189209996871e-15,
+     5.002820152513871e-15,
+     1.3322676295501878e-15,
+     5.00282015251387e-15,
+     1.3322676295501878e-15
+    ]
+   },
+   "sourceFrameError": 2.842170943040401e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 1.4210854715202004e-14,
+   "gradient": null,
+   "aoMetric": 7.771561172376096e-16,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      208,
+      192
+     ],
+     "rowUpper": 7.0780169230887466e-15,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.0825013339846278e-13
+    },
+    "one": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 4.928655525642576e-12,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.8089448581084475e-11
+    },
+    "align": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.41582538709454e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.4968553794734777e-11
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.41582538709454e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.4968553794734777e-11
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.41582538709454e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.4968553794734777e-11
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.41582538709454e-12,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.4968553794734777e-11,
+     "exteriorRowResidual": 4.2393677851406806e-14,
+     "orthogonality": 1.4647501493883671e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.9165657113702913e-14,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.450588804922684e-13
+    }
+   }
+  },
+  {
+   "r": 2.8,
+   "labMotion": {
+    "nonmonomial": 0.8375097546887232,
+    "signedPermutationLower": 0.02254181887264939,
+    "metricDefect": 4.624086669531258e-15,
+    "labCommutators": [
+     7.121387955278241e-15,
+     1.5543122344752192e-15,
+     7.121387955278241e-15,
+     7.12138795527824e-15,
+     1.5543122344752192e-15,
+     7.121387955278241e-15,
+     1.5543122344752192e-15
+    ]
+   },
+   "sourceFrameError": 2.842170943040401e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 0.0,
+   "gradient": null,
+   "aoMetric": 1.4432899320127035e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      208,
+      192
+     ],
+     "rowUpper": 4.450668046359593e-15,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 5.3483774361422195e-14
+    },
+    "one": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 5.30084783178901e-11,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 3.1189038601550214e-10
+    },
+    "align": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.280400917377636e-11,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.506330808443671e-10
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.280400917377636e-11,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.506330808443671e-10
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.280400917377636e-11,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.506330808443671e-10
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 4.280400917377636e-11,
+     "spectrumError": 4.263256414560601e-14,
+     "estimatedCut": 2.506330808443671e-10,
+     "exteriorRowResidual": 6.425418212284965e-14,
+     "orthogonality": 1.671427808196274e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 2.058809117364749e-14,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.4165759102255005e-13
+    }
+   }
+  },
+  {
+   "r": 3.0,
+   "labMotion": {
+    "nonmonomial": 0.2711484330935896,
+    "signedPermutationLower": 1.3874018803837014,
+    "metricDefect": 4.07617472623432e-15,
+    "labCommutators": [
+     5.715569572986212e-15,
+     1.609823385706477e-15,
+     5.715569572986212e-15,
+     5.815703144347931e-15,
+     1.7208456881689926e-15,
+     5.815703144347931e-15,
+     1.7208456881689926e-15
+    ]
+   },
+   "sourceFrameError": 2.842170943040401e-14,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 0.0,
+   "gradient": null,
+   "aoMetric": 1.3322676295501878e-15,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      208,
+      192
+     ],
+     "rowUpper": 9.870942475317512e-15,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.1074872413705754e-13
+    },
+    "one": {
+     "sizes": [
+      104,
+      104,
+      96,
+      96
+     ],
+     "rowUpper": 2.5444143894773284e-11,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.2361358093947717e-10
+    },
+    "align": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 2.3562904448696714e-11,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.067850309464734e-10
+    },
+    "sector": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 2.3562904448696714e-11,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.067850309464734e-10
+    },
+    "reuse": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 2.3562904448696714e-11,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.067850309464734e-10
+    },
+    "refined": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 2.3562904448696714e-11,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 2.067850309464734e-10,
+     "exteriorRowResidual": 3.206365045222861e-14,
+     "orthogonality": 1.1811004236307516e-15
+    },
+    "lab": {
+     "sizes": [
+      56,
+      56,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+     ],
+     "rowUpper": 1.2845294379585111e-14,
+     "spectrumError": 2.842170943040401e-14,
+     "estimatedCut": 1.5992875575835128e-13
+    }
+   }
+  }
+ ],
+ "O2": [
+  {
+   "r": 1.2075,
+   "labMotion": {},
+   "sourceFrameError": 0.0,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 8.526512829121202e-14,
+   "gradient": null,
+   "aoMetric": 0.41434312643270516,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      112,
+      112,
+      112,
+      112
+     ],
+     "rowUpper": 3.904523858710429e-13,
+     "spectrumError": 1.4210854715202004e-13,
+     "estimatedCut": 9.075975329969199e-12
+    },
+    "one": {
+     "sizes": [
+      112,
+      112,
+      112,
+      112
+     ],
+     "rowUpper": 1.8175951464166793e-12,
+     "spectrumError": 1.9895196601282805e-13,
+     "estimatedCut": 2.916948161562761e-11
+    },
+    "align": {
+     "sizes": [
+      60,
+      60,
+      56,
+      56,
+      56,
+      56,
+      52,
+      52
+     ],
+     "rowUpper": 1.8011534618797497e-12,
+     "spectrumError": 1.9895196601282805e-13,
+     "estimatedCut": 2.9079893095208593e-11
+    },
+    "sector": {
+     "sizes": [
+      60,
+      60,
+      56,
+      56,
+      56,
+      56,
+      52,
+      52
+     ],
+     "rowUpper": 1.8011534618797497e-12,
+     "spectrumError": 1.9895196601282805e-13,
+     "estimatedCut": 2.9079893095208593e-11
+    },
+    "reuse": {
+     "sizes": [
+      60,
+      60,
+      56,
+      56,
+      56,
+      56,
+      52,
+      52
+     ],
+     "rowUpper": 1.8011534618797497e-12,
+     "spectrumError": 1.9895196601282805e-13,
+     "estimatedCut": 2.9079893095208593e-11
+    },
+    "refined": {
+     "sizes": [
+      60,
+      60,
+      56,
+      56,
+      56,
+      56,
+      52,
+      52
+     ],
+     "rowUpper": 1.8011534618797497e-12,
+     "spectrumError": 1.9895196601282805e-13,
+     "estimatedCut": 2.9079893095208593e-11,
+     "exteriorRowResidual": 1.4392933758682316e-13,
+     "orthogonality": 7.707121645978997e-16
+    }
+   }
+  },
+  {
+   "r": 2.0,
+   "labMotion": {},
+   "sourceFrameError": 0.0,
+   "publicSpectrumGap": null,
+   "publisherGroundGap": 5.684341886080802e-14,
+   "gradient": null,
+   "aoMetric": 0.16645688385424529,
+   "routes": {
+    "frozen": {
+     "sizes": [
+      448
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 0.0,
+     "estimatedCut": 0.0
+    },
+    "one": {
+     "sizes": [
+      448
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 0.0
+    },
+    "align": {
+     "sizes": [
+      448
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 0.0
+    },
+    "sector": {
+     "sizes": [
+      448
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 0.0
+    },
+    "reuse": {
+     "sizes": [
+      448
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 0.0
+    },
+    "refined": {
+     "sizes": [
+      448
+     ],
+     "rowUpper": 0.0,
+     "spectrumError": 2.2737367544323206e-13,
+     "estimatedCut": 0.0,
+     "exteriorRowResidual": 2.910807379750518e-13,
+     "orthogonality": 1.6312886249006552e-15
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+  "molecules": [
+    {
+      "closestGap": 0.0,
+      "nearPairs": 148,
+      "nearCouplingF": 1.7761715905518877e-08,
+      "couplingF": 1.719450607958669e-07,
+      "split": [
+        200,
+        200
+      ],
+      "molecule": "N2",
+      "proposal": "replay",
+      "mask": 21,
+      "bound": 7.533619768820195e-09,
+      "firstOrderBound": 4.701267750013067e-08,
+      "observed": 6.679954367427854e-10
+    },
+    {
+      "closestGap": 0.0,
+      "nearPairs": 148,
+      "nearCouplingF": 1.7757836905137118e-08,
+      "couplingF": 1.7195702173453652e-07,
+      "split": [
+        200,
+        200
+      ],
+      "molecule": "N2",
+      "proposal": "fitted",
+      "mask": 11,
+      "bound": 7.531975498397491e-09,
+      "firstOrderBound": 4.702029949628166e-08,
+      "observed": 6.676970087937661e-10
+    },
+    {
+      "closestGap": 0.0,
+      "nearPairs": 148,
+      "nearCouplingF": 7.912611303891235e-12,
+      "couplingF": 6.290813377655026e-07,
+      "split": [
+        200,
+        200
+      ],
+      "molecule": "N2",
+      "proposal": "aligned",
+      "mask": 11,
+      "bound": 6.214783185231321e-12,
+      "firstOrderBound": 2.247001556141202e-07,
+      "observed": 4.263256414560601e-14
+    },
+    {
+      "closestGap": 6.943770483047729e-06,
+      "nearPairs": 0,
+      "nearCouplingF": 0.0,
+      "couplingF": 5.538282662167531e-07,
+      "split": [
+        200,
+        200
+      ],
+      "molecule": "N2",
+      "proposal": "raw",
+      "mask": 25,
+      "bound": 6.0516178056653555e-12,
+      "firstOrderBound": 2.956764183231989e-07,
+      "observed": 8.526512829121202e-14
+    },
+    {
+      "closestGap": 1.801128826173226e-05,
+      "nearPairs": 0,
+      "nearCouplingF": 0.0,
+      "couplingF": 1.7430995530652858e-06,
+      "split": [
+        224,
+        224
+      ],
+      "molecule": "O2",
+      "proposal": "replay",
+      "mask": 43,
+      "bound": 1.4588825232251576e-10,
+      "firstOrderBound": 6.54806534933116e-07,
+      "observed": 2.0747847884194925e-12
+    },
+    {
+      "closestGap": 1.8011288233310552e-05,
+      "nearPairs": 0,
+      "nearCouplingF": 0.0,
+      "couplingF": 1.7430995542180696e-06,
+      "split": [
+        224,
+        224
+      ],
+      "molecule": "O2",
+      "proposal": "fitted",
+      "mask": 43,
+      "bound": 1.458882540857846e-10,
+      "firstOrderBound": 6.548065354022949e-07,
+      "observed": 2.1032064978498966e-12
+    },
+    {
+      "closestGap": 1.8011290300989913e-05,
+      "nearPairs": 0,
+      "nearCouplingF": 0.0,
+      "couplingF": 6.347818067228272e-05,
+      "split": [
+        224,
+        224
+      ],
+      "molecule": "O2",
+      "proposal": "aligned",
+      "mask": 43,
+      "bound": 9.046117399718866e-09,
+      "firstOrderBound": 3.5873262046970285e-05,
+      "observed": 5.03348474012455e-11
+    },
+    {
+      "closestGap": 1.801128818357256e-05,
+      "nearPairs": 0,
+      "nearCouplingF": 0.0,
+      "couplingF": 3.464790041117613e-06,
+      "split": [
+        224,
+        224
+      ],
+      "molecule": "O2",
+      "proposal": "raw",
+      "mask": 108,
+      "bound": 3.888509112320695e-10,
+      "firstOrderBound": 1.7451507280823465e-06,
+      "observed": 2.0463630789890885e-12
+    }
+  ],
+  "controls": [
+    {
+      "gap": 0.0,
+      "coupling": 2e-08,
+      "bound": 2.000000000000012e-08,
+      "error": 2e-08
+    },
+    {
+      "gap": 0.001,
+      "coupling": 2e-08,
+      "bound": 4.000000000222071e-13,
+      "error": 3.9999999984000004e-13
+    },
+    {
+      "gap": 0.0,
+      "coupling": 0.0,
+      "bound": 0.0,
+      "error": 0.0
+    }
+  ]
+}

@@ -1,0 +1,2662 @@
+[
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 0.5,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 7.105427357601002e-14,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.25422684931209e-05,
+  "parentQubits": 16,
+  "rounding": 5.27356360213423e-16,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 2.2063411554354105e-18,
+  "cubic": 0.024136563241239826,
+  "bound": 6.391802901289311e-19,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.048295975138071365,
+   0.048295975138071365,
+   0.0
+  ],
+  "sourceMatrixError": 7.105427357601002e-14,
+  "splitSpectrumError": 8.526512829121202e-14
+ },
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 0.7,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.4210854715202004e-14,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 4.192373708633568e-06,
+  "parentQubits": 16,
+  "rounding": 1.7208490763007817e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.5773502691896257,
+  "cubic": 0.03791713492696603,
+  "bound": 0.0005772138755635952,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.07616845056811332,
+   0.0,
+   0.07616845056811332
+  ],
+  "sourceMatrixError": 4.973799150320701e-14,
+  "splitSpectrumError": 1.555818965925937e-05
+ },
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 0.8,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 2.1316282072803006e-14,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.8672493595772721e-06,
+  "parentQubits": 16,
+  "rounding": 1.8110517324362602e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 6.654166829891285e-18,
+  "cubic": 0.039647184368894695,
+  "bound": 3.1663230258603282e-18,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.07932375323602943,
+   0.07932375323602943,
+   0.0
+  ],
+  "sourceMatrixError": 2.1316282072803006e-14,
+  "splitSpectrumError": 2.1316282072803006e-14
+ },
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 0.9,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 3.552713678800501e-14,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 4.0152826130679387e-07,
+  "parentQubits": 16,
+  "rounding": 6.661340000635511e-16,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": -0.2679491924311227,
+  "cubic": 0.04261893774773181,
+  "bound": 3.581364019225606e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.08526502424475005,
+   0.0,
+   0.08526502424475005
+  ],
+  "sourceMatrixError": 2.842170943040401e-14,
+  "splitSpectrumError": 6.160553116529854e-06
+ },
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 1.0,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 3.552713678800501e-14,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.968223493520327e-06,
+  "parentQubits": 16,
+  "rounding": 5.41233777444323e-16,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": -0.2679491924311227,
+  "cubic": 0.044003300545411926,
+  "bound": 3.4879981476518326e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0880305272341789,
+   0.0,
+   0.0880305272341789
+  ],
+  "sourceMatrixError": 5.3290705182007514e-14,
+  "splitSpectrumError": 5.5120571467170976e-06
+ },
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 1.2,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -2.1316282072803006e-14,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 3.7910255414885796e-06,
+  "parentQubits": 16,
+  "rounding": 1.4016565685892601e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": -0.2679491924311227,
+  "cubic": 0.04324461186679646,
+  "bound": 2.8996804796245852e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.08650525852740833,
+   0.0,
+   0.08650525852740833
+  ],
+  "sourceMatrixError": 3.552713678800501e-14,
+  "splitSpectrumError": 3.655155364157281e-06
+ },
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 1.5,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -1.9895196601282805e-13,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 4.966127001182485e-06,
+  "parentQubits": 16,
+  "rounding": 3.788636071533347e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": -0.26794919243112275,
+  "cubic": 0.03757914483840738,
+  "bound": 1.7198379148133534e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.07516201826151989,
+   0.0,
+   0.07516201826151989
+  ],
+  "sourceMatrixError": 4.973799150320701e-14,
+  "splitSpectrumError": 3.5727307121646845e-06
+ },
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 2.0,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -9.237055564881302e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 6.471452564937863e-06,
+  "parentQubits": 16,
+  "rounding": 1.4571694138864125e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": -0.26794919243112275,
+  "cubic": 0.05593847574854063,
+  "bound": 9.47595174591064e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0,
+   0.11193645121076987,
+   0.11193645121076987
+  ],
+  "sourceMatrixError": 4.263256414560601e-14,
+  "splitSpectrumError": 1.769974895893256e-05
+ },
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 2.5,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 8.526512829121202e-14,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 5.997694181303359e-06,
+  "parentQubits": 16,
+  "rounding": 2.456369289016106e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.2679491924311227,
+  "cubic": 0.046787794980690425,
+  "bound": 4.3259764556397265e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.09358712578306885,
+   0.0,
+   0.09358712578306885
+  ],
+  "sourceMatrixError": 6.394884621840902e-14,
+  "splitSpectrumError": 6.2430422005377295e-06
+ },
+ {
+  "n": 6,
+  "name": "CH3+_singlet_D3h",
+  "scale": 3.0,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 0.0,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 7.18637604748551e-05,
+  "parentQubits": 16,
+  "rounding": 2.498001805406602e-16,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": -0.26794919243112275,
+  "cubic": 0.07164937290169335,
+  "bound": 0.000187960434240398,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0,
+   0.14331795022556593,
+   0.14331795022556593
+  ],
+  "sourceMatrixError": 4.263256414560601e-14,
+  "splitSpectrumError": 6.909469972526949e-05
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 0.5,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 0.0,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.2207080843040785e-05,
+  "parentQubits": 16,
+  "rounding": 1.6375798083550532e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 1.068121095525006e-17,
+  "cubic": 0.036692992462848344,
+  "bound": 4.703624450473783e-18,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.07340584550224873,
+   0.07340584550224873,
+   0.0
+  ],
+  "sourceMatrixError": 9.237055564881302e-14,
+  "splitSpectrumError": 9.237055564881302e-14
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 0.7,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 7.105427357601002e-14,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 3.2491815744606356e-06,
+  "parentQubits": 16,
+  "rounding": 1.602885338835517e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": -0.5773502691896257,
+  "cubic": 0.019122646519460135,
+  "bound": 0.0004462921973814901,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.03840720625008513,
+   0.03840720625008513,
+   0.0
+  ],
+  "sourceMatrixError": 3.907985046680551e-14,
+  "splitSpectrumError": 2.0144929322896132e-05
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 0.8,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -2.1316282072803006e-14,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 3.680994957733219e-06,
+  "parentQubits": 16,
+  "rounding": 3.316791286067655e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 5.900285971468972e-18,
+  "cubic": 0.060929137452744114,
+  "bound": 4.314517088414214e-18,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.12188453914777651,
+   0.12188453914777651,
+   0.0
+  ],
+  "sourceMatrixError": 4.973799150320701e-14,
+  "splitSpectrumError": 4.973799150320701e-14
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 0.9,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 0.0,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.8633110556720567e-06,
+  "parentQubits": 16,
+  "rounding": 2.4494299715957252e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 8.570371072280655e-18,
+  "cubic": 0.06549487142768201,
+  "bound": 6.736715826911096e-18,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.1310155760719956,
+   0.1310155760719956,
+   0.0
+  ],
+  "sourceMatrixError": 3.552713678800501e-14,
+  "splitSpectrumError": 4.263256414560601e-14
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 1.0,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 5.684341886080802e-14,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 4.0966246217521984e-07,
+  "parentQubits": 16,
+  "rounding": 2.2759576239980445e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 5.122595126528907e-18,
+  "cubic": 0.06831003017177231,
+  "bound": 4.199727415002317e-18,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.1366448898420978,
+   0.1366448898420978,
+   0.0
+  ],
+  "sourceMatrixError": 4.973799150320701e-14,
+  "splitSpectrumError": 4.973799150320701e-14
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 1.2,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.2079226507921703e-13,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.9734050482611565e-06,
+  "parentQubits": 16,
+  "rounding": 1.6375789613221059e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 2.842170943040401e-14,
+  "splitSpectrumError": 2.842170943040401e-14
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 1.5,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -7.105427357601002e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 4.714615279510781e-06,
+  "parentQubits": 16,
+  "rounding": 3.039235529911366e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 4.263256414560601e-14,
+  "splitSpectrumError": 4.263256414560601e-14
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 2.0,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 5.684341886080802e-14,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 3.121133040906443e-06,
+  "parentQubits": 16,
+  "rounding": 1.4155343563970746e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": -0.5773502691896257,
+  "cubic": 0.007847019983258945,
+  "bound": 5.826970910961388e-06,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.01569853935723932,
+   0.01569853935723932,
+   0.0
+  ],
+  "sourceMatrixError": 6.394884621840902e-14,
+  "splitSpectrumError": 1.0835152508548163e-06
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 2.5,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -7.105427357601002e-14,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 5.8356721623908925e-06,
+  "parentQubits": 16,
+  "rounding": 1.8318696846974028e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": -0.5773502691896257,
+  "cubic": 0.001494051011169902,
+  "bound": 6.595192471364274e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0030553785669438136,
+   0.0030553785669438136,
+   0.0
+  ],
+  "sourceMatrixError": 6.394884621840902e-14,
+  "splitSpectrumError": 1.8266992753979139e-06
+ },
+ {
+  "n": 6,
+  "name": "CH3-_singlet_D3h",
+  "scale": 3.0,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -7.105427357601002e-14,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 2.9190921964072913e-06,
+  "parentQubits": 16,
+  "rounding": 1.2628795375440628e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.2679491924311227,
+  "cubic": 0.00015638367487477996,
+  "bound": 2.0547689140837174e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0003230945330220828,
+   0.0,
+   0.0003230945330220828
+  ],
+  "sourceMatrixError": 6.394884621840902e-14,
+  "splitSpectrumError": 4.5842742224522226e-07
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 0.5,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -8.526512829121202e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.03393007324370956,
+  "parentQubits": 14,
+  "rounding": 2.4147350785597155e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 7.105427357601002e-14,
+  "splitSpectrumError": 5.684341886080802e-14
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 0.7,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -5.684341886080802e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.05497855271821095,
+  "parentQubits": 14,
+  "rounding": 4.690692279041286e-15,
+  "pair": [
+   0,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 1.2789769243681803e-13,
+  "splitSpectrumError": 1.2789769243681803e-13
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 0.8,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 5.684341886080802e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.06171502087322267,
+  "parentQubits": 14,
+  "rounding": 6.38378239159465e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 1.5631940186722204e-13,
+  "splitSpectrumError": 1.5631940186722204e-13
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 0.9,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -9.947598300641403e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.06427658486707344,
+  "parentQubits": 14,
+  "rounding": 6.5503158452884236e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 9.947598300641403e-14,
+  "splitSpectrumError": 5.684341886080802e-14
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 1.0,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -1.7053025658242404e-13,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.06178565453244289,
+  "parentQubits": 14,
+  "rounding": 3.164135620181696e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 4.263256414560601e-14,
+  "splitSpectrumError": 5.684341886080802e-14
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 1.2,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 2.842170943040401e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.04102973295096035,
+  "parentQubits": 14,
+  "rounding": 3.0253577421035516e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 1.1368683772161603e-13,
+  "splitSpectrumError": 1.2789769243681803e-13
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 1.5,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.4210854715202004e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.0153930601100285,
+  "parentQubits": 14,
+  "rounding": 1.2212453270876722e-15,
+  "pair": [
+   0,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 7.105427357601002e-14,
+  "splitSpectrumError": 1.2789769243681803e-13
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 2.0,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.8474111129762605e-13,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.0044234832610783315,
+  "parentQubits": 14,
+  "rounding": 6.564193633096238e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 8.526512829121202e-14,
+  "splitSpectrumError": 9.947598300641403e-14
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 2.5,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -1.4210854715202004e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.009128213057834955,
+  "parentQubits": 14,
+  "rounding": 5.412337245047638e-16,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 7.105427357601002e-14,
+  "splitSpectrumError": 7.105427357601002e-14
+ },
+ {
+  "n": 6,
+  "name": "H2O_singlet_C2v",
+  "scale": 3.0,
+  "group": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 5.684341886080802e-14,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0037536396312276565,
+  "parentQubits": 14,
+  "rounding": 3.1780134079895106e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.19056349728174415,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.19056349728174415,
+   0.19056349728174415,
+   0.0
+  ],
+  "sourceMatrixError": 5.684341886080802e-14,
+  "splitSpectrumError": 0.17718158044465326
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 0.5,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -7.105427357601002e-15,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.9162152362639517e-05,
+  "parentQubits": 16,
+  "rounding": 5.967448757360216e-16,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": -0.5773502691896257,
+  "cubic": 0.004846334476913297,
+  "bound": 2.304537755288631e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.009693264986922962,
+   0.0,
+   0.009693264986922962
+  ],
+  "sourceMatrixError": 6.394884621840902e-14,
+  "splitSpectrumError": 6.3867304689324556e-06
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 0.7,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -9.237055564881302e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.2407111728739437e-05,
+  "parentQubits": 16,
+  "rounding": 3.608224882971318e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": -0.5773502691896257,
+  "cubic": 0.0022213206453922875,
+  "bound": 2.9558029924205692e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0044453724730757595,
+   0.0,
+   0.0044453724730757595
+  ],
+  "sourceMatrixError": 8.526512829121202e-14,
+  "splitSpectrumError": 7.167490714721225e-06
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 0.8,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 4.263256414560601e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.2848470528913367e-05,
+  "parentQubits": 16,
+  "rounding": 2.664535364979494e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 1.2947771075416405e-17,
+  "cubic": 0.000417347442563551,
+  "bound": 6.674290526916163e-20,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0008372874630346517,
+   0.0,
+   0.0008372874630346517
+  ],
+  "sourceMatrixError": 2.1316282072803006e-14,
+  "splitSpectrumError": 2.842170943040401e-14
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 0.9,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 4.973799150320701e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.285155628811708e-05,
+  "parentQubits": 16,
+  "rounding": 1.4710457193865692e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 4.2535286231977785e-18,
+  "cubic": 0.0036714958813445307,
+  "bound": 1.8806294231046246e-19,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.007347207573276772,
+   0.0,
+   0.007347207573276772
+  ],
+  "sourceMatrixError": 2.842170943040401e-14,
+  "splitSpectrumError": 5.684341886080802e-14
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 1.0,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.4210854715202004e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.2644497022383803e-05,
+  "parentQubits": 16,
+  "rounding": 1.6098235974647138e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 5.249604600435186e-18,
+  "cubic": 0.007364144260656375,
+  "bound": 4.647429608219081e-19,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.014734487785773338,
+   0.0,
+   0.014734487785773338
+  ],
+  "sourceMatrixError": 4.263256414560601e-14,
+  "splitSpectrumError": 5.684341886080802e-14
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 1.2,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -3.552713678800501e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.1893813389795014e-05,
+  "parentQubits": 16,
+  "rounding": 3.1363800445660672e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 5.700053189010157e-18,
+  "cubic": 0.015487583572416821,
+  "bound": 1.0602154179750093e-18,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.030986469987882705,
+   0.0,
+   0.030986469987882705
+  ],
+  "sourceMatrixError": 6.394884621840902e-14,
+  "splitSpectrumError": 6.394884621840902e-14
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 1.5,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -1.7763568394002505e-13,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.9767391634673004e-05,
+  "parentQubits": 16,
+  "rounding": 2.7478028329802097e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": -3.91943452472447e-18,
+  "cubic": 0.026753794177929346,
+  "bound": 1.2590781297062818e-18,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.053527454669012944,
+   0.0,
+   0.053527454669012944
+  ],
+  "sourceMatrixError": 5.684341886080802e-14,
+  "splitSpectrumError": 7.105427357601002e-14
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 2.0,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 5.684341886080802e-14,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 1.2871938984915232e-05,
+  "parentQubits": 16,
+  "rounding": 3.6637359812630166e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": -0.26794919243112275,
+  "cubic": 0.03618107548101216,
+  "bound": 3.909834699376297e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.07237804457825395,
+   0.0,
+   0.07237804457825395
+  ],
+  "sourceMatrixError": 4.263256414560601e-14,
+  "splitSpectrumError": 5.623119747610872e-06
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 2.5,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 9.947598300641403e-14,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 6.899986863828644e-05,
+  "parentQubits": 16,
+  "rounding": 3.09475091630736e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 2.2046318255942565e-18,
+  "cubic": 0.09818961662148451,
+  "bound": 2.5997464124905283e-18,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.19644706731410097,
+   0.0,
+   0.19644706731410097
+  ],
+  "sourceMatrixError": 4.973799150320701e-14,
+  "splitSpectrumError": 8.526512829121202e-14
+ },
+ {
+  "n": 6,
+  "name": "H3N_singlet_C3v",
+  "scale": 3.0,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 5.684341886080802e-14,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.00040826112230263334,
+  "parentQubits": 16,
+  "rounding": 2.7755575615628914e-16,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 4.130280445506637e-18,
+  "cubic": 0.11043130928789929,
+  "bound": 5.488698477394865e-18,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.22103964668464487,
+   0.0,
+   0.22103964668464487
+  ],
+  "sourceMatrixError": 2.1316282072803006e-14,
+  "splitSpectrumError": 9.237055564881302e-14
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 0.5,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -4.263256414560601e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.3468286397255724e-07,
+  "parentQubits": 16,
+  "rounding": 6.314393452555578e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 6.872463256757251e-18,
+  "cubic": 0.0019799625374270283,
+  "bound": 8.728230319088518e-07,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0039604131882746765,
+   8.728230319086884e-07,
+   0.003960312724104085
+  ],
+  "sourceMatrixError": 7.105427357601002e-14,
+  "splitSpectrumError": 1.7910129201936797e-07
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 0.7,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.4210854715202004e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.475853252941306e-07,
+  "parentQubits": 16,
+  "rounding": 2.733924198139448e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 4.788162839603299e-18,
+  "cubic": 0.001145578856424297,
+  "bound": 1.0020126362842092e-06,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.002291818568948283,
+   1.0020126362841433e-06,
+   0.002291509277251463
+  ],
+  "sourceMatrixError": 5.684341886080802e-14,
+  "splitSpectrumError": 2.5576686368822266e-07
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 0.8,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 2.842170943040401e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.443087427333012e-07,
+  "parentQubits": 16,
+  "rounding": 5.537237335317968e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": -0.5773502691896257,
+  "cubic": 0.0003074858163829218,
+  "bound": 7.860440136758272e-07,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0006157758370881972,
+   1.0694987267772547e-06,
+   0.0006153210819692885
+  ],
+  "sourceMatrixError": 1.2789769243681803e-13,
+  "splitSpectrumError": 1.0675411488136888e-07
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 0.9,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -1.4210854715202004e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.3854753433406586e-07,
+  "parentQubits": 16,
+  "rounding": 7.355227538141662e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 6.54034661937299e-19,
+  "cubic": 0.002036096374856994,
+  "bound": 1.0577870353922232e-06,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.004072987698256595,
+   1.0577870353922071e-06,
+   0.004072565826682735
+  ],
+  "sourceMatrixError": 9.947598300641403e-14,
+  "splitSpectrumError": 3.015605756218065e-07
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 1.0,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -7.105427357601002e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.3209842109063175e-07,
+  "parentQubits": 16,
+  "rounding": 2.123301534595612e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": -0.5773502691896257,
+  "cubic": 0.0038453304661120857,
+  "bound": 7.846744625685166e-07,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.007691489096603758,
+   1.0991171547816881e-06,
+   0.007691017483781607
+  ],
+  "sourceMatrixError": 4.263256414560601e-14,
+  "splitSpectrumError": 9.881499352104584e-08
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 1.2,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -2.842170943040401e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.3591267961364792e-07,
+  "parentQubits": 16,
+  "rounding": 3.913536161803677e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.2679491924311227,
+  "cubic": 0.00724199444795648,
+  "bound": 5.918537753608796e-07,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0,
+   0.01448438407828256,
+   0.01448438407828256
+  ],
+  "sourceMatrixError": 1.2789769243681803e-13,
+  "splitSpectrumError": 6.605536384540756e-08
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 1.5,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 7.105427357601002e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.9117955218916904e-07,
+  "parentQubits": 16,
+  "rounding": 7.355227538141662e-16,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.2679491924311227,
+  "cubic": 0.01079535297676861,
+  "bound": 7.625018760164703e-07,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0,
+   0.02159134604269684,
+   0.02159134604269684
+  ],
+  "sourceMatrixError": 1.8474111129762605e-13,
+  "splitSpectrumError": 5.348823606254882e-08
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 2.0,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.4210854715202004e-14,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 1.8551990876858326e-07,
+  "parentQubits": 16,
+  "rounding": 3.58046925441613e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.2679491924311227,
+  "cubic": 0.009961795797363705,
+  "bound": 6.350094308045246e-07,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.01992371236529173,
+   0.0,
+   0.01992371236529173
+  ],
+  "sourceMatrixError": 1.4210854715202004e-13,
+  "splitSpectrumError": 1.1824464252185862e-07
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 2.5,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.2789769243681803e-13,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 7.016493981382155e-07,
+  "parentQubits": 16,
+  "rounding": 2.2065682614424986e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.2679491924311227,
+  "cubic": 0.05628985683068013,
+  "bound": 1.4435568647812444e-06,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.11258013121429855,
+   0.0,
+   0.11258013121429855
+  ],
+  "sourceMatrixError": 4.263256414560601e-14,
+  "splitSpectrumError": 4.4991232073243737e-07
+ },
+ {
+  "n": 6,
+  "name": "H3O+_singlet_C3v",
+  "scale": 3.0,
+  "group": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.4210854715202004e-14,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 1.785344171878478e-05,
+  "parentQubits": 16,
+  "rounding": 3.969047313034935e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": -0.26794919243112275,
+  "cubic": 0.057958807061013175,
+  "bound": 5.393754627313597e-05,
+  "accepted": false,
+  "rawAxisBounds": [
+   0.0,
+   0.11592715207105499,
+   0.11592715207105499
+  ],
+  "sourceMatrixError": 8.526512829121202e-14,
+  "splitSpectrumError": 1.36118586340217e-05
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 0.5,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -6.661338147750939e-16,
+  "active": [
+   0,
+   1,
+   2
+  ],
+  "chosen": [
+   0,
+   1
+  ],
+  "gap": 0.4478013895344324,
+  "parentQubits": 8,
+  "rounding": 9.020562075079397e-17,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 6.661338147750939e-16,
+  "splitSpectrumError": 6.661338147750939e-16
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 0.7,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 6.661338147750939e-16,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.27261096926442296,
+  "parentQubits": 8,
+  "rounding": 6.591949208711867e-17,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 6.661338147750939e-16,
+  "splitSpectrumError": 1.1102230246251565e-15
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 0.8,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -2.220446049250313e-15,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.21537975482738902,
+  "parentQubits": 8,
+  "rounding": 2.7755575615628914e-17,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 4.440892098500626e-16,
+  "splitSpectrumError": 4.440892098500626e-16
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 0.9,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 3.552713678800501e-15,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.17420496906483707,
+  "parentQubits": 8,
+  "rounding": 1.0408340855860843e-16,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 8.881784197001252e-16,
+  "splitSpectrumError": 1.1102230246251565e-15
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 1.0,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -2.220446049250313e-15,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.14252134847552944,
+  "parentQubits": 8,
+  "rounding": 9.020562075079397e-17,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 6.661338147750939e-16,
+  "splitSpectrumError": 1.7763568394002505e-15
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 1.2,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -2.220446049250313e-16,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.09614878270834404,
+  "parentQubits": 8,
+  "rounding": 6.938893903907228e-17,
+  "pair": [
+   0,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 4.440892098500626e-16,
+  "splitSpectrumError": 4.440892098500626e-16
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 1.5,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.5543122344752192e-15,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.055343241050676006,
+  "parentQubits": 8,
+  "rounding": 6.245004513516506e-17,
+  "pair": [
+   0,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 1.1102230246251565e-15,
+  "splitSpectrumError": 1.3322676295501878e-15
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 2.0,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 0.0,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.03130994641852447,
+  "parentQubits": 8,
+  "rounding": 9.020562075079397e-17,
+  "pair": [
+   0,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 6.661338147750939e-16,
+  "splitSpectrumError": 6.661338147750939e-16
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 2.5,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 1.1102230246251565e-15,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.02434658279632229,
+  "parentQubits": 8,
+  "rounding": 8.326672684688674e-17,
+  "pair": [
+   0,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 8.881784197001252e-16,
+  "splitSpectrumError": 4.440892098500626e-16
+ },
+ {
+  "n": 6,
+  "name": "H4_singlet_D4h",
+  "scale": 3.0,
+  "group": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -4.440892098500626e-16,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.0204137398123303,
+  "parentQubits": 8,
+  "rounding": 6.245004513516506e-17,
+  "pair": [
+   0,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 4.440892098500626e-16,
+  "splitSpectrumError": 6.661338147750939e-16
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 0.5,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 3.268496584496461e-13,
+  "active": [
+   6,
+   7,
+   8
+  ],
+  "chosen": [
+   7,
+   8
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 2.3869795029440866e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 7.105427357601002e-14,
+  "splitSpectrumError": 7.105427357601002e-14
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 0.7,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -6.394884621840902e-13,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 6.661338147750939e-16,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 1.2789769243681803e-13,
+  "splitSpectrumError": 1.8474111129762605e-13
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 0.8,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 2.1316282072803006e-13,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 5.412337245047638e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 4.263256414560601e-14,
+  "splitSpectrumError": 5.684341886080802e-14
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 0.9,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 2.5579538487363607e-13,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   4,
+   5
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 4.746203430272544e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 7.105427357601002e-14,
+  "splitSpectrumError": 7.105427357601002e-14
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 1.0,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": -3.126388037344441e-13,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   4,
+   5
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 4.274358644806853e-15,
+  "pair": [
+   0,
+   1
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 8.526512829121202e-14,
+  "splitSpectrumError": 1.5631940186722204e-13
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 1.2,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 2.842170943040401e-14,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 6.716849298982197e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 1.1368683772161603e-13,
+  "splitSpectrumError": 1.1368683772161603e-13
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 1.5,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 7.105427357601002e-14,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 5.134781488891349e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 8.526512829121202e-14,
+  "splitSpectrumError": 8.526512829121202e-14
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 2.0,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 5.684341886080801e-13,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 3.788636071533347e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 1.2789769243681803e-13,
+  "splitSpectrumError": 1.2789769243681803e-13
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 2.5,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 9.947598300641403e-14,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 6.147859998861804e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 1.2789769243681803e-13,
+  "splitSpectrumError": 1.2789769243681803e-13
+ },
+ {
+  "n": 6,
+  "name": "N2_singlet_Dooh",
+  "scale": 3.0,
+  "group": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "hfConverged": true,
+  "hfEnergyError": 2.2737367544323206e-13,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "parentQubits": 20,
+  "rounding": 4.038436252074007e-15,
+  "pair": [
+   1,
+   2
+  ],
+  "tanHalf": 0.0,
+  "cubic": 0.0,
+  "bound": 0.0,
+  "accepted": true,
+  "rawAxisBounds": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sourceMatrixError": 3.268496584496461e-13,
+  "splitSpectrumError": 3.268496584496461e-13
+ }
+]

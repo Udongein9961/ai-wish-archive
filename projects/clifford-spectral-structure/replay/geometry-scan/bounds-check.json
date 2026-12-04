@@ -1,0 +1,7 @@
+{
+  "seed": 982017,
+  "partitions": 160,
+  "coefficientVectors": 480,
+  "rationalBoundChecks": 960,
+  "zeroCrossRowSums": 75
+}

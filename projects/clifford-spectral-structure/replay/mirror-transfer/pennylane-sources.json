@@ -1,0 +1,44 @@
+[
+  {
+    "file": "PL-BH3_0.8.json.gz",
+    "sha256": "47b2a62a8d3e3000c07ff488808e2ec2be95b3441b91b48e8f54737b184d5217",
+    "url": "https://datasets.cloud.pennylane.ai/datasets/h5/qchem/BH3/STO-3G/0.8/BH3_STO-3G_0.8.h5",
+    "etag": "\"6328cad8965bd9471daa94c6c33e94b4-16\"",
+    "version": "EMml3yTvzS.wbTcxODQBLz.3x.WtS3iQ"
+  },
+  {
+    "file": "PL-BH3_1.13.json.gz",
+    "sha256": "83c9a264ffd0e00c3730187bde617db08eb1269cae390fb850fac2a0245d4b98",
+    "url": "https://datasets.cloud.pennylane.ai/datasets/h5/qchem/BH3/STO-3G/1.13/BH3_STO-3G_1.13.h5",
+    "etag": "\"0eed01c8466cf1c180f2ddcdb2c4df26-19\"",
+    "version": "Ou4j2uZswp7a4DCHspnCYkRFBSFGNdvE"
+  },
+  {
+    "file": "PL-BH3_1.7.json.gz",
+    "sha256": "d4057a78e9d93e133be8c3d3d2c014a2d99117b19214548b14f01e30896101c2",
+    "url": "https://datasets.cloud.pennylane.ai/datasets/h5/qchem/BH3/STO-3G/1.7/BH3_STO-3G_1.7.h5",
+    "etag": "\"f1776ec732743f3c6e4cc3b4ea034165-30\"",
+    "version": "XEKEVMf6z6pKNikr_Wi_imC5ftUizDg3"
+  },
+  {
+    "file": "PL-NH3_0.8.json.gz",
+    "sha256": "2c4282321bc05a90e8549f691d678ad8a3e111f75d96bdda55685826c7b4e4d5",
+    "url": "https://datasets.cloud.pennylane.ai/datasets/h5/qchem/NH3/STO-3G/0.8/NH3_STO-3G_0.8.h5",
+    "etag": "\"6d73d81aee62358c711b47a321b9bba5-16\"",
+    "version": "k.AkT.YzNlryZs9K1M_m_8dRnMLhJfNJ"
+  },
+  {
+    "file": "PL-NH3_1.13.json.gz",
+    "sha256": "3a5d38db226283637fb2548d70b4f091d1fc16d95e311e168e3c851604bf6f18",
+    "url": "https://datasets.cloud.pennylane.ai/datasets/h5/qchem/NH3/STO-3G/1.13/NH3_STO-3G_1.13.h5",
+    "etag": "\"e23d93d81ad1d6402cf6998d7d3b5fb5-21\"",
+    "version": "L3g1QSxcMwCrcsEgXhNG9DcxcDylbMYj"
+  },
+  {
+    "file": "PL-NH3_1.7.json.gz",
+    "sha256": "b2d2e20d98fc5dd0b52cfb76ca4d1da7adce7840c74cc698fec88e0aaca2a237",
+    "url": "https://datasets.cloud.pennylane.ai/datasets/h5/qchem/NH3/STO-3G/1.7/NH3_STO-3G_1.7.h5",
+    "etag": "\"0a311e7c7b18ace14fdab5ba9bef7784-40\"",
+    "version": "sd8FNCP45r9evTnU77TBvr9onWAi9yI_"
+  }
+]

@@ -1,0 +1,3743 @@
+{
+  "public": {
+    "molvqe21_beh2_equi_cc_pvtz_0": {
+      "sizes": [
+        57,
+        48,
+        49,
+        56,
+        7,
+        8
+      ],
+      "error": 1.5987211554602254e-14,
+      "source": 5.421275351389739e-13,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 5.157147577481774e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 4.3599863535051756e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.3678902908824312e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_beh2_equi_cc_pvtz_2": {
+      "sizes": [
+        49,
+        56,
+        7,
+        8
+      ],
+      "error": 1.0658141036401503e-14,
+      "source": 2.3788109700775453e-13,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 6.193828297218085e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.651782591205971e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_ch2o_equi_cc_pvtz_0": {
+      "sizes": [
+        95,
+        80,
+        93,
+        96,
+        19,
+        16,
+        1
+      ],
+      "error": 7.105427357601002e-14,
+      "source": 5.856957339028836e-12,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 1.730623265619192e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.3297540681505855e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 3.84046762665601e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_ch2o_equi_cc_pvtz_2": {
+      "sizes": [
+        93,
+        96,
+        19,
+        16,
+        1
+      ],
+      "error": 4.263256414560601e-14,
+      "source": 2.0788645348461353e-12,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 2.3789662603763525e-11,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 9.171958872644661e-12,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_co_equi_cc_pvtz_0": {
+      "sizes": [
+        95,
+        80,
+        93,
+        96,
+        19,
+        16,
+        1
+      ],
+      "error": 1.7479351299698465e-12,
+      "source": 6.18441511028977e-12,
+      "rows": [
+        {
+          "route": "covered",
+          "bound": 1.8856241979796296e-10,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 1.8856241979796296e-10,
+              "residual": 1.8856230111289648e-10,
+              "sigmaLower": 0.9999993705794297,
+              "rounding": 1.9128738344859352e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "covered",
+          "bound": 8.066239718617599e-10,
+          "calls": 4,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": -5e-05,
+              "bound": 3.189934287212275e-10,
+              "residual": 3.1898991078695163e-10,
+              "sigmaLower": 0.9999889717656917,
+              "rounding": 1.840223514057265e-13
+            },
+            {
+              "lo": -5e-05,
+              "hi": 0.0,
+              "bound": 2.617089549864005e-10,
+              "residual": 2.6170658734306504e-10,
+              "sigmaLower": 0.9999909531435993,
+              "rounding": 1.8400593545574918e-13
+            },
+            {
+              "lo": 0.0,
+              "hi": 0.0001,
+              "bound": 8.066239718617599e-10,
+              "residual": 8.066127151401407e-10,
+              "sigmaLower": 0.999986044647805,
+              "rounding": 1.8401161421768789e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "covered",
+          "bound": 2.0699218324222451e-10,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 2.0699218324222451e-10,
+              "residual": 2.0699182169060858e-10,
+              "sigmaLower": 0.9999982533078807,
+              "rounding": 1.8167881621425462e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_co_equi_cc_pvtz_2": {
+      "sizes": [
+        93,
+        96,
+        19,
+        16,
+        1
+      ],
+      "error": 1.4210854715202004e-13,
+      "source": 2.5893316652941975e-12,
+      "rows": [
+        {
+          "route": "covered",
+          "bound": 2.2221837287415563e-10,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 2.2221837287415563e-10,
+              "residual": 2.2221749316615414e-10,
+              "sigmaLower": 0.9999960412454231,
+              "rounding": 1.655655149689722e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "covered",
+          "bound": 1.8419370987249945e-13,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 1.8419370987249945e-13,
+              "residual": 1.8419370984590517e-13,
+              "sigmaLower": 0.9999999998556215,
+              "rounding": 1.5645945569319538e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_cyclobutadiene_ceo": {
+      "sizes": [
+        12,
+        8,
+        7,
+        8,
+        1
+      ],
+      "error": 2.842170943040401e-14,
+      "source": 8.971418505109724e-14,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 5.343121047108823e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 3.755615009558242e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_h4_near_equi_sto3g_0": {
+      "sizes": [
+        12,
+        8,
+        7,
+        8,
+        1
+      ],
+      "error": 1.1546319456101628e-14,
+      "source": 1.1740299889898522e-13,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 3.0312366052270694e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 2.0448324880708467e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_h5_near_equi_sto3g_1": {
+      "sizes": [
+        39,
+        36,
+        12,
+        12,
+        1
+      ],
+      "error": 1.9539925233402755e-14,
+      "source": 5.526309405361601e-13,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 1.1889416475335143e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 5.270507197931511e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_h6_near_equi_cc_pvtz_0": {
+      "sizes": [
+        92,
+        83,
+        90,
+        99,
+        18,
+        17,
+        1
+      ],
+      "error": 4.263256414560601e-14,
+      "source": 4.2955792501755325e-12,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 7.756849059795552e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 6.631545560922905e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 2.1897469033491066e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_h6_near_equi_cc_pvtz_2": {
+      "sizes": [
+        90,
+        99,
+        18,
+        17,
+        1
+      ],
+      "error": 3.2862601528904634e-14,
+      "source": 1.836616321246117e-12,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 5.995760863556311e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 2.5497782016725278e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_h6_near_equi_sto3g_0": {
+      "sizes": [
+        92,
+        83,
+        90,
+        99,
+        18,
+        17,
+        1
+      ],
+      "error": 4.440892098500626e-14,
+      "source": 4.394594878195711e-12,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 1.4271957011560002e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.2986616951836667e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 4.8959706884708464e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_hexatriene_equi_cc_pvtz_0": {
+      "sizes": [
+        175,
+        189,
+        18,
+        17,
+        1
+      ],
+      "error": 4.433786671143025e-12,
+      "source": 3.2367044422949934e-12,
+      "rows": [
+        {
+          "route": "rejected",
+          "bound": 3.153799525588793e-08,
+          "calls": 12,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": -9.980468750000001e-05,
+              "bound": 3.153799525588793e-08,
+              "residual": 3.153795677857265e-08,
+              "sigmaLower": 0.9999987799695301,
+              "rounding": 4.1071944273076013e-13
+            }
+          ],
+          "nearPairs": 1,
+          "pilot": [
+            [
+              -0.0001,
+              5.714642415003661e-08
+            ]
+          ],
+          "choice": "resonant"
+        },
+        {
+          "route": "rejected",
+          "bound": 9.97857524956347e-10,
+          "calls": 13,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": -8.750000000000001e-05,
+              "bound": 4.970668162826462e-10,
+              "residual": 4.969239035570808e-10,
+              "sigmaLower": 0.999712487897236,
+              "rounding": 9.245597926204704e-14
+            },
+            {
+              "lo": -8.750000000000001e-05,
+              "hi": -7.500000000000001e-05,
+              "bound": 6.470768581777667e-10,
+              "residual": 6.468378884738317e-10,
+              "sigmaLower": 0.9996306934780427,
+              "rounding": 9.247051506643879e-14
+            },
+            {
+              "lo": -7.500000000000001e-05,
+              "hi": -6.25e-05,
+              "bound": 8.961949345623288e-10,
+              "residual": 8.957589253329358e-10,
+              "sigmaLower": 0.9995134884023835,
+              "rounding": 9.252004930947015e-14
+            },
+            {
+              "lo": -6.25e-05,
+              "hi": -6.09375e-05,
+              "bound": 9.249047629381134e-10,
+              "residual": 9.248331870448556e-10,
+              "sigmaLower": 0.999922612688222,
+              "rounding": 9.257972603751703e-14
+            },
+            {
+              "lo": -6.09375e-05,
+              "hi": -6.015625e-05,
+              "bound": 9.60051674454381e-10,
+              "residual": 9.600100214288194e-10,
+              "sigmaLower": 0.999956613767085,
+              "rounding": 9.260724185130883e-14
+            },
+            {
+              "lo": -6.015625e-05,
+              "hi": -5.9765625000000004e-05,
+              "bound": 9.78727742634012e-10,
+              "residual": 9.78702625064925e-10,
+              "sigmaLower": 0.9999743365105642,
+              "rounding": 9.262131707717302e-14
+            },
+            {
+              "lo": -5.9765625000000004e-05,
+              "hi": -5.95703125e-05,
+              "bound": 9.882317113168568e-10,
+              "residual": 9.88215289947207e-10,
+              "sigmaLower": 0.999983383077614,
+              "rounding": 9.262843557042667e-14
+            },
+            {
+              "lo": -5.95703125e-05,
+              "hi": -5.9375e-05,
+              "bound": 9.97857524956347e-10,
+              "residual": 9.978408611856456e-10,
+              "sigmaLower": 0.9999833004509351,
+              "rounding": 9.263322331375748e-14
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "covered",
+          "bound": 1.0457014283078882e-10,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 1.0457014283078882e-10,
+              "residual": 1.0456996732071526e-10,
+              "sigmaLower": 0.9999983216043468,
+              "rounding": 7.784357638684566e-14
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_hexatriene_equi_cc_pvtz_2": {
+      "sizes": [
+        189,
+        18,
+        17,
+        1
+      ],
+      "error": 2.0264678823878057e-11,
+      "source": 1.4012563746528184e-12,
+      "rows": [
+        {
+          "route": "rejected",
+          "bound": 1.9236586141001433e-07,
+          "calls": 12,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": -9.980468750000001e-05,
+              "bound": 1.9236586141001433e-07,
+              "residual": 1.9166569645614778e-07,
+              "sigmaLower": 0.9963602431911059,
+              "rounding": 1.188845632281274e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "covered",
+          "bound": 3.635760157450258e-11,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 3.635760157450258e-11,
+              "residual": 3.6357591130957525e-11,
+              "sigmaLower": 0.9999997127548442,
+              "rounding": 7.760456590476469e-14
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_m_benzyne_equi_cc_pvtz_0": {
+      "sizes": [
+        95,
+        80,
+        189,
+        19,
+        16,
+        1
+      ],
+      "error": 6.430127541534603e-10,
+      "source": 3.1848558180389385e-12,
+      "rows": [
+        {
+          "route": "covered",
+          "bound": 9.3739501476823e-10,
+          "calls": 5,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": -5e-05,
+              "bound": 9.3739501476823e-10,
+              "residual": 9.37326865237117e-10,
+              "sigmaLower": 0.9999272990254526,
+              "rounding": 9.509086021718456e-14
+            },
+            {
+              "lo": -5e-05,
+              "hi": 0.0,
+              "bound": 9.315634123632694e-10,
+              "residual": 9.314974005873482e-10,
+              "sigmaLower": 0.9999291387198749,
+              "rounding": 9.506331470953493e-14
+            },
+            {
+              "lo": 0.0,
+              "hi": 5e-05,
+              "bound": 9.126317682171898e-10,
+              "residual": 9.125687134397871e-10,
+              "sigmaLower": 0.9999309088510882,
+              "rounding": 9.504061974153043e-14
+            },
+            {
+              "lo": 5e-05,
+              "hi": 0.0001,
+              "bound": 9.213691223789211e-10,
+              "residual": 9.213070339667099e-10,
+              "sigmaLower": 0.9999326128793554,
+              "rounding": 9.50227471934972e-14
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "rejected",
+          "bound": 2.1651401779754633e-09,
+          "calls": 12,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": -9.980468750000001e-05,
+              "bound": 2.1651401779754633e-09,
+              "residual": 2.1649560480553405e-09,
+              "sigmaLower": 0.9999149570443577,
+              "rounding": 1.049680237142431e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "covered",
+          "bound": 3.297047014494121e-10,
+          "calls": 3,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0,
+              "bound": 3.069390953076578e-10,
+              "residual": 3.069291994291563e-10,
+              "sigmaLower": 0.9999677594719873,
+              "rounding": 9.05816954506583e-14
+            },
+            {
+              "lo": 0.0,
+              "hi": 0.0001,
+              "bound": 3.297047014494121e-10,
+              "residual": 3.2969318181661697e-10,
+              "sigmaLower": 0.9999650607566611,
+              "rounding": 9.058854829550175e-14
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    },
+    "molvqe21_m_benzyne_equi_cc_pvtz_2": {
+      "sizes": [
+        93,
+        96,
+        19,
+        16,
+        1
+      ],
+      "error": 4.912692475045333e-10,
+      "source": 1.5021076681710388e-12,
+      "rows": [
+        {
+          "route": "covered",
+          "bound": 9.29264464466995e-10,
+          "calls": 3,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0,
+              "bound": 9.29264464466995e-10,
+              "residual": 9.291661797186965e-10,
+              "sigmaLower": 0.9998942338246501,
+              "rounding": 9.767106515763973e-14
+            },
+            {
+              "lo": 0.0,
+              "hi": 0.0001,
+              "bound": 9.039764583779553e-10,
+              "residual": 9.038908131367875e-10,
+              "sigmaLower": 0.9999052572217221,
+              "rounding": 9.763309097210798e-14
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "covered",
+          "bound": 2.7630221069799696e-10,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 2.7630221069799696e-10,
+              "residual": 2.763021930436183e-10,
+              "sigmaLower": 0.9999999361048265,
+              "rounding": 9.066684459366131e-14
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              0.0
+            ],
+            [
+              0.0001,
+              0.0
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "previousWitnessMatch": true
+    },
+    "molvqe21_magnesium_porphyrin_ceo": {
+      "sizes": [
+        12,
+        8,
+        7,
+        8,
+        1
+      ],
+      "error": 2.2737367544323206e-13,
+      "source": 4.9535547777540477e-14,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 7.657810646785887e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 5.655071717543765e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ]
+    }
+  },
+  "nitrogen": [
+    {
+      "r": 0.8,
+      "inputDigest": "915a7dbb7a794f67f2336c5f9c2fc81b6a37e00ab158d38bb528048114f09e30",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 5.941115715998051e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 5.305311510741356e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.8401525836432458e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 5.684341886080802e-14,
+      "upper": 3.8752592132881255e-12
+    },
+    {
+      "r": 1.0,
+      "inputDigest": "b401649a99f76c2f20ff6f2ba21bdad964947cc9e8dfda6296b8612fb3e09e97",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 3.9339993799589355e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 3.466608670121161e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.364242859368478e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 6.217248937900877e-14,
+      "upper": 3.301510679517577e-12
+    },
+    {
+      "r": 1.2,
+      "inputDigest": "52c081bd2e5f5591b38b67d4d941b82f1a3b844b42b7ad34fd9a6b9aec745830",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "covered",
+          "bound": 7.597613232649986e-10,
+          "calls": 17,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": -8.750000000000001e-05,
+              "bound": 7.594243875174717e-10,
+              "residual": 7.594152359451935e-10,
+              "sigmaLower": 0.9999879493305377,
+              "rounding": 2.9593400455389324e-13
+            },
+            {
+              "lo": -8.750000000000001e-05,
+              "hi": -7.500000000000001e-05,
+              "bound": 7.596223559691795e-10,
+              "residual": 7.596132218385339e-10,
+              "sigmaLower": 0.9999879754320405,
+              "rounding": 2.959272620357486e-13
+            },
+            {
+              "lo": -7.500000000000001e-05,
+              "hi": -6.25e-05,
+              "bound": 7.596983904217102e-10,
+              "residual": 7.596893347000045e-10,
+              "sigmaLower": 0.9999880798461374,
+              "rounding": 2.959205562056659e-13
+            },
+            {
+              "lo": -6.25e-05,
+              "hi": -5e-05,
+              "bound": 7.593846806634351e-10,
+              "residual": 7.593755416330456e-10,
+              "sigmaLower": 0.999987965216287,
+              "rounding": 2.959138374334633e-13
+            },
+            {
+              "lo": -5e-05,
+              "hi": -3.7500000000000003e-05,
+              "bound": 7.595600743054172e-10,
+              "residual": 7.595509479249367e-10,
+              "sigmaLower": 0.9999879846495537,
+              "rounding": 2.9590708639869927e-13
+            },
+            {
+              "lo": -3.7500000000000003e-05,
+              "hi": -2.5e-05,
+              "bound": 7.594402039527697e-10,
+              "residual": 7.594310897864185e-10,
+              "sigmaLower": 0.9999879988361149,
+              "rounding": 2.959002977747005e-13
+            },
+            {
+              "lo": -2.5e-05,
+              "hi": -1.25e-05,
+              "bound": 7.595485687259885e-10,
+              "residual": 7.595395684146607e-10,
+              "sigmaLower": 0.9999881504465998,
+              "rounding": 2.958935954007546e-13
+            },
+            {
+              "lo": -1.25e-05,
+              "hi": 0.0,
+              "bound": 7.595297229509034e-10,
+              "residual": 7.595205095009232e-10,
+              "sigmaLower": 0.9999878695333454,
+              "rounding": 2.958868246956466e-13
+            },
+            {
+              "lo": 0.0,
+              "hi": 1.25e-05,
+              "bound": 7.59624934414246e-10,
+              "residual": 7.596159453299438e-10,
+              "sigmaLower": 0.9999881664175407,
+              "rounding": 2.95886047274343e-13
+            },
+            {
+              "lo": 1.25e-05,
+              "hi": 2.5e-05,
+              "bound": 7.596038837096369e-10,
+              "residual": 7.595948464668052e-10,
+              "sigmaLower": 0.9999881026900693,
+              "rounding": 2.9589140737829745e-13
+            },
+            {
+              "lo": 2.5e-05,
+              "hi": 3.7500000000000003e-05,
+              "bound": 7.597613232649986e-10,
+              "residual": 7.597522355358258e-10,
+              "sigmaLower": 0.9999880387051936,
+              "rounding": 2.958966990443792e-13
+            },
+            {
+              "lo": 3.7500000000000003e-05,
+              "hi": 5e-05,
+              "bound": 7.597491495063073e-10,
+              "residual": 7.597401889759794e-10,
+              "sigmaLower": 0.9999882059356946,
+              "rounding": 2.9590201957687384e-13
+            },
+            {
+              "lo": 5e-05,
+              "hi": 6.25e-05,
+              "bound": 7.596106413744074e-10,
+              "residual": 7.596015402061534e-10,
+              "sigmaLower": 0.9999880186403988,
+              "rounding": 2.959073134548766e-13
+            },
+            {
+              "lo": 6.25e-05,
+              "hi": 7.500000000000001e-05,
+              "bound": 7.595386462681757e-10,
+              "residual": 7.595296501263982e-10,
+              "sigmaLower": 0.9999881557813826,
+              "rounding": 2.959125219762308e-13
+            },
+            {
+              "lo": 7.500000000000001e-05,
+              "hi": 8.750000000000001e-05,
+              "bound": 7.597197977645838e-10,
+              "residual": 7.597108307328893e-10,
+              "sigmaLower": 0.9999881969224467,
+              "rounding": 2.9591786833727706e-13
+            },
+            {
+              "lo": 8.750000000000001e-05,
+              "hi": 0.0001,
+              "bound": 7.59550096270111e-10,
+              "residual": 7.595410086619315e-10,
+              "sigmaLower": 0.9999880355381148,
+              "rounding": 2.959231762313386e-13
+            }
+          ],
+          "nearPairs": 30,
+          "pilot": [
+            [
+              -0.0001,
+              3.7146134903771707e-09
+            ]
+          ],
+          "choice": "resonant"
+        },
+        {
+          "route": "covered",
+          "bound": 9.619054560726797e-10,
+          "calls": 16,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": -8.750000000000001e-05,
+              "bound": 7.783051600867978e-10,
+              "residual": 7.782886020116223e-10,
+              "sigmaLower": 0.9999787254716762,
+              "rounding": 2.6926876739239716e-13
+            },
+            {
+              "lo": -8.750000000000001e-05,
+              "hi": -7.500000000000001e-05,
+              "bound": 8.885820338222139e-10,
+              "residual": 8.885207425293391e-10,
+              "sigmaLower": 0.9999310234840018,
+              "rounding": 2.69269862786425e-13
+            },
+            {
+              "lo": -7.500000000000001e-05,
+              "hi": -7.1875e-05,
+              "bound": 7.694411406438868e-10,
+              "residual": 7.694242737317425e-10,
+              "sigmaLower": 0.9999780790092307,
+              "rounding": 2.692700265709891e-13
+            },
+            {
+              "lo": -7.1875e-05,
+              "hi": -7.031250000000001e-05,
+              "bound": 9.262099416094576e-10,
+              "residual": 9.261241408556729e-10,
+              "sigmaLower": 0.9999073636009215,
+              "rounding": 2.692618291063433e-13
+            },
+            {
+              "lo": -7.031250000000001e-05,
+              "hi": -6.953125000000001e-05,
+              "bound": 9.619054560726797e-10,
+              "residual": 9.61827636908182e-10,
+              "sigmaLower": 0.9999190989467802,
+              "rounding": 2.692524674378994e-13
+            },
+            {
+              "lo": -6.953125000000001e-05,
+              "hi": -6.875e-05,
+              "bound": 9.281621725148231e-10,
+              "residual": 9.281069657206155e-10,
+              "sigmaLower": 0.9999405203144028,
+              "rounding": 2.6925871022277916e-13
+            },
+            {
+              "lo": -6.875e-05,
+              "hi": -6.25e-05,
+              "bound": 8.493937370871621e-10,
+              "residual": 8.493728920386269e-10,
+              "sigmaLower": 0.9999754589095469,
+              "rounding": 2.69262823352386e-13
+            },
+            {
+              "lo": -6.25e-05,
+              "hi": -5e-05,
+              "bound": 7.704571667533957e-10,
+              "residual": 7.704206578529425e-10,
+              "sigmaLower": 0.9999526139777447,
+              "rounding": 2.692536711537258e-13
+            },
+            {
+              "lo": -5e-05,
+              "hi": -2.5e-05,
+              "bound": 9.233775464948473e-10,
+              "residual": 9.233583136400764e-10,
+              "sigmaLower": 0.9999791711907653,
+              "rounding": 2.6924269894688186e-13
+            },
+            {
+              "lo": -2.5e-05,
+              "hi": 0.0,
+              "bound": 9.013862440196175e-10,
+              "residual": 9.01369682630865e-10,
+              "sigmaLower": 0.9999816267567214,
+              "rounding": 2.6922613022784563e-13
+            },
+            {
+              "lo": 0.0,
+              "hi": 2.5e-05,
+              "bound": 8.96969326255151e-10,
+              "residual": 8.969529730718121e-10,
+              "sigmaLower": 0.9999817684029353,
+              "rounding": 2.6922378122452396e-13
+            },
+            {
+              "lo": 2.5e-05,
+              "hi": 5e-05,
+              "bound": 8.943380925000643e-10,
+              "residual": 8.943219667474298e-10,
+              "sigmaLower": 0.9999819690643097,
+              "rounding": 2.692336321502466e-13
+            },
+            {
+              "lo": 5e-05,
+              "hi": 7.500000000000001e-05,
+              "bound": 9.350482311184116e-10,
+              "residual": 9.350315751031061e-10,
+              "sigmaLower": 0.999982186998758,
+              "rounding": 2.692439112277245e-13
+            },
+            {
+              "lo": 7.500000000000001e-05,
+              "hi": 8.750000000000001e-05,
+              "bound": 7.696327070248674e-10,
+              "residual": 7.696257403177477e-10,
+              "sigmaLower": 0.9999909480105855,
+              "rounding": 2.6924536956997084e-13
+            },
+            {
+              "lo": 8.750000000000001e-05,
+              "hi": 0.0001,
+              "bound": 8.09239747433784e-10,
+              "residual": 8.092322973007388e-10,
+              "sigmaLower": 0.9999907936639716,
+              "rounding": 2.692502141217028e-13
+            }
+          ],
+          "nearPairs": 39,
+          "pilot": [
+            [
+              -0.0001,
+              3.73510847488272e-09
+            ]
+          ],
+          "choice": "resonant"
+        },
+        {
+          "route": "covered",
+          "bound": 6.809075512162109e-10,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 6.809075512162109e-10,
+              "residual": 6.80906693647411e-10,
+              "sigmaLower": 0.9999987405503199,
+              "rounding": 1.896820847142787e-13
+            }
+          ],
+          "nearPairs": 8,
+          "pilot": [
+            [
+              -0.0001,
+              3.5336215089935197e-09
+            ]
+          ],
+          "choice": "resonant"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 7.084626219011625e-10,
+      "upper": 9.64489440927325e-10,
+      "previousWitnessMatch": false
+    },
+    {
+      "r": 1.4,
+      "inputDigest": "93c0a621f1bbacf029b0b94e28c3c9e4ed7dad95a081acd216865a97888f682a",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "covered",
+          "bound": 5.863756874089664e-10,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 5.863756874089664e-10,
+              "residual": 5.863736687764879e-10,
+              "sigmaLower": 0.9999965574417226,
+              "rounding": 1.666390224475651e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              3.266659650004754e-13
+            ],
+            [
+              0.0001,
+              3.268971756929544e-13
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "covered",
+          "bound": 4.736098166045242e-11,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 4.736098166045242e-11,
+              "residual": 4.736097711535615e-11,
+              "sigmaLower": 0.9999999040328993,
+              "rounding": 1.5919740571233685e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              3.2843000545539775e-13
+            ],
+            [
+              0.0001,
+              3.2866525957433214e-13
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "covered",
+          "bound": 1.0465329061040114e-12,
+          "calls": 2,
+          "leaves": [
+            {
+              "lo": -0.0001,
+              "hi": 0.0001,
+              "bound": 1.0465329061040114e-12,
+              "residual": 1.0465329040168909e-12,
+              "sigmaLower": 0.9999999980056845,
+              "rounding": 1.5226429589486376e-13
+            }
+          ],
+          "nearPairs": 0,
+          "pilot": [
+            [
+              -0.0001,
+              1.9489567588735226e-13
+            ],
+            [
+              0.0001,
+              1.954834612122626e-13
+            ]
+          ],
+          "choice": "second"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 9.592326932761353e-14,
+      "upper": 5.904954777003066e-10
+    },
+    {
+      "r": 1.6,
+      "inputDigest": "c253ab561c0651d6649fe9b7f6e24e94cf1f5a524688dc798159fc894bdf3c44",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 3.8954984180246184e-10,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 3.8601071616293666e-10,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.9856758739872225e-10,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 4.618527782440651e-14,
+      "upper": 3.947393802652287e-10
+    },
+    {
+      "r": 1.8,
+      "inputDigest": "9e4b8b0b128ea6ba4ba257e2575d95fe0c37dc5cf5b8540f7ad397067b35cbe2",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 3.434673538841185e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 3.422980655674233e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.8428051308876632e-13,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 4.796163466380676e-14,
+      "upper": 2.721985956872571e-12
+    },
+    {
+      "r": 2.0,
+      "inputDigest": "bbfbe8548f9717146bf8472e0aadde29aa11edea610601e7338107ea2006580d",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 2.383487623410017e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.9808021669045476e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 5.075759445391645e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 3.907985046680551e-14,
+      "upper": 1.964731507118186e-12
+    },
+    {
+      "r": 2.2,
+      "inputDigest": "430c8077863a0ca2600b292032a22348b4874c88983502e63d3e4e745af33e5a",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 4.292606772561045e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 4.030156244309468e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.6538540516857938e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 4.796163466380676e-14,
+      "upper": 2.9657532175408453e-12
+    },
+    {
+      "r": 2.4,
+      "inputDigest": "abf3015499d23d214b064a6109de1329656e330b9d6cc54c54c5c1eb37b7653f",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 5.0834650696428204e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 4.9101961344219286e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 2.3308982702136144e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 4.085620730620576e-14,
+      "upper": 3.0336094818871835e-12
+    },
+    {
+      "r": 2.5,
+      "inputDigest": "66a6a098bf4cd673a206f87dc0d67520e79d503db6f538f72906f22b6c4b48cf",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 2.154827092841954e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 2.2040120094315103e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.009519781459971e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 3.552713678800501e-14,
+      "upper": 2.8751957216966397e-12
+    },
+    {
+      "r": 2.8,
+      "inputDigest": "80bf8219aec6a447a9d6446661feec3a11dd064d0b3ab1d459f35d16dc1a5036",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 2.3955183724599812e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 2.3644866315619852e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.0793060785143413e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 3.019806626980426e-14,
+      "upper": 3.337053776322895e-12
+    },
+    {
+      "r": 3.0,
+      "inputDigest": "b8c8385ecce3576d2cb4b71b22ea93a107600ec9a842995c5269aea605401ae8",
+      "accepted": true,
+      "rows": [
+        {
+          "route": "direct",
+          "bound": 1.540504355823851e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 1.3418091592677527e-14,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 6.612139418542989e-15,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        },
+        {
+          "route": "direct",
+          "bound": 0.0,
+          "calls": 0,
+          "leaves": [],
+          "nearPairs": 0,
+          "pilot": [],
+          "choice": "direct"
+        }
+      ],
+      "error": 3.2862601528904634e-14,
+      "upper": 2.497475492733679e-12
+    }
+  ],
+  "fes": {
+    "fes_anorccmb_cas6e6o_r1p8260": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.6052074831934127e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.969974001368832e-09,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.969974001368832e-09,
+                "residual": 1.9699441739722963e-09,
+                "sigmaLower": 0.9999848589897592,
+                "rounding": 1.6017773638645825e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.6052074831934127e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.969974001368832e-09,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.969974001368832e-09,
+                "residual": 1.9699441739722963e-09,
+                "sigmaLower": 0.9999848589897592,
+                "rounding": 1.6017773638645825e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.6052074831934127e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 6.073498697495339e-09,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 6.073498697495339e-09,
+                "residual": 6.073495898365395e-09,
+                "sigmaLower": 0.9999995391239775,
+                "rounding": 1.6017552004858891e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r2p0000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.668961915708841e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 3.451078688966056e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 3.451078688966056e-05,
+                "residual": 3.4477687540015286e-05,
+                "sigmaLower": 0.9990408984370314,
+                "rounding": 1.7059875995288912e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.668961915708841e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 3.451078688966056e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 3.451078688966056e-05,
+                "residual": 3.4477687540015286e-05,
+                "sigmaLower": 0.9990408984370314,
+                "rounding": 1.7059875995288912e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.668961915708841e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 4.8132505918714344e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 4.8132505918714344e-05,
+                "residual": 4.813245785489844e-05,
+                "sigmaLower": 0.9999990014271058,
+                "rounding": 1.7042847161731725e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r2p2000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.623499957535695e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.2287098493522968e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.2287098493522968e-05,
+                "residual": 1.1094655597797625e-05,
+                "sigmaLower": 0.9029516287873912,
+                "rounding": 2.6521245393571716e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.623499957535695e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.2287098493522968e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.2287098493522968e-05,
+                "residual": 1.1094655597797625e-05,
+                "sigmaLower": 0.9029516287873912,
+                "rounding": 2.6521245393571716e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.623499957535695e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 3.52070679267234e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 3.52070679267234e-05,
+                "residual": 3.5099352388037747e-05,
+                "sigmaLower": 0.9969405137937155,
+                "rounding": 2.8007650250673283e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r2p4000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.6093956652055806e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 4.2226045120926824e-07,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 4.2226045120926824e-07,
+                "residual": 4.2202759783524044e-07,
+                "sigmaLower": 0.9994485550958905,
+                "rounding": 1.67271747456475e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.6093956652055806e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 4.2226045120926824e-07,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 4.2226045120926824e-07,
+                "residual": 4.2202759783524044e-07,
+                "sigmaLower": 0.9994485550958905,
+                "rounding": 1.67271747456475e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.6093956652055806e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 2.3367834100424812e-06,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 2.3367834100424812e-06,
+                "residual": 2.3367778984547448e-06,
+                "sigmaLower": 0.9999976413784417,
+                "rounding": 1.6735744656884348e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r2p6000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.612909410858889e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 4.052715674261825e-09,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 4.052715674261825e-09,
+                "residual": 4.052712992191433e-09,
+                "sigmaLower": 0.9999993382041591,
+                "rounding": 1.589248175882757e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.612909410858889e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 4.052715674261825e-09,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 4.052715674261825e-09,
+                "residual": 4.052712992191433e-09,
+                "sigmaLower": 0.9999993382041591,
+                "rounding": 1.589248175882757e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.612909410858889e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 9.743055090474242e-09,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 9.743055090474242e-09,
+                "residual": 9.743054215798566e-09,
+                "sigmaLower": 0.9999999102257319,
+                "rounding": 1.589248583000967e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r2p8000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.6090306215296646e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.5840241928746835e-09,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.5840241928746835e-09,
+                "residual": 1.583989825101101e-09,
+                "sigmaLower": 0.9999783035046236,
+                "rounding": 1.5970936137138614e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.6090306215296646e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.5840241928746835e-09,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.5840241928746835e-09,
+                "residual": 1.583989825101101e-09,
+                "sigmaLower": 0.9999783035046236,
+                "rounding": 1.5970936137138614e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.6090306215296646e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.9050563444687456e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.9050563444687456e-08,
+                "residual": 1.905026120304188e-08,
+                "sigmaLower": 0.9999841347660721,
+                "rounding": 1.5970486964510997e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r3p0000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.5988623452445157e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 2.5707575904740737e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 2.5707575904740737e-08,
+                "residual": 2.570504653193057e-08,
+                "sigmaLower": 0.9999016098281904,
+                "rounding": 1.6143071512161635e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.5988623452445157e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 2.5707575904740737e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 2.5707575904740737e-08,
+                "residual": 2.570504653193057e-08,
+                "sigmaLower": 0.9999016098281904,
+                "rounding": 1.6143071512161635e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.5988623452445157e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.0695413941654446e-07,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.0695413941654446e-07,
+                "residual": 1.0695403841229188e-07,
+                "sigmaLower": 0.999999055630266,
+                "rounding": 1.614433791906826e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r3p2000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.5800368800305316e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 2.69224346228169e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 2.69224346228169e-08,
+                "residual": 2.692225713247848e-08,
+                "sigmaLower": 0.9999934073444393,
+                "rounding": 1.5106799225949734e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.5800368800305316e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 2.69224346228169e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 2.69224346228169e-08,
+                "residual": 2.692225713247848e-08,
+                "sigmaLower": 0.9999934073444393,
+                "rounding": 1.5106799225949734e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.5800368800305316e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.2195740207113442e-07,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.2195740207113442e-07,
+                "residual": 1.2195726673293374e-07,
+                "sigmaLower": 0.9999988902830172,
+                "rounding": 1.51068518046674e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r3p6000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.499642366796548e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 9.226852376039174e-06,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 9.226852376039174e-06,
+                "residual": 9.225500916181771e-06,
+                "sigmaLower": 0.9998535296976376,
+                "rounding": 1.5282648988836081e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.499642366796548e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 9.226852376039174e-06,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 9.226852376039174e-06,
+                "residual": 9.225500916181771e-06,
+                "sigmaLower": 0.9998535296976376,
+                "rounding": 1.5282648988836081e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.499642366796548e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.9188217620699364e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.9188217620699364e-05,
+                "residual": 1.9188217135120065e-05,
+                "sigmaLower": 0.9999999746938855,
+                "rounding": 1.527719211643606e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r3p7000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.469247078656134e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 2.8746536728901476e-06,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 2.8746536728901476e-06,
+                "residual": 2.873992330279481e-06,
+                "sigmaLower": 0.9997699400742102,
+                "rounding": 1.5153083473309483e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.469247078656134e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 2.8746536728901476e-06,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 2.8746536728901476e-06,
+                "residual": 2.873992330279481e-06,
+                "sigmaLower": 0.9997699400742102,
+                "rounding": 1.5153083473309483e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.469247078656134e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 4.637819121961647e-06,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 4.637819121961647e-06,
+                "residual": 4.637819023342302e-06,
+                "sigmaLower": 0.9999999787358398,
+                "rounding": 1.515598685194539e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r4p0000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.428509931997158e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 4.8436205138871535e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 4.8436205138871535e-08,
+                "residual": 4.843614984185422e-08,
+                "sigmaLower": 0.9999988583536431,
+                "rounding": 1.4643897774191182e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.428509931997158e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 4.8436205138871535e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 4.8436205138871535e-08,
+                "residual": 4.843614984185422e-08,
+                "sigmaLower": 0.9999988583536431,
+                "rounding": 1.4643897774191182e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.428509931997158e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 5.9437651338684414e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 5.9437651338684414e-08,
+                "residual": 5.943765114462879e-08,
+                "sigmaLower": 0.9999999967351433,
+                "rounding": 1.4643858710051344e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r4p2000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.378569008763177e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 8.454342738016979e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 8.454342738016979e-08,
+                "residual": 8.454341880749492e-08,
+                "sigmaLower": 0.9999998986003427,
+                "rounding": 1.4422859184137096e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.378569008763177e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 8.454342738016979e-08,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 8.454342738016979e-08,
+                "residual": 8.454341880749492e-08,
+                "sigmaLower": 0.9999998986003427,
+                "rounding": 1.4422859184137096e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.378569008763177e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 1.4255633014416639e-07,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 1.4255633014416639e-07,
+                "residual": 1.4255633007374327e-07,
+                "sigmaLower": 0.9999999995060016,
+                "rounding": 1.4422790478628604e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r4p5000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.4113442908980873e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": "unbounded",
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": "unbounded",
+                "residual": 0.052634553350216856,
+                "sigmaLower": -0.00028281069886956724,
+                "rounding": 1.3432874182652965e-12
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.4113442908980873e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": "unbounded",
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": "unbounded",
+                "residual": 0.052634553350216856,
+                "sigmaLower": -0.00028281069886956724,
+                "rounding": 1.3432874182652965e-12
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.4113442908980873e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": "unbounded",
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": "unbounded",
+                "residual": 0.042100776739510466,
+                "sigmaLower": -8.233052959358794e-06,
+                "rounding": 1.3164573596831072e-12
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    },
+    "fes_anorccmb_cas6e6o_r4p8000": {
+      "selected": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.399832262101859e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 3.132128139197722e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 3.132128139197722e-05,
+                "residual": 3.129577132880476e-05,
+                "sigmaLower": 0.9991855357750822,
+                "rounding": 1.5616098888784595e-13
+              }
+            ],
+            "nearPairs": 0,
+            "pilot": [
+              [
+                -0.0001,
+                0.0
+              ],
+              [
+                0.0001,
+                0.0
+              ]
+            ],
+            "choice": "second"
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0,
+            "pilot": [],
+            "choice": "direct"
+          }
+        ]
+      },
+      "second": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.399832262101859e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 3.132128139197722e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 3.132128139197722e-05,
+                "residual": 3.129577132880476e-05,
+                "sigmaLower": 0.9991855357750822,
+                "rounding": 1.5616098888784595e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      },
+      "resonant": {
+        "sizes": [
+          35,
+          1
+        ],
+        "error": 2.2737367544323206e-13,
+        "source": 2.399832262101859e-13,
+        "rows": [
+          {
+            "route": "rejected",
+            "bound": 7.886999435679704e-05,
+            "calls": 12,
+            "leaves": [
+              {
+                "lo": -0.0001,
+                "hi": -9.980468750000001e-05,
+                "bound": 7.886999435679704e-05,
+                "residual": 7.886990939273006e-05,
+                "sigmaLower": 0.9999989227326896,
+                "rounding": 1.55815414865783e-13
+              }
+            ],
+            "nearPairs": 0
+          },
+          {
+            "route": "direct",
+            "bound": 0.0,
+            "calls": 0,
+            "leaves": [],
+            "nearPairs": 0
+          }
+        ]
+      }
+    }
+  },
+  "controls": {
+    "ramp": {
+      "left": {
+        "route": "rejected",
+        "bound": 1.0031036223476339e-09,
+        "calls": 12,
+        "leaves": [
+          {
+            "lo": -0.0001,
+            "hi": -5e-05,
+            "bound": 9.992044742298717e-10,
+            "residual": 9.992004797768414e-10,
+            "sigmaLower": 0.9999960023667529,
+            "rounding": 7.318617766361014e-22
+          },
+          {
+            "lo": -5e-05,
+            "hi": -4.9804687500000004e-05,
+            "bound": 1.0031036223476339e-09,
+            "residual": 1.0031036066512175e-09,
+            "sigmaLower": 0.9999999843521521,
+            "rounding": 7.247868052532068e-22
+          }
+        ],
+        "nearPairs": 0,
+        "pilot": [
+          [
+            -0.0001,
+            0.0
+          ]
+        ],
+        "choice": "second"
+      },
+      "both": {
+        "route": "covered",
+        "bound": 1.6944028521230086e-10,
+        "calls": 2,
+        "leaves": [
+          {
+            "lo": -0.0001,
+            "hi": 0.0001,
+            "bound": 1.6944028521230086e-10,
+            "residual": 1.659920997984519e-10,
+            "sigmaLower": 0.9796495537674057,
+            "rounding": 7.753655327323865e-22
+          }
+        ],
+        "nearPairs": 1,
+        "pilot": [
+          [
+            -0.0001,
+            0.0
+          ],
+          [
+            0.0001,
+            3.998400639744103e-09
+          ]
+        ],
+        "choice": "resonant"
+      }
+    },
+    "crossing": {
+      "row": {
+        "route": "rejected",
+        "bound": 1.0342157217331346e-09,
+        "calls": 16,
+        "leaves": [
+          {
+            "lo": -0.0001,
+            "hi": -5e-05,
+            "bound": 4.563489340380006e-10,
+            "residual": 4.563468515294577e-10,
+            "sigmaLower": 0.9999954365872559,
+            "rounding": 9.104125488741952e-19
+          },
+          {
+            "lo": -5e-05,
+            "hi": -2.5e-05,
+            "bound": 4.1823986404587117e-10,
+            "residual": 4.182363652190791e-10,
+            "sigmaLower": 0.999991634401473,
+            "rounding": 4.663227624144638e-19
+          },
+          {
+            "lo": -2.5e-05,
+            "hi": -1.25e-05,
+            "bound": 3.5450447117342066e-10,
+            "residual": 3.544994352876084e-10,
+            "sigmaLower": 0.999985794577444,
+            "rounding": 2.442771567064755e-19
+          },
+          {
+            "lo": -1.25e-05,
+            "hi": -6.25e-06,
+            "bound": 2.5912240355395014e-10,
+            "residual": 2.5911692989483666e-10,
+            "sigmaLower": 0.9999788761641699,
+            "rounding": 1.3325328553983805e-19
+          },
+          {
+            "lo": -6.25e-06,
+            "hi": 0.0,
+            "bound": 8.750655481171112e-10,
+            "residual": 8.749932921302382e-10,
+            "sigmaLower": 0.9999174279149426,
+            "rounding": 8.885535076458375e-20
+          },
+          {
+            "lo": 0.0,
+            "hi": 7.8125e-07,
+            "bound": 5.671473423983019e-10,
+            "residual": 5.671375210447158e-10,
+            "sigmaLower": 0.9999826828888192,
+            "rounding": 3.0554125086089706e-20
+          },
+          {
+            "lo": 7.8125e-07,
+            "hi": 1.1718750000000001e-06,
+            "bound": 7.712419869317201e-10,
+            "residual": 7.712385725917077e-10,
+            "sigmaLower": 0.9999955729329216,
+            "rounding": 3.19435000294201e-20
+          },
+          {
+            "lo": 1.1718750000000001e-06,
+            "hi": 1.3671875000000002e-06,
+            "bound": 8.95581990377581e-10,
+            "residual": 8.955817592075496e-10,
+            "sigmaLower": 0.9999997418773148,
+            "rounding": 3.2638044115563625e-20
+          },
+          {
+            "lo": 1.3671875000000002e-06,
+            "hi": 1.5625e-06,
+            "bound": 1.0342157217331346e-09,
+            "residual": 1.0342130366527462e-09,
+            "sigmaLower": 0.9999974037521108,
+            "rounding": 3.4026776283902756e-20
+          }
+        ],
+        "nearPairs": 0,
+        "pilot": [
+          [
+            -0.0001,
+            0.0
+          ],
+          [
+            0.0001,
+            0.0
+          ]
+        ],
+        "choice": "second"
+      },
+      "gridMax": 6.399999341354437e-13,
+      "atRoot": 2e-09,
+      "t": 3.125e-06
+    }
+  }
+}

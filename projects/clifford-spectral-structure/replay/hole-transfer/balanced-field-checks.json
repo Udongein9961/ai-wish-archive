@@ -1,0 +1,500 @@
+{
+  "ReCirq_H8_bond_distance_0.5@shift": {
+    "rootCandidates": 0,
+    "reducedStrength": {
+      "4": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "16": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "64": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      }
+    }
+  },
+  "ReCirq_H8_bond_distance_0.9@shift": {
+    "rootCandidates": 0,
+    "reducedStrength": {
+      "4": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "16": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "64": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      }
+    }
+  },
+  "ReCirq_H8_bond_distance_1.3@shift": {
+    "rootCandidates": 0,
+    "reducedStrength": {
+      "4": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "16": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "64": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      }
+    }
+  },
+  "ReCirq_H8_bond_distance_1.7@shift": {
+    "rootCandidates": 3,
+    "reducedStrength": {
+      "4": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "16": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "64": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      }
+    }
+  },
+  "ReCirq_H8_bond_distance_2.1@shift": {
+    "rootCandidates": 16,
+    "reducedStrength": {
+      "4": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "16": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "64": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      }
+    }
+  },
+  "ReCirq_H8_bond_distance_2.5@shift": {
+    "rootCandidates": 23,
+    "reducedStrength": {
+      "4": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "16": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      },
+      "64": {
+        "intervals": 0,
+        "visits": [
+          [
+            -0.001,
+            0.001,
+            false
+          ],
+          [
+            -0.001,
+            0.0,
+            false
+          ],
+          [
+            -0.001,
+            -0.0005,
+            false
+          ],
+          [
+            -0.001,
+            -0.00075,
+            false
+          ]
+        ],
+        "proofs": []
+      }
+    }
+  }
+}

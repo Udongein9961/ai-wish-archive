@@ -1,0 +1,478 @@
+{
+  "Be1_STO-3G_singlet": {
+    "n": 10,
+    "q": 5,
+    "generators": [
+      15,
+      48,
+      192,
+      341,
+      597
+    ],
+    "sectorCount": 32,
+    "diagonalMatches": 1,
+    "witness": {
+      "sector": 0,
+      "sites": [
+        0,
+        1,
+        4,
+        6,
+        8
+      ],
+      "shift": 0,
+      "phase": 0,
+      "origin": 0,
+      "columns": [
+        5,
+        10,
+        60,
+        204,
+        780
+      ],
+      "residual": 1.7855508738229275e-14,
+      "dyadic": [
+        10293,
+        576460752303423488
+      ]
+    },
+    "bestDiagonal": 1.4210854715202004e-14,
+    "seconds": 0.004084599997440819,
+    "diagonalLower": 1.3961054534661343e-14,
+    "diagonalLowerDyadic": [
+      503,
+      36028797018963968
+    ]
+  },
+  "H1-F1_STO-3G_singlet": {
+    "n": 12,
+    "q": 8,
+    "generators": [
+      192,
+      768,
+      1365,
+      2410
+    ],
+    "sectorCount": 16,
+    "diagonalMatches": 0,
+    "bestDiagonal": 2.0870354333624164e-08,
+    "reason": "no coefficient witness",
+    "approximate": {
+      "sector": 12,
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "shift": 0,
+      "phase": 63,
+      "origin": 3072,
+      "columns": [
+        1025,
+        2050,
+        1028,
+        2056,
+        1040,
+        2080,
+        3264,
+        3840
+      ],
+      "residual": 6.787501082684095e-08,
+      "dyadic": [
+        1252072953723,
+        18446744073709551616
+      ]
+    },
+    "seconds": 0.01555499999813037,
+    "diagonalLower": 2.08703468951299e-08,
+    "diagonalLowerDyadic": [
+      187983373,
+      9007199254740992
+    ]
+  },
+  "H1-He1_3-21G_singlet_1+": {
+    "n": 8,
+    "q": 6,
+    "generators": [
+      85,
+      170
+    ],
+    "sectorCount": 4,
+    "diagonalMatches": 0,
+    "bestDiagonal": 7.45086514708504e-09,
+    "reason": "no coefficient witness",
+    "approximate": {
+      "sector": 3,
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "shift": 0,
+      "phase": 63,
+      "origin": 192,
+      "columns": [
+        65,
+        130,
+        68,
+        136,
+        80,
+        160
+      ],
+      "residual": 6.003203469875582e-08,
+      "dyadic": [
+        138424447539,
+        2305843009213693952
+      ]
+    },
+    "seconds": 0.005588099997112295,
+    "diagonalLower": 7.450864869529283e-09,
+    "diagonalLowerDyadic": [
+      134222849,
+      18014398509481984
+    ]
+  },
+  "H1-He1_STO-3G_singlet": {
+    "n": 4,
+    "q": 2,
+    "generators": [
+      5,
+      10
+    ],
+    "sectorCount": 4,
+    "diagonalMatches": 0,
+    "bestDiagonal": 4.475599890696458e-09,
+    "reason": "no coefficient witness",
+    "approximate": {
+      "sector": 3,
+      "sites": [
+        0,
+        1
+      ],
+      "shift": 0,
+      "phase": 3,
+      "origin": 12,
+      "columns": [
+        5,
+        10
+      ],
+      "residual": 1.3315214555942312e-08,
+      "dyadic": [
+        959462325,
+        72057594037927936
+      ]
+    },
+    "seconds": 0.00046689999726368114,
+    "diagonalLower": 4.475599585385126e-09,
+    "diagonalLowerDyadic": [
+      161250469,
+      36028797018963968
+    ]
+  },
+  "H1-Li1_STO-3G_singlet": {
+    "n": 12,
+    "q": 8,
+    "generators": [
+      192,
+      768,
+      1365,
+      2410
+    ],
+    "sectorCount": 16,
+    "diagonalMatches": 0,
+    "bestDiagonal": 1.2850216890569754e-08,
+    "reason": "no coefficient witness",
+    "approximate": {
+      "sector": 0,
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "shift": 0,
+      "phase": 0,
+      "origin": 0,
+      "columns": [
+        1025,
+        2050,
+        1028,
+        2056,
+        1040,
+        2080,
+        3264,
+        3840
+      ],
+      "residual": 1.550329694005126e-07,
+      "dyadic": [
+        5719707019037,
+        36893488147419103232
+      ]
+    },
+    "seconds": 0.015047900000354275,
+    "diagonalLower": 1.2850217334658964e-08,
+    "diagonalLowerDyadic": [
+      28936117,
+      2251799813685248
+    ]
+  },
+  "H1-O1_STO-3G_singlet": {
+    "n": 12,
+    "q": 8,
+    "generators": [
+      192,
+      768,
+      1365,
+      2410
+    ],
+    "sectorCount": 16,
+    "diagonalMatches": 0,
+    "bestDiagonal": 1.0212757928229621e-07,
+    "reason": "no coefficient witness",
+    "approximate": {
+      "sector": 0,
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "shift": 0,
+      "phase": 0,
+      "origin": 0,
+      "columns": [
+        1025,
+        2050,
+        1028,
+        2056,
+        1040,
+        2080,
+        3264,
+        3840
+      ],
+      "residual": 3.9251264365825246e-07,
+      "dyadic": [
+        115849284532143,
+        295147905179352825856
+      ]
+    },
+    "seconds": 0.014945700000680517,
+    "diagonalLower": 1.0212758108640863e-07,
+    "diagonalLowerDyadic": [
+      3679533889,
+      36028797018963968
+    ]
+  },
+  "H2_3-21G_singlet": {
+    "n": 8,
+    "q": 5,
+    "generators": [
+      51,
+      85,
+      153
+    ],
+    "sectorCount": 8,
+    "diagonalMatches": 0,
+    "bestDiagonal": 7.069504093237811e-09,
+    "reason": "no coefficient witness",
+    "approximate": {
+      "sector": 6,
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "shift": 0,
+      "phase": 3,
+      "origin": 48,
+      "columns": [
+        17,
+        34,
+        68,
+        120,
+        240
+      ],
+      "residual": 1.5598707350100716e-08,
+      "dyadic": [
+        4496021287,
+        288230376151711744
+      ]
+    },
+    "seconds": 0.003086199998506345,
+    "diagonalLower": 7.069503787926479e-09,
+    "diagonalLowerDyadic": [
+      254705717,
+      36028797018963968
+    ]
+  },
+  "H2_6-31G_singlet": {
+    "n": 8,
+    "q": 5,
+    "generators": [
+      51,
+      85,
+      153
+    ],
+    "sectorCount": 8,
+    "diagonalMatches": 0,
+    "bestDiagonal": 7.623659037392372e-09,
+    "reason": "no coefficient witness",
+    "approximate": {
+      "sector": 6,
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "shift": 0,
+      "phase": 3,
+      "origin": 48,
+      "columns": [
+        17,
+        34,
+        68,
+        120,
+        240
+      ],
+      "residual": 1.572369484224498e-08,
+      "dyadic": [
+        36256371831,
+        2305843009213693952
+      ]
+    },
+    "seconds": 0.003115700001217192,
+    "diagonalLower": 7.623659689648399e-09,
+    "diagonalLowerDyadic": [
+      549342575,
+      72057594037927936
+    ]
+  },
+  "H3_STO-3G_singlet_1+": {
+    "n": 6,
+    "q": 3,
+    "generators": [
+      21,
+      42
+    ],
+    "sectorCount": 4,
+    "diagonalMatches": 0,
+    "reason": "width",
+    "nearSector": {
+      "witness": {
+        "sector": 6,
+        "sites": [
+          0,
+          1,
+          4
+        ],
+        "shift": 0,
+        "phase": 3,
+        "origin": 12,
+        "columns": [
+          5,
+          10,
+          60
+        ],
+        "residual": 7.981357270404887e-09,
+        "dyadic": [
+          9201878433,
+          1152921504606846976
+        ]
+      },
+      "generators": [
+        15,
+        21,
+        37
+      ],
+      "removedParentL1": 9.84338375132482e-10,
+      "diagonalLower": 6.453599571409896e-09
+    },
+    "approximate": {
+      "sector": 6,
+      "sites": [
+        0,
+        1,
+        4
+      ],
+      "shift": 0,
+      "phase": 3,
+      "origin": 12,
+      "columns": [
+        5,
+        10,
+        60
+      ],
+      "residual": 7.981357270404887e-09,
+      "dyadic": [
+        9201878433,
+        1152921504606846976
+      ]
+    },
+    "seconds": 0.002804600000672508
+  },
+  "Ne1_STO-3G_singlet": {
+    "n": 10,
+    "q": 5,
+    "generators": [
+      15,
+      48,
+      192,
+      341,
+      597
+    ],
+    "sectorCount": 32,
+    "diagonalMatches": 1,
+    "witness": {
+      "sector": 24,
+      "sites": [
+        0,
+        1,
+        4,
+        6,
+        8
+      ],
+      "shift": 0,
+      "phase": 3,
+      "origin": 12,
+      "columns": [
+        5,
+        10,
+        60,
+        204,
+        780
+      ],
+      "residual": 1.6528098334411823e-13,
+      "dyadic": [
+        47639,
+        288230376151711744
+      ]
+    },
+    "bestDiagonal": 1.4210854715202004e-13,
+    "seconds": 0.003903000000718748,
+    "diagonalLower": 1.2589929099249275e-13,
+    "diagonalLowerDyadic": [
+      567,
+      4503599627370496
+    ]
+  }
+}

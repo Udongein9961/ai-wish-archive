@@ -1,0 +1,7446 @@
+[
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 0.5,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.25422684931209e-05,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.024136563241239826,
+   "oldBound": 6.391802901289311e-19,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.22762258858476203,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.024136563241239837,
+   "oldBound": 3.326282312472468e-15,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.3293018024789394,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    3.920628180173146e-15,
+    0.4144824367978443,
+    0.9100573111546992
+   ],
+   "method": "eigen0",
+   "checks": 6,
+   "score": 5.3198690244671276e-11,
+   "transportedAxes": [
+    3.704719973693811e-15
+   ],
+   "lower": 1.8273202816619644e-11,
+   "upper": 5.319856170269205e-11,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 3.177200844060632e-14,
+   "encodingRowError": 2.4987035589685126e-14
+  },
+  "mixed": {
+   "cubic": 0.04729725473595157,
+   "oldBound": 0.055107458435660624,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.2891471204637046,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.7056397358573503,
+    -0.2457928924943686,
+    -0.6645738613415522
+   ],
+   "method": "eigen0",
+   "checks": 6,
+   "score": 2.4827159425533374e-11,
+   "transportedAxes": [
+    3.608940618569152e-15
+   ],
+   "lower": 4.6729473153812396e-12,
+   "upper": 2.4826307462626956e-11,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 6.060955773726229e-14,
+   "encodingRowError": 3.539009363340284e-14
+  }
+ },
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 0.7,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 4.192373708633568e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.03791713492696603,
+   "oldBound": 0.0005772138755635952,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.35899782924869433,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.394884621840902e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.03791713492696605,
+   "oldBound": 0.0005772138755636066,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5192776611918851,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    -0.4144824365455086,
+    -0.910057311269625,
+    -3.169132982165366e-14
+   ],
+   "method": "plane0",
+   "checks": 13,
+   "score": 3.265790415873937e-14,
+   "transportedAxes": [
+    4.619898523480073e-15
+   ],
+   "lower": 5.98107206367787e-15,
+   "upper": 3.008062115972091e-14,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 2.123211933805525e-14,
+   "encodingRowError": 1.4201987550793672e-14
+  },
+  "mixed": {
+   "cubic": 0.04581248229307053,
+   "oldBound": 0.062381621508509046,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.4461748766647329,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296733990886,
+    -0.9076385126546644,
+    -0.0977471413473319
+   ],
+   "method": "eigen0",
+   "checks": 6,
+   "score": 4.205311446292548e-11,
+   "transportedAxes": [
+    9.174891976168415e-16
+   ],
+   "lower": 1.1006158040462948e-11,
+   "upper": 4.205239783136134e-11,
+   "accepted": true,
+   "signedError": 3.552713678800501e-14,
+   "discardedEncodingMass": 4.422823869296155e-14,
+   "encodingRowError": 1.519617764955683e-14
+  }
+ },
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 0.8,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.8672493595772721e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.039647184368894695,
+   "oldBound": 3.1663230258603282e-18,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.3738747912704782,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 2.842170943040401e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.03964718436889471,
+   "oldBound": 1.6067928344303644e-15,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.5408757066090957,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    -7.72403013650382e-19,
+    0.41448243654550854,
+    0.9100573112696247
+   ],
+   "method": "plane0",
+   "checks": 10,
+   "score": 3.353220479063168e-15,
+   "transportedAxes": [
+    2.2297370883615086e-15
+   ],
+   "lower": 1.1719959053255813e-15,
+   "upper": 2.2565154877487904e-15,
+   "accepted": true,
+   "signedError": 3.552713678800501e-14,
+   "discardedEncodingMass": 2.4886752220318614e-14,
+   "encodingRowError": 3.552734071118706e-14
+  },
+  "mixed": {
+   "cubic": 0.05236402538056395,
+   "oldBound": 0.09428773702731957,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.521623953138642,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.7056397358891341,
+    0.2457928924237024,
+    0.6645738613339405
+   ],
+   "method": "plane0",
+   "checks": 10,
+   "score": 1.5053930324526732e-14,
+   "transportedAxes": [
+    3.4176067070694286e-16
+   ],
+   "lower": 3.852905702411997e-15,
+   "upper": 1.6532957276625898e-14,
+   "accepted": true,
+   "signedError": 2.842170943040401e-14,
+   "discardedEncodingMass": 4.728362883524295e-14,
+   "encodingRowError": 2.3576626762000785e-14
+  }
+ },
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 0.9,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 4.0152826130679387e-07,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.04261893774773181,
+   "oldBound": 3.581364019225606e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.487170956836202,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 2.1316282072803006e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.042618937747731796,
+   "oldBound": 3.581364019742233e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5240053592325767,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    -1.0129307226003912e-18,
+    -0.9100573112696246,
+    0.41448243654550854
+   ],
+   "method": "plane0",
+   "checks": 13,
+   "score": 8.888708691345056e-16,
+   "transportedAxes": [
+    1.0607040154455793e-16
+   ],
+   "lower": 1.0562571822010944e-16,
+   "upper": 1.0631825792838521e-16,
+   "accepted": true,
+   "signedError": 2.842170943040401e-14,
+   "discardedEncodingMass": 3.236839943498402e-14,
+   "encodingRowError": 1.3078101037696356e-14
+  },
+  "mixed": {
+   "cubic": 0.016036056975233658,
+   "oldBound": 0.21186358409224706,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.737883372508127,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.4082129673947831,
+    0.9076385126223979,
+    0.09774714141777617
+   ],
+   "method": "plane0",
+   "checks": 12,
+   "score": 2.993699038666975e-15,
+   "transportedAxes": [
+    4.1675916181308516e-16
+   ],
+   "lower": 7.077104427294017e-16,
+   "upper": 2.37855384422543e-15,
+   "accepted": true,
+   "signedError": 2.842170943040401e-14,
+   "discardedEncodingMass": 5.123619627525611e-14,
+   "encodingRowError": 1.8800933032636635e-14
+  }
+ },
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 1.0,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.968223493520327e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.044003300545411926,
+   "oldBound": 3.4879981476518326e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5029940177005395,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.039613253960852e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.04400330054541192,
+   "oldBound": 3.487998146917226e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5410271102070042,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    2.3696422082829275e-18,
+    -0.9100573112696246,
+    0.41448243654550854
+   ],
+   "method": "plane0",
+   "checks": 11,
+   "score": 3.332066148842847e-15,
+   "transportedAxes": [
+    2.5335315408108986e-15
+   ],
+   "lower": 1.3480125146903215e-15,
+   "upper": 2.54964295308301e-15,
+   "accepted": true,
+   "signedError": 6.039613253960852e-14,
+   "discardedEncodingMass": 2.574747656316913e-14,
+   "encodingRowError": 1.596554699291033e-14
+  },
+  "mixed": {
+   "cubic": 0.014731668318375059,
+   "oldBound": 0.2401033136283015,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.7913197002501446,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.4082129673947834,
+    0.9076385126223974,
+    0.09774714141777754
+   ],
+   "method": "plane0",
+   "checks": 10,
+   "score": 2.6645352591003757e-15,
+   "transportedAxes": [
+    8.30981791280573e-16
+   ],
+   "lower": 5.031696427130946e-16,
+   "upper": 8.522232572460096e-16,
+   "accepted": true,
+   "signedError": 6.394884621840902e-14,
+   "discardedEncodingMass": 5.0141097870937124e-14,
+   "encodingRowError": 2.0834028946481453e-14
+  },
+  "broken": {
+   "cubic": 0.044003300545411926,
+   "oldBound": 0.0003044800100466484,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5039543584894026,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 33,
+   "globalLower": 7.840338340700786e-08,
+   "accepted": false
+  }
+ },
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 1.2,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 3.7910255414885796e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.04324461186679646,
+   "oldBound": 2.8996804796245852e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.49431243192803126,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.043244611866796456,
+   "oldBound": 2.8996804797399182e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5316908205781662,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    -3.602571323598933e-16,
+    -0.910057311298212,
+    0.41448243648274086
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 2.370973903320639e-11,
+   "transportedAxes": [
+    1.3386246456660477e-16
+   ],
+   "lower": 8.143336763695052e-12,
+   "upper": 2.3708173657635842e-11,
+   "accepted": true,
+   "signedError": 4.263256414560601e-14,
+   "discardedEncodingMass": 1.758550289729416e-14,
+   "encodingRowError": 1.0662356401742632e-14
+  },
+  "mixed": {
+   "cubic": 0.012672783676191004,
+   "oldBound": 0.2831830791475237,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.8629782996410875,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.4082129673732189,
+    0.9076385126299085,
+    0.09774714143809247
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.66886886254769e-11,
+   "transportedAxes": [
+    6.051829322664327e-16
+   ],
+   "lower": 4.151113147931782e-12,
+   "upper": 1.6687108852550947e-11,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14,
+   "discardedEncodingMass": 3.2280601802714415e-14,
+   "encodingRowError": 1.477724193010843e-14
+  }
+ },
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 1.5,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 4.966127001182485e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.03757914483840738,
+   "oldBound": 1.7198379148133534e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.4295366884237382,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.03757917370000833,
+   "oldBound": 1.7148156553901603e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.46201831106958346,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    2.3773042380657803e-17,
+    -0.9100573111990036,
+    0.4144824367005676
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 5.0893887194869425e-11,
+   "transportedAxes": [
+    3.7208949527603164e-16
+   ],
+   "lower": 1.7481127961412725e-11,
+   "upper": 5.089438858054628e-11,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14,
+   "discardedEncodingMass": 1.3810402915150225e-14,
+   "encodingRowError": 8.596339327348289e-15
+  },
+  "mixed": {
+   "cubic": 0.009775855441864666,
+   "oldBound": 0.3504714452673959,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 3.0634649701092274,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.40821296740891727,
+    0.9076385126174746,
+    0.09774714140446679
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 9.500382349981714e-12,
+   "transportedAxes": [
+    4.3628218540792403e-16
+   ],
+   "lower": 2.3642344214598544e-12,
+   "upper": 9.50142676552852e-12,
+   "accepted": true,
+   "signedError": 6.394884621840902e-14,
+   "discardedEncodingMass": 1.9472704698708654e-14,
+   "encodingRowError": 9.85583142876223e-15
+  }
+ },
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 2.0,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 6.471452564937863e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.05593847574854063,
+   "oldBound": 9.47595174591064e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.6394920130175253,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 4.263256414560601e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.05593847574854062,
+   "oldBound": 9.475951745910617e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.6878597589688454,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    -0.9100573112924492,
+    0.4144824364953936,
+    8.352817132327676e-15
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.4488465075189758e-11,
+   "transportedAxes": [
+    6.533646180000266e-17
+   ],
+   "lower": 8.411564397613435e-12,
+   "upper": 2.4486578297554873e-11,
+   "accepted": true,
+   "signedError": 3.552713678800501e-14,
+   "discardedEncodingMass": 2.8587843430308173e-16,
+   "encodingRowError": 6.168686844968893e-17
+  },
+  "mixed": {
+   "cubic": 0.013741402167552109,
+   "oldBound": 0.2894226850763391,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.0197529131513408,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.5791672784303494,
+    -0.34026193500495433,
+    0.7408016463144951
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.997846589025688e-11,
+   "transportedAxes": [
+    3.012143531319796e-16
+   ],
+   "lower": 5.16477248105741e-12,
+   "upper": 2.998078281023298e-11,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 1.209210682973083e-15,
+   "encodingRowError": 7.195199297482802e-15
+  }
+ },
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 2.5,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 5.997694181303359e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.046787794980690425,
+   "oldBound": 4.3259764556397265e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5348767334547219,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.394884621840902e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.04678779498069042,
+   "oldBound": 4.325976455546821e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.575300191265457,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    2.139138053696717e-15,
+    0.9100573112199799,
+    -0.4144824366545111
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 4.4547173241871185e-11,
+   "transportedAxes": [
+    6.530433283378408e-17
+   ],
+   "lower": 1.530107979442023e-11,
+   "upper": 4.454609717516995e-11,
+   "accepted": true,
+   "signedError": 6.394884621840902e-14,
+   "discardedEncodingMass": 4.0558252627634314e-16,
+   "encodingRowError": 5.291626579734428e-17
+  },
+  "mixed": {
+   "cubic": 0.03617446735699464,
+   "oldBound": 0.11319037040100581,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.542939437650583,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.408212967395142,
+    -0.9076385126222721,
+    -0.09774714141744215
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 2.974313503822934e-13,
+   "transportedAxes": [
+    2.451003814321081e-16
+   ],
+   "lower": 7.443793656192576e-14,
+   "upper": 2.989024753191903e-13,
+   "accepted": true,
+   "signedError": 4.263256414560601e-14,
+   "discardedEncodingMass": 1.0885660862297586e-15,
+   "encodingRowError": 7.140121827120538e-15
+  }
+ },
+ {
+  "name": "CH3+_singlet_D3h",
+  "scale": 3.0,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 7.18637604748551e-05,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.07164937290169335,
+   "oldBound": 0.000187960434240398,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.8195832712660481,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 2.842170943040401e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.07164937290169333,
+   "oldBound": 0.0001879604342348421,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.8818352600203656,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    -0.9100573112703786,
+    0.41448243654385314,
+    1.1196171736617498e-16
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.0384138276409502e-12,
+   "transportedAxes": [
+    3.4444390838706465e-17
+   ],
+   "lower": 3.558898807796258e-13,
+   "upper": 1.0369396467095018e-12,
+   "accepted": true,
+   "signedError": 4.263256414560601e-14,
+   "discardedEncodingMass": 2.6613759982606846e-16,
+   "encodingRowError": 8.28902207018322e-17
+  },
+  "mixed": {
+   "cubic": 0.01750666723856662,
+   "oldBound": 0.3032114632024601,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.085073898828635,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.5791672784165509,
+    -0.34026193503561475,
+    0.7408016463111999
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 6.6913054957984386e-12,
+   "transportedAxes": [
+    3.5691817671849924e-16
+   ],
+   "lower": 1.1574174834401809e-12,
+   "upper": 6.69417604275094e-12,
+   "accepted": true,
+   "signedError": 4.263256414560601e-14,
+   "discardedEncodingMass": 9.463052086725043e-16,
+   "encodingRowError": 7.165275317522202e-15
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 0.5,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.2207080843040785e-05,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.036692992462848344,
+   "oldBound": 4.703624450473783e-18,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.34600055563510185,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 9.237055564881302e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.03669299246284835,
+   "oldBound": 9.437813646913102e-17,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.5005504659330148,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    -1.6848477631514638e-15,
+    0.4144824363919619,
+    0.9100573113395569
+   ],
+   "method": "eigen0",
+   "checks": 6,
+   "score": 4.920611487713167e-11,
+   "transportedAxes": [
+    8.850157897909307e-17
+   ],
+   "lower": 1.6903045402505754e-11,
+   "upper": 4.920637558410738e-11,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 2.465882310127208e-14,
+   "encodingRowError": 9.977036106603182e-15
+  },
+  "mixed": {
+   "cubic": 0.053864570077809856,
+   "oldBound": 0.08690314829492242,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.653312247107761,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.7056397358937646,
+    -0.24579289241339353,
+    -0.6645738613328364
+   ],
+   "method": "eigen0",
+   "checks": 6,
+   "score": 5.5081945948831645e-12,
+   "transportedAxes": [
+    3.438493572028438e-16
+   ],
+   "lower": 1.0372783852774906e-12,
+   "upper": 5.507475123992145e-12,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 3.6083983023793564e-14,
+   "encodingRowError": 1.3154408118332128e-14
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 0.7,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 3.2491815744606356e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.019122646519460135,
+   "oldBound": 0.0004462921973814901,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.18104485645157264,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 3.907985046680551e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.019122646519460138,
+   "oldBound": 0.0004462921973814853,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.26206770853337846,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.41448243654551475,
+    0.9100573112696219
+   ],
+   "method": "eigen0",
+   "checks": 6,
+   "score": 4.253541963095131e-15,
+   "transportedAxes": [
+    3.8727036538364407e-16
+   ],
+   "lower": 3.5404469944237446e-16,
+   "upper": 1.4101959645887038e-15,
+   "accepted": true,
+   "signedError": 4.618527782440651e-14,
+   "discardedEncodingMass": 2.9203340117157276e-14,
+   "encodingRowError": 1.3495814065085394e-14
+  },
+  "mixed": {
+   "cubic": 0.016831721931068768,
+   "oldBound": 0.054981023011310505,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.292129783292022,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.7056397358891281,
+    0.24579289242369606,
+    0.6645738613339494
+   ],
+   "method": "plane0",
+   "checks": 11,
+   "score": 1.4554329963445412e-15,
+   "transportedAxes": [
+    8.001254672695809e-16
+   ],
+   "lower": 5.438312294044616e-16,
+   "upper": 2.3674783506811304e-15,
+   "accepted": true,
+   "signedError": 4.618527782440651e-14,
+   "discardedEncodingMass": 4.3639137442541553e-14,
+   "encodingRowError": 1.5471998682237142e-14
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 0.8,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 3.680994957733219e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.060929137452744114,
+   "oldBound": 4.314517088414214e-18,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.5745446455846045,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.060929137452744135,
+   "oldBound": 2.1828870354671329e-16,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.8311716775171744,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    7.45341770653752e-18,
+    0.41448243654550854,
+    0.9100573112696246
+   ],
+   "method": "plane0",
+   "checks": 13,
+   "score": 2.7313251834199166e-15,
+   "transportedAxes": [
+    2.7109393968151606e-16
+   ],
+   "lower": 1.3279263504528008e-16,
+   "upper": 2.92447124803005e-16,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 7.550124039055008e-15,
+   "encodingRowError": 1.065888356665889e-14
+  },
+  "mixed": {
+   "cubic": 0.06325138028917243,
+   "oldBound": 0.14643847800398446,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.851498045078758,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.7056397358891294,
+    0.2457928924237028,
+    0.664573861333945
+   ],
+   "method": "plane0",
+   "checks": 10,
+   "score": 8.98066343513193e-15,
+   "transportedAxes": [
+    3.0757139845410905e-16
+   ],
+   "lower": 1.7406873577430506e-15,
+   "upper": 7.381736978602006e-15,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 9.079108992393614e-15,
+   "encodingRowError": 7.429549597065543e-15
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 0.9,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.8633110556720567e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.06549487142768201,
+   "oldBound": 6.736715826911096e-18,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.6176084815185281,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 4.263256414560601e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.06549487142768201,
+   "oldBound": 2.0475448770372765e-16,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.8934707518934388,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.4144824365457339,
+    0.910057311269522
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.310827902695597e-13,
+   "transportedAxes": [
+    2.6987314672614363e-16
+   ],
+   "lower": 4.427558173112176e-14,
+   "upper": 1.2912592273847568e-13,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14,
+   "discardedEncodingMass": 2.3915262291657775e-15,
+   "encodingRowError": 7.146272080410992e-15
+  },
+  "mixed": {
+   "cubic": 0.06413348802184816,
+   "oldBound": 0.15841523696091098,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.9497009374445136,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.7056397358891274,
+    0.24579289242369734,
+    0.6645738613339494
+   ],
+   "method": "plane0",
+   "checks": 11,
+   "score": 4.73232564246473e-15,
+   "transportedAxes": [
+    1.9621580789818218e-16
+   ],
+   "lower": 1.0930810796579787e-15,
+   "upper": 4.184319493347909e-15,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14,
+   "discardedEncodingMass": 3.8413825072247665e-15,
+   "encodingRowError": 7.292777493006497e-15
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 1.0,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 4.0966246217521984e-07,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.06831003017177231,
+   "oldBound": 4.199727415002317e-18,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.6441629183193323,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.06831003017177231,
+   "oldBound": 1.4571276294878462e-16,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.9318859031598377,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    -1.4287457701798257e-17,
+    0.41448243654550854,
+    0.9100573112696247
+   ],
+   "method": "plane0",
+   "checks": 12,
+   "score": 1.8370721610594387e-15,
+   "transportedAxes": [
+    1.2432415543226827e-16
+   ],
+   "lower": 6.009781028042444e-17,
+   "upper": 1.7350792380716773e-16,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14,
+   "discardedEncodingMass": 5.0340887907353406e-15,
+   "encodingRowError": 7.117243508419134e-15
+  },
+  "mixed": {
+   "cubic": 0.06391288547814804,
+   "oldBound": 0.16642754895014775,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 3.029647952896889,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.7056397358783262,
+    -0.24579289244773372,
+    -0.6645738613365278
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 2.3889897005080485e-11,
+   "transportedAxes": [
+    2.425198619228185e-16
+   ],
+   "lower": 4.496011864618583e-12,
+   "upper": 2.3888995897901856e-11,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14,
+   "discardedEncodingMass": 6.00718476698181e-15,
+   "encodingRowError": 7.317063621670172e-15
+  },
+  "broken": {
+   "cubic": 0.06831003017177231,
+   "oldBound": 0.00015370892893551102,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.6450916416891391,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 33,
+   "globalLower": 1.037812593385765e-07,
+   "accepted": false
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 1.2,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.9734050482611565e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 8.863978205000558e-05,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 3.552713678800501e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 1.680761490680578e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.00011211802676101,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "transportedAxes": [
+    9.855866213683765e-17,
+    9.855866213683765e-17,
+    0.0
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 3.552713678800501e-14,
+   "discardedEncodingMass": 6.687172784991093e-16,
+   "encodingRowError": 7.42373556291559e-17
+  },
+  "mixed": {
+   "cubic": 0.013131150477392016,
+   "oldBound": 0.10192773505961826,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.7188245372307811,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.5791672784132229,
+    -0.34026193504302754,
+    0.7408016463103976
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 5.919743861770854e-15,
+   "transportedAxes": [
+    3.578928423993906e-16,
+    3.5523992044405833e-16,
+    1.6891731902232958e-16
+   ],
+   "lower": 5.618471377047919e-16,
+   "upper": 1.5582174907253495e-15,
+   "accepted": true,
+   "signedError": 2.1316282072803006e-14,
+   "discardedEncodingMass": 1.690593059424858e-15,
+   "encodingRowError": 3.263990640267611e-16
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 1.5,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 4.714615279510781e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.00010238324368143965,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 4.263256414560601e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 1.9964676868889836e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.00013363701346314386,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "transportedAxes": [
+    4.038034347445139e-17,
+    4.038034347445139e-17,
+    0.0
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 4.263256414560601e-14,
+   "discardedEncodingMass": 3.063211273939432e-16,
+   "encodingRowError": 7.116169350028742e-15
+  },
+  "mixed": {
+   "cubic": 0.01839950295950112,
+   "oldBound": 0.16738768144077218,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.255014769215303,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.579167278389526,
+    -0.3402619350956894,
+    0.7408016463047354
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.2821558051379078e-14,
+   "transportedAxes": [
+    2.6801540569310774e-16,
+    2.3703197914203904e-16,
+    1.5056335223367167e-16
+   ],
+   "lower": 3.0175725475457257e-15,
+   "upper": 1.6406172219768555e-14,
+   "accepted": true,
+   "signedError": 3.552713678800501e-14,
+   "discardedEncodingMass": 1.4360257774570506e-15,
+   "encodingRowError": 7.232062171347309e-15
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 2.0,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 3.121133040906443e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.007847019983258945,
+   "oldBound": 5.826970910961388e-06,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.07399699555999578,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.007847019983258945,
+   "oldBound": 5.826970908811401e-06,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.10704972178095921,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.4144824365455169,
+    0.9100573112696209
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 4.2888869539181584e-15,
+   "transportedAxes": [
+    1.077966723551209e-16
+   ],
+   "lower": 1.9610635710154195e-16,
+   "upper": 6.780156177436281e-16,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 7.450214060173762e-15,
+   "encodingRowError": 7.121488372830364e-15
+  },
+  "mixed": {
+   "cubic": 0.014762624354746665,
+   "oldBound": 0.5702281407374316,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.6396155097541127,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.7056397358891242,
+    -0.2457928924237098,
+    -0.6645738613339482
+   ],
+   "method": "plane0",
+   "checks": 12,
+   "score": 4.593547764386585e-15,
+   "transportedAxes": [
+    4.626784200801688e-16
+   ],
+   "lower": 7.143670997835379e-16,
+   "upper": 1.6846263583073262e-15,
+   "accepted": true,
+   "signedError": 6.394884621840902e-14,
+   "discardedEncodingMass": 1.708030418490214e-14,
+   "encodingRowError": 1.4061668496267998e-14
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 2.5,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 5.8356721623908925e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.001494051011169902,
+   "oldBound": 6.595192471364274e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.01417310414033556,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0014940510111699026,
+   "oldBound": 6.595192470608051e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.020492105669504174,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.4144824365455099,
+    0.910057311269624
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.1832982510506795e-15,
+   "transportedAxes": [
+    7.453201468061167e-17
+   ],
+   "lower": 6.406437045371461e-17,
+   "upper": 9.223229193595222e-17,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 1.0792411812462638e-14,
+   "encodingRowError": 1.065816983552171e-14
+  },
+  "mixed": {
+   "cubic": 0.03722627131053157,
+   "oldBound": 0.6551279913458222,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 3.1162438787798816,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.7056397358957783,
+    -0.24579289240891294,
+    -0.6645738613323555
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 3.2172875474856255e-13,
+   "transportedAxes": [
+    2.1371290583374995e-16
+   ],
+   "lower": 6.047324214792129e-14,
+   "upper": 3.213567288660782e-13,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 2.328692794151266e-14,
+   "encodingRowError": 1.2080614286702485e-14
+  }
+ },
+ {
+  "name": "CH3-_singlet_D3h",
+  "scale": 3.0,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 2.9190921964072913e-06,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.00015638367487477996,
+   "oldBound": 2.0547689140837174e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.0018389191741489755,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.00015638367487477996,
+   "oldBound": 2.0547689127764264e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.0019760963672013623,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    -1.7593684099375333e-14,
+    -0.9100573122022615,
+    0.41448243449776695
+   ],
+   "method": "eigen0",
+   "checks": 6,
+   "score": 2.8142081474581407e-12,
+   "transportedAxes": [
+    7.242295158190194e-17
+   ],
+   "lower": 9.667977066750743e-13,
+   "upper": 2.8137221884972013e-12,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 4.926670111900327e-15,
+   "encodingRowError": 7.105535539590234e-15
+  },
+  "mixed": {
+   "cubic": 0.04579585189509132,
+   "oldBound": 0.692804199326709,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 3.380585740494013,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296612536084,
+    -0.9076385130645694,
+    -0.09774714261334122
+   ],
+   "method": "eigen0",
+   "checks": 6,
+   "score": 3.5632256693840514e-12,
+   "transportedAxes": [
+    6.4173387582257965e-16
+   ],
+   "lower": 8.800464125698778e-13,
+   "upper": 3.563498170719131e-12,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14,
+   "discardedEncodingMass": 1.3424916560367262e-14,
+   "encodingRowError": 8.259018469125579e-15
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 0.5,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.03393007324370956,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.14601621303027124,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.035049458359065144,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.24105119974917225,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.8478772742012177e-15,
+    2.8478772742012177e-15
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 4.974709880145589e-14,
+   "encodingRowError": 2.926305031625276e-14
+  },
+  "mixed": {
+   "cubic": 0.006389829527549085,
+   "oldBound": 0.025987986406652754,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.0425944101081002,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    -0.5791672784136442,
+    0.34026193504209234,
+    -0.7408016463104973
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 8.06819888676813e-15,
+   "transportedAxes": [
+    5.454739177429596e-15,
+    4.764320937675542e-15,
+    3.812822965507693e-15
+   ],
+   "lower": 1.789035249980951e-15,
+   "upper": 5.2479488166106684e-15,
+   "accepted": true,
+   "signedError": 4.263256414560601e-14,
+   "discardedEncodingMass": 7.375897852560098e-14,
+   "encodingRowError": 2.3695455320105197e-14
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 0.7,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.05497855271821095,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.4263963943127674,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.2789769243681803e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.002932071034296989,
+   "oldBound": 0.1244300903140541,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.4920356611551444,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    4.883785050378508e-16,
+    4.883785050378508e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13,
+   "discardedEncodingMass": 2.4544006150400977e-14,
+   "encodingRowError": 2.842170943040401e-14
+  },
+  "mixed": {
+   "cubic": 0.0076207826572322985,
+   "oldBound": 0.16892697680906793,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.7406450203958453,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.5791672784136305,
+    0.34026193504210434,
+    -0.7408016463105029
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.4563220421259793e-14,
+   "transportedAxes": [
+    1.4283833164702728e-15,
+    1.176100425446527e-15,
+    9.348969358185945e-16
+   ],
+   "lower": 3.777163754471462e-15,
+   "upper": 9.698618776045006e-15,
+   "accepted": true,
+   "signedError": 1.2789769243681803e-13,
+   "discardedEncodingMass": 2.6625132220486902e-14,
+   "encodingRowError": 2.133015986061082e-14
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 0.8,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.06171502087322267,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.058720713389058106,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.5631940186722204e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.01295226422615011,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.08907866133612226,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    1.147734153213885e-16,
+    1.147734153213885e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.4210854715202004e-13,
+   "discardedEncodingMass": 1.491303825221224e-14,
+   "encodingRowError": 1.4408830031897857e-14
+  },
+  "mixed": {
+   "cubic": 0.008041119848807999,
+   "oldBound": 0.1365628845773145,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5875403389493002,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.5791672784136386,
+    0.3402619350421,
+    -0.7408016463104983
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 7.559518332492243e-15,
+   "transportedAxes": [
+    1.1523377742268328e-15,
+    1.2015417937889627e-15,
+    5.340876625108586e-16
+   ],
+   "lower": 1.1183969484055568e-15,
+   "upper": 2.248760954624062e-15,
+   "accepted": true,
+   "signedError": 1.4210854715202004e-13,
+   "discardedEncodingMass": 1.6197665360677058e-14,
+   "encodingRowError": 1.442623147676625e-14
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 0.9,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.06427658486707344,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.12647649404628075,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.02690655866227723,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.19706920724480087,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    3.0859989804731485e-16,
+    3.0859989804731485e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 1.0527060993748005e-15,
+   "encodingRowError": 1.4287182548144983e-14
+  },
+  "mixed": {
+   "cubic": 0.005498492205376184,
+   "oldBound": 0.009446985767395758,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.302473032972026,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    -0.5791672784136298,
+    0.34026193504211233,
+    -0.7408016463104992
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.042720597366209e-14,
+   "transportedAxes": [
+    1.1539294124089113e-15,
+    1.0425967464064404e-15,
+    6.840542379563683e-16
+   ],
+   "lower": 1.924687199816435e-15,
+   "upper": 4.247165285913791e-15,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 3.4568803711481494e-15,
+   "encodingRowError": 1.494030593685025e-14
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 1.0,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.06178565453244289,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.23730871068640919,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.05690884686513516,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.3972580341871265,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.680085145222913e-16,
+    2.680085145222913e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 9.947598300641403e-14,
+   "discardedEncodingMass": 9.099708833670839e-16,
+   "encodingRowError": 1.4252488078625447e-14
+  },
+  "mixed": {
+   "cubic": 0.0021581435024911897,
+   "oldBound": 0.028889114249591456,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.45047958145093203,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    -0.5791672784136419,
+    0.34026193504207547,
+    -0.7408016463105069
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 7.510485289241586e-15,
+   "transportedAxes": [
+    1.0381317212052598e-15,
+    1.012997477439506e-15,
+    3.4715770562973915e-16
+   ],
+   "lower": 2.7551540054604576e-15,
+   "upper": 1.3905740369875292e-14,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 3.4388317931080548e-15,
+   "encodingRowError": 8.285473002134225e-16
+  },
+  "broken": {
+   "cubic": 0.0,
+   "oldBound": 5.9503911552562114e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.23688720083596213,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 31,
+   "globalLower": 4.515325161197955e-08,
+   "accepted": false
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 1.2,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.04102973295096035,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.45620334629633325,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.4210854715202004e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.1350000955855786,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.9179548389569536,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.317945457604728e-16,
+    2.317945457604728e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13,
+   "discardedEncodingMass": 1.4690939437178585e-14,
+   "encodingRowError": 1.4356571487184056e-14
+  },
+  "mixed": {
+   "cubic": 0.001628815206600908,
+   "oldBound": 0.3672074094977225,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.2334437407128696,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    -0.5791672784135142,
+    0.34026193504205227,
+    -0.7408016463106172
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.3914637631294866e-13,
+   "transportedAxes": [
+    1.3016171705604176e-15,
+    1.0463408335005371e-15,
+    8.759039406835108e-16
+   ],
+   "lower": 7.531419995351211e-14,
+   "upper": 2.339678353542097e-13,
+   "accepted": true,
+   "signedError": 1.4210854715202004e-13,
+   "discardedEncodingMass": 1.6665908562051024e-14,
+   "encodingRowError": 1.4809984835717493e-14
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 1.5,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.0153930601100285,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.5857881660893459,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.2789769243681803e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.016155879014182303,
+   "oldBound": 0.4101880844367421,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.0966556202978024,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.2362936057124304e-16,
+    2.2362936057124304e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 5.031131761201735e-15,
+   "encodingRowError": 1.4295856165524867e-14
+  },
+  "mixed": {
+   "cubic": 0.006074553268522749,
+   "oldBound": 0.3873856238764137,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.2716588640368802,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296739476776,
+    -0.9076385126224044,
+    -0.09774714141778394
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.7547408798511697e-14,
+   "transportedAxes": [
+    8.011472935888394e-16,
+    8.632833415197175e-16,
+    5.406865575949188e-16
+   ],
+   "lower": 1.0245503307520423e-14,
+   "upper": 2.627632870693125e-14,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13,
+   "discardedEncodingMass": 6.5367226605508866e-15,
+   "encodingRowError": 1.4712623480628295e-14
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 2.0,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.0044234832610783315,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.7143617419720945,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.1355024462658344,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.9054686326406354,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.1197323613500743e-16,
+    2.1197323613500743e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14,
+   "discardedEncodingMass": 8.840720039718364e-16,
+   "encodingRowError": 1.4249018631673493e-14
+  },
+  "mixed": {
+   "cubic": 0.023248350781586775,
+   "oldBound": 0.544123428529319,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.985598529073386,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.5791672784136507,
+    0.3402619350420929,
+    -0.740801646310492
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.2815083156046967e-14,
+   "transportedAxes": [
+    7.439664676932267e-16,
+    4.654053360050207e-16,
+    3.891500365566087e-16
+   ],
+   "lower": 6.058370222990245e-15,
+   "upper": 2.5455980531736736e-14,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 2.56847494661816e-15,
+   "encodingRowError": 5.48172618408671e-16
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 2.5,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.009128213057834955,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.516270007386989,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.08364744136789797,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.6379422628516429,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    1.074821532619861e-16,
+    1.074821532619861e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 7.901326619895455e-16,
+   "encodingRowError": 1.437044927499187e-14
+  },
+  "mixed": {
+   "cubic": 0.025704967604298436,
+   "oldBound": 0.6987250893768799,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 3.7201975769543982,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.5791672784136396,
+    0.34026193504210633,
+    -0.7408016463104948
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.909976946907644e-14,
+   "transportedAxes": [
+    5.390747199091007e-16,
+    2.975121635024706e-16,
+    4.0555036476467233e-16
+   ],
+   "lower": 4.275882927777926e-15,
+   "upper": 2.6961324198369848e-14,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 2.6816656534256467e-15,
+   "encodingRowError": 6.210310043996969e-16
+  }
+ },
+ {
+  "name": "H2O_singlet_C2v",
+  "scale": 3.0,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0037536396312276565,
+  "pointGroup": {
+   "groupname": "C2v",
+   "topgroup": "C2v"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.19056349728174415,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.0033251175196454,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.2789769243681803e-13
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.04775852567930663,
+   "oldBound": 0.2596640083284454,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.525432931083901,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.6093200853968674e-14,
+    0.4144824365455016,
+    0.9100573112696279
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 2.917631414245392e-14,
+   "transportedAxes": [
+    6.394959765879272e-17
+   ],
+   "lower": 4.057912290039273e-15,
+   "upper": 2.4155132206417403e-14,
+   "accepted": true,
+   "signedError": 1.2789769243681803e-13,
+   "discardedEncodingMass": 3.3740054963010413e-16,
+   "encodingRowError": 1.0408340855860843e-16
+  },
+  "mixed": {
+   "cubic": 0.05927840250123054,
+   "oldBound": 0.2017384937307343,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.7390180969908349,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.7056397358891343,
+    0.2457928924236984,
+    0.6645738613339411
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.304577106064908e-14,
+   "transportedAxes": [
+    1.3800275795005192e-16
+   ],
+   "lower": 2.5006925058314775e-15,
+   "upper": 1.0716997058463373e-14,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13,
+   "discardedEncodingMass": 1.0010201489333431e-15,
+   "encodingRowError": 2.0296264668928643e-16
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 0.5,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.9162152362639517e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.004846334476913297,
+   "oldBound": 2.304537755288631e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.045776541038955516,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.004846334476913298,
+   "oldBound": 2.3045377550165086e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.06623670966418704,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.4144824366091073,
+    0.9100573112406588,
+    7.920755077130568e-17
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 2.697189693812163e-12,
+   "transportedAxes": [
+    4.517035171437546e-16
+   ],
+   "lower": 9.246985050356078e-13,
+   "upper": 2.6962764647281688e-12,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 1.1874785902818004e-15,
+   "encodingRowError": 7.136201917459323e-15
+  },
+  "mixed": {
+   "cubic": 0.0007380782632533567,
+   "oldBound": 0.26209501112919625,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.6166477432289075,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296738375173,
+    -0.9076385126288788,
+    -0.09774714140366654
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.0770863367870476e-12,
+   "transportedAxes": [
+    7.711908451944602e-16
+   ],
+   "lower": 2.82328432726491e-13,
+   "upper": 1.0773115944962543e-12,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 4.0777385808266065e-15,
+   "encodingRowError": 7.343518154678819e-15
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 0.7,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.2407111728739437e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.0022213206453922875,
+   "oldBound": 2.9558029924205692e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.021048457674567922,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0022213206453922884,
+   "oldBound": 2.955802991466176e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.030465823753436882,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.4144824364447464,
+    0.9100573113155165,
+    3.9060474328248575e-18
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.963608258197941e-12,
+   "transportedAxes": [
+    4.303680709646154e-16
+   ],
+   "lower": 6.715616412404597e-13,
+   "upper": 1.9652822466479345e-12,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 1.0212259660732746e-15,
+   "encodingRowError": 1.985241940456739e-16
+  },
+  "mixed": {
+   "cubic": 0.00430208886083921,
+   "oldBound": 0.26489275900410264,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.1585335681822613,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296739668606,
+    -0.9076385126212809,
+    -0.09774714142019768
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 8.204201207284711e-14,
+   "transportedAxes": [
+    6.826709074722714e-16
+   ],
+   "lower": 2.3231033964128572e-14,
+   "upper": 8.32398604664334e-14,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 3.6428345962565695e-15,
+   "encodingRowError": 7.725618105317023e-15
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 0.8,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.2848470528913367e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.000417347442563551,
+   "oldBound": 6.674290526916163e-20,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.004050183914637142,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 3.552713678800501e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0004173474425635511,
+   "oldBound": 3.7818480845464765e-16,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.0058664682050678565,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.41448243652496386,
+    0.9100573112789817,
+    1.913574906817005e-16
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 7.600075339385875e-14,
+   "transportedAxes": [
+    5.287191478802066e-16
+   ],
+   "lower": 2.576531091706778e-14,
+   "upper": 7.648257799631039e-14,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14,
+   "discardedEncodingMass": 7.901490759412355e-16,
+   "encodingRowError": 7.224396734932894e-15
+  },
+  "mixed": {
+   "cubic": 0.007132505489435619,
+   "oldBound": 0.18924509284442542,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.8882616625405833,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296737583124,
+    -0.9076385126335322,
+    -0.0977471413935379
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.6162071680980716e-13,
+   "transportedAxes": [
+    1.0484176915409142e-15
+   ],
+   "lower": 4.089885876061143e-14,
+   "upper": 1.6135386413194482e-13,
+   "accepted": true,
+   "signedError": 2.842170943040401e-14,
+   "discardedEncodingMass": 3.590416809348684e-15,
+   "encodingRowError": 7.673332455548909e-15
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 0.9,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.285155628811708e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.0036714958813445307,
+   "oldBound": 1.8806294231046246e-19,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.03473909628371185,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.003671495881344532,
+   "oldBound": 7.77788213117201e-17,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.05025694901599075,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.4144824364922658,
+    0.9100573112938738,
+    -4.3707796836236732e-16
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.7141549681423673e-12,
+   "transportedAxes": [
+    9.156896148060235e-17
+   ],
+   "lower": 5.865954868522767e-13,
+   "upper": 1.7128770647019934e-12,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 8.044987570213099e-16,
+   "encodingRowError": 7.119095928270845e-15
+  },
+  "mixed": {
+   "cubic": 0.009942580928261804,
+   "oldBound": 0.12346698593454432,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.6937123540208225,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296745579133,
+    -0.9076385125865545,
+    -0.0977471414958156
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 4.524225612201338e-12,
+   "transportedAxes": [
+    1.0214942052434253e-15
+   ],
+   "lower": 1.1787260744163521e-12,
+   "upper": 4.5241657538127906e-12,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 3.001017403331252e-15,
+   "encodingRowError": 7.687860764660215e-15
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 1.0,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.2644497022383803e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.007364144260656375,
+   "oldBound": 4.647429608219081e-19,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.06955860703731037,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.007364144260656376,
+   "oldBound": 1.2706460775687963e-16,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.10062762055819582,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.4144824366237943,
+    0.9100573112339694,
+    6.9637760473537e-16
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 5.0458519740975705e-12,
+   "transportedAxes": [
+    1.6470817850159746e-16
+   ],
+   "lower": 1.7298868551336374e-12,
+   "upper": 5.042670285835118e-12,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 8.190757186021123e-16,
+   "encodingRowError": 7.126168971017773e-15
+  },
+  "mixed": {
+   "cubic": 0.012493395443118435,
+   "oldBound": 0.09738741970819699,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5325154666792974,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.4082129674036171,
+    -0.9076385126172085,
+    -0.0977471414290703
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.3119110290303604e-12,
+   "transportedAxes": [
+    6.574680841751886e-16
+   ],
+   "lower": 3.424173329570345e-13,
+   "upper": 1.3124587344515354e-12,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 3.068942669437469e-15,
+   "encodingRowError": 7.572935334376751e-15
+  },
+  "broken": {
+   "cubic": 0.007364144260656375,
+   "oldBound": 0.00022965418265856943,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.07035630447234492,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 28,
+   "globalLower": 1.2537330938396443e-08,
+   "accepted": false
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 1.2,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.1893813389795014e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.015487583572416821,
+   "oldBound": 1.0602154179750093e-18,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.1461436187022961,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 9.237055564881302e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.015487583572416828,
+   "oldBound": 1.0980029556755545e-16,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.21143981465292197,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.4144824365348948,
+    0.9100573112744589,
+    -2.4645334663371476e-15
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.43846193717522e-12,
+   "transportedAxes": [
+    1.3068264380906951e-16
+   ],
+   "lower": 4.934212301934794e-13,
+   "upper": 1.436617803069683e-12,
+   "accepted": true,
+   "signedError": 4.973799150320701e-14,
+   "discardedEncodingMass": 6.930151018422849e-16,
+   "encodingRowError": 1.2782743613604097e-16
+  },
+  "mixed": {
+   "cubic": 0.016194704696266632,
+   "oldBound": 0.07558367117725628,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.6224100881462079,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296737689405,
+    -0.9076385126329104,
+    -0.09774714139486979
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 5.592443175217454e-12,
+   "transportedAxes": [
+    6.201187334059618e-16
+   ],
+   "lower": 1.4613058606524299e-12,
+   "upper": 5.595334444565509e-12,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 2.5887224221893268e-15,
+   "encodingRowError": 7.565888020255596e-15
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 1.5,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.9767391634673004e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.026753794177929346,
+   "oldBound": 1.2590781297062818e-18,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.25240265326544636,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.026753794177929356,
+   "oldBound": 5.1987226221150933e-17,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.3651369345754748,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.41448243652449285,
+    0.9100573112791962,
+    -2.1944365027050532e-14
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 4.917824141401154e-12,
+   "transportedAxes": [
+    5.1956390526299283e-17
+   ],
+   "lower": 1.6885762830530204e-12,
+   "upper": 4.91734205679897e-12,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14,
+   "discardedEncodingMass": 8.223476368658904e-16,
+   "encodingRowError": 1.2162461386329773e-16
+  },
+  "mixed": {
+   "cubic": 0.017929255723408106,
+   "oldBound": 0.17038855425326624,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.8579807136201015,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296737308477,
+    -0.9076385126351644,
+    -0.09774714138985302
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.1767425575626156e-11,
+   "transportedAxes": [
+    6.236488309336033e-16
+   ],
+   "lower": 3.0711566571526393e-12,
+   "upper": 1.176725504938289e-11,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 2.4330174376932523e-15,
+   "encodingRowError": 7.335386638385177e-15
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 2.0,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 1.2871938984915232e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.03618107548101216,
+   "oldBound": 3.909834699376297e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.4136582966501421,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.394884621840902e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.036181075481012154,
+   "oldBound": 3.9098347000008416e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.4449523414145785,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    2.008090197850004e-15,
+    0.910057311226592,
+    -0.4144824366399933
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 2.9864898748455104e-11,
+   "transportedAxes": [
+    8.756867559892949e-17
+   ],
+   "lower": 1.0256139980210416e-11,
+   "upper": 2.98653466951394e-11,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 4.3444398850081806e-16,
+   "encodingRowError": 7.1267227717466e-15
+  },
+  "mixed": {
+   "cubic": 0.008981345224197636,
+   "oldBound": 0.15457242419847478,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.4559635297913907,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296746184366,
+    -0.9076385125990387,
+    -0.09774714135461943
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 4.3405036075777614e-11,
+   "transportedAxes": [
+    4.658245424741357e-16
+   ],
+   "lower": 1.0800401250385867e-11,
+   "upper": 4.340581821795059e-11,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 2.2525926436645083e-15,
+   "encodingRowError": 3.946495907847236e-16
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 2.5,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 6.899986863828644e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.09818961662148451,
+   "oldBound": 2.5997464124905283e-18,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.9265301679012438,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.09818961662148452,
+   "oldBound": 9.949575753222668e-17,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 1.3404595383498032,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.41448243654889866,
+    0.9100573112680804,
+    1.2739727480745144e-15
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 2.913358790324061e-12,
+   "transportedAxes": [
+    3.721350912867334e-17
+   ],
+   "lower": 9.988201564767804e-13,
+   "upper": 2.9097669762572704e-12,
+   "accepted": true,
+   "signedError": 1.0658141036401503e-13,
+   "discardedEncodingMass": 2.4328977942894526e-16,
+   "encodingRowError": 5.164952802472547e-17
+  },
+  "mixed": {
+   "cubic": 0.033315251167690976,
+   "oldBound": 0.24092073715542395,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.181746383217157,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.4082129673930931,
+    -0.9076385126233922,
+    -0.09774714141560512
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 3.3577960290714914e-12,
+   "transportedAxes": [
+    2.008211291313693e-16
+   ],
+   "lower": 8.789619287313783e-13,
+   "upper": 3.357699769942146e-12,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 7.333340206784611e-16,
+   "encodingRowError": 7.151397529714387e-15
+  }
+ },
+ {
+  "name": "H3N_singlet_C3v",
+  "scale": 3.0,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.00040826112230263334,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.11043130928789929,
+   "oldBound": 5.488698477394865e-18,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 1.0441297777634078,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.1104313092878993,
+   "oldBound": 5.900366126291409e-17,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 1.5108875738295149,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.4144824365468493,
+    0.9100573112690141,
+    8.008640810336126e-15
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.3044027663555724e-12,
+   "transportedAxes": [
+    4.2816819100837005e-17
+   ],
+   "lower": 4.453360365338055e-13,
+   "upper": 1.3014151496167037e-12,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14,
+   "discardedEncodingMass": 2.4122271463517935e-16,
+   "encodingRowError": 9.450854812284581e-17
+  },
+  "mixed": {
+   "cubic": 0.03756049382707658,
+   "oldBound": 0.2579447079917932,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.4589914219776534,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.40821296739565766,
+    0.9076385126218787,
+    0.0977471414189493
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 1.994572909613801e-12,
+   "transportedAxes": [
+    1.2844623026972913e-16
+   ],
+   "lower": 5.312088052802498e-13,
+   "upper": 1.995189731698797e-12,
+   "accepted": true,
+   "signedError": 7.815970093361102e-14,
+   "discardedEncodingMass": 6.122557430661424e-16,
+   "encodingRowError": 1.3877787807814457e-16
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 0.5,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.3468286397255724e-07,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "raw": {
+   "cubic": 0.0019799625374270283,
+   "oldBound": 8.728230319088518e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.01867181767128742,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 6.255093177361809e-12,
+   "accepted": false
+  },
+  "coordinateAxes": [],
+  "pair": {
+   "cubic": 0.0019799625187601807,
+   "oldBound": 8.723809027993582e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.02700910557749825,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 6.7938516683067884e-12,
+   "accepted": false,
+   "discardedEncodingMass": 3.159815690380987e-14,
+   "encodingRowError": 4.3961812032802476e-14
+  },
+  "mixed": {
+   "cubic": 0.002048764633466992,
+   "oldBound": 0.4567593349976261,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.8318192616026248,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 6.700647035926682e-12,
+   "accepted": false,
+   "discardedEncodingMass": 8.186707605231658e-14,
+   "encodingRowError": 7.167790666562368e-14
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 0.7,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.475853252941306e-07,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "raw": {
+   "cubic": 0.001145578856424297,
+   "oldBound": 1.0020126362842092e-06,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.010805476397439307,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 6.545125715278627e-12,
+   "accepted": false
+  },
+  "coordinateAxes": [],
+  "pair": {
+   "cubic": 0.0011455788314780938,
+   "oldBound": 1.0014217642014516e-06,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.01562913260279465,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 7.359860117184258e-12,
+   "accepted": false,
+   "discardedEncodingMass": 3.251813472514719e-14,
+   "encodingRowError": 2.9835047959764444e-14
+  },
+  "mixed": {
+   "cubic": 0.0038731648156262633,
+   "oldBound": 0.22394818324894902,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.9592719885178418,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 7.376624755906641e-12,
+   "accepted": false,
+   "discardedEncodingMass": 4.3136636840648834e-14,
+   "encodingRowError": 5.832400534755422e-14
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 0.8,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.443087427333012e-07,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "raw": {
+   "cubic": 0.0003074858163829218,
+   "oldBound": 7.860440136758272e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.002903786261152636,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 2.377839082318839e-12,
+   "accepted": false
+  },
+  "coordinateAxes": [],
+  "pair": {
+   "cubic": 0.00030748586348761103,
+   "oldBound": 2.8457105525708353e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.004198746412137374,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 2.7420408608633262e-12,
+   "accepted": false,
+   "discardedEncodingMass": 2.1593253126003554e-14,
+   "encodingRowError": 5.73936819697654e-14
+  },
+  "mixed": {
+   "cubic": 0.003892686945023808,
+   "oldBound": 0.13249021654438062,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.5860036762879389,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 2.7734348563394906e-12,
+   "accepted": false,
+   "discardedEncodingMass": 7.444061134924494e-14,
+   "encodingRowError": 4.6885130326745905e-14
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 0.9,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.3854753433406586e-07,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "raw": {
+   "cubic": 0.002036096374856994,
+   "oldBound": 1.0577870353922232e-06,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.019202012642287405,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 1.623090615902878e-11,
+   "accepted": false
+  },
+  "coordinateAxes": [],
+  "pair": {
+   "cubic": 0.002036096450794855,
+   "oldBound": 1.059585554539246e-06,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.02777599935043602,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 2.025524875864243e-11,
+   "accepted": false,
+   "discardedEncodingMass": 1.7829903440226072e-14,
+   "encodingRowError": 1.498898661439485e-14
+  },
+  "mixed": {
+   "cubic": 0.005997970028559267,
+   "oldBound": 0.09889632738396596,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.39470986323000756,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 1.5780262404944956e-11,
+   "accepted": false,
+   "discardedEncodingMass": 3.8412727317548023e-14,
+   "encodingRowError": 1.8542133974064345e-14
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 1.0,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.3209842109063175e-07,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "C3v"
+  },
+  "raw": {
+   "cubic": 0.0038453304661120857,
+   "oldBound": 7.846744625685166e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.03626062766028172,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 3.58355373912371e-11,
+   "accepted": false
+  },
+  "coordinateAxes": [],
+  "pair": {
+   "cubic": 0.003845330577022491,
+   "oldBound": 3.170696774491409e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.052454400731963675,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 4.205700355032829e-11,
+   "accepted": false,
+   "discardedEncodingMass": 1.2533727606901582e-15,
+   "encodingRowError": 1.4516816568277413e-14
+  },
+  "mixed": {
+   "cubic": 0.002782929365371246,
+   "oldBound": 0.0781018377076294,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.43666355019483727,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 4.329843997447416e-11,
+   "accepted": false,
+   "discardedEncodingMass": 3.81999661937249e-15,
+   "encodingRowError": 7.381248390281314e-15
+  },
+  "broken": {
+   "cubic": 0.0038453304661120857,
+   "oldBound": 3.7224401274811815e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.03697937416170796,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 29,
+   "globalLower": 3.389093720289685e-09,
+   "accepted": false
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 1.2,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 2.3591267961364792e-07,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.00724199444795648,
+   "oldBound": 5.918537753608796e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.08276705198476234,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.007241986058188607,
+   "oldBound": 5.666839583637714e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.08902011520396919,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    -0.9100573112696245,
+    0.4144824365455084,
+    1.3911430843405739e-14
+   ],
+   "method": "plane0",
+   "checks": 8,
+   "score": 1.064860005728363e-14,
+   "transportedAxes": [
+    6.467035799992134e-16
+   ],
+   "lower": 1.996062168694291e-15,
+   "upper": 8.159227334138462e-15,
+   "accepted": true,
+   "signedError": 9.947598300641403e-14,
+   "discardedEncodingMass": 2.8819988268991875e-14,
+   "encodingRowError": 2.8421792515319864e-14
+  },
+  "mixed": {
+   "cubic": 0.00323821742088144,
+   "oldBound": 0.20355277811888534,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.9662563217438164,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.57916727841361,
+    -0.34026193504209834,
+    0.7408016463105214
+   ],
+   "method": "plane0",
+   "checks": 7,
+   "score": 2.6434475268455326e-14,
+   "transportedAxes": [
+    1.0869638678560513e-15
+   ],
+   "lower": 1.0235787400971757e-14,
+   "upper": 3.216533649071147e-14,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14,
+   "discardedEncodingMass": 3.1272117599449867e-14,
+   "encodingRowError": 2.843775562255679e-14
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 1.5,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 1.9117955218916904e-07,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.01079535297676861,
+   "oldBound": 7.625018760164703e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.12337682544890427,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.8474111129762605e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.010795328513884463,
+   "oldBound": 7.625016308578679e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.13269764995552288,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    0.9100573112696246,
+    -0.41448243654550854,
+    -7.913668265487156e-15
+   ],
+   "method": "plane0",
+   "checks": 12,
+   "score": 1.3777173846207802e-14,
+   "transportedAxes": [
+    1.7430919452082744e-16
+   ],
+   "lower": 1.6806242133277398e-15,
+   "upper": 6.867043305836142e-15,
+   "accepted": true,
+   "signedError": 1.5631940186722204e-13,
+   "discardedEncodingMass": 2.4085611509465396e-14,
+   "encodingRowError": 2.1316473532854768e-14
+  },
+  "mixed": {
+   "cubic": 0.0027380209619154404,
+   "oldBound": 0.32386776237281095,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.483261450075223,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.5791672784136508,
+    0.34026193504207697,
+    -0.7408016463104995
+   ],
+   "method": "plane0",
+   "checks": 12,
+   "score": 9.516692989208764e-15,
+   "transportedAxes": [
+    6.449342701117201e-16
+   ],
+   "lower": 1.2799237378401178e-15,
+   "upper": 4.441031538703648e-15,
+   "accepted": true,
+   "signedError": 1.5631940186722204e-13,
+   "discardedEncodingMass": 2.5620842524377158e-14,
+   "encodingRowError": 2.1348374457108577e-14
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 2.0,
+  "active": [
+   2,
+   3,
+   4
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 1.8551990876858326e-07,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.009961795797363705,
+   "oldBound": 6.350094308045246e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.1138513945106816,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.009961789118479843,
+   "oldBound": 6.466321193554818e-07,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.12245305883683784,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    -0.910057311269369,
+    0.4144824365460698
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 5.221653613463457e-14,
+   "transportedAxes": [
+    2.4781172943819033e-16
+   ],
+   "lower": 1.67736434642898e-14,
+   "upper": 4.907330203394744e-14,
+   "accepted": true,
+   "signedError": 2.1316282072803006e-13,
+   "discardedEncodingMass": 9.940736367270136e-15,
+   "encodingRowError": 1.427308861804311e-14
+  },
+  "mixed": {
+   "cubic": 0.005629967920926324,
+   "oldBound": 0.5510452050932295,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.7979526074921606,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.408212967394777,
+    0.9076385126224,
+    0.0977471414177828
+   ],
+   "method": "plane0",
+   "checks": 13,
+   "score": 2.7456335816022914e-15,
+   "transportedAxes": [
+    7.669221626352986e-16
+   ],
+   "lower": 5.064666812905383e-16,
+   "upper": 3.370229206426131e-15,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13,
+   "discardedEncodingMass": 1.1591666211965834e-14,
+   "encodingRowError": 1.4504022982642084e-14
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 2.5,
+  "active": [
+   5,
+   6,
+   7
+  ],
+  "chosen": [
+   6,
+   7
+  ],
+  "gap": 7.016493981382155e-07,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.05628985683068013,
+   "oldBound": 1.4435568647812444e-06,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.6433192052140672,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 2,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14
+  },
+  "coordinateAxes": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.056289880406718555,
+   "oldBound": 1.4522481132050207e-06,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.6919208111590867,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    -2.085972481285888e-18,
+    0.9100573112696245,
+    -0.4144824365455087
+   ],
+   "method": "plane0",
+   "checks": 10,
+   "score": 3.997776404130922e-15,
+   "transportedAxes": [
+    5.882579088362089e-17
+   ],
+   "lower": 2.7161190605833048e-17,
+   "upper": 1.16292634108967e-16,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14,
+   "discardedEncodingMass": 2.882781940343486e-16,
+   "encodingRowError": 5.948880471667422e-17
+  },
+  "mixed": {
+   "cubic": 0.043676564436904375,
+   "oldBound": 0.1328362381470513,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.7262715368707013,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.4082129673027581,
+    -0.9076385126544531,
+    -0.09774714150444644
+   ],
+   "method": "eigen0",
+   "checks": 5,
+   "score": 9.267008427987777e-11,
+   "transportedAxes": [
+    2.0519113343330625e-16
+   ],
+   "lower": 2.306180088583547e-11,
+   "upper": 9.267535317680033e-11,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14,
+   "discardedEncodingMass": 1.204873874283141e-15,
+   "encodingRowError": 1.4361775657611986e-14
+  }
+ },
+ {
+  "name": "H3O+_singlet_C3v",
+  "scale": 3.0,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 1.785344171878478e-05,
+  "pointGroup": {
+   "groupname": "Cs",
+   "topgroup": "Cs"
+  },
+  "raw": {
+   "cubic": 0.057958807061013175,
+   "oldBound": 5.393754627313597e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.6625568212764195,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.05795880706101317,
+   "oldBound": 5.393754626489126e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.7126765572106082,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    -0.9100573112399353,
+    0.414482436610696,
+    1.979476534803577e-15
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 3.300597815891759e-11,
+   "transportedAxes": [
+    8.479809499140328e-17
+   ],
+   "lower": 1.1334706727948282e-11,
+   "upper": 3.3001608632102324e-11,
+   "accepted": true,
+   "signedError": 9.947598300641403e-14,
+   "discardedEncodingMass": 3.3663706523344013e-16,
+   "encodingRowError": 5.495041542017548e-17
+  },
+  "mixed": {
+   "cubic": 0.01551310348224581,
+   "oldBound": 0.32115852308514703,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.4559726035465923,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.5791672783749705,
+    -0.3402619351281027,
+    0.7408016463012266
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 7.191799586414582e-11,
+   "transportedAxes": [
+    4.0443595161629357e-16
+   ],
+   "lower": 1.2391906706840624e-11,
+   "upper": 7.192092263155165e-11,
+   "accepted": true,
+   "signedError": 9.947598300641403e-14,
+   "discardedEncodingMass": 9.977234967026294e-16,
+   "encodingRowError": 2.0144476364780672e-16
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 0.5,
+  "active": [
+   0,
+   1,
+   2
+  ],
+  "chosen": [
+   0,
+   1
+  ],
+  "gap": 0.4478013895344324,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.5341992410256735,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.661338147750939e-16
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.02632608596078066,
+   "oldBound": 5.1042201887307836e-17,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.8655419470205575,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "method": "coordinate",
+   "checks": 3,
+   "score": 0.0,
+   "transportedAxes": [
+    7.230576853693239e-17,
+    7.230576853693239e-17,
+    0.0
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.771561172376096e-16,
+   "discardedEncodingMass": 9.922618282587337e-16,
+   "encodingRowError": 6.800116025829084e-16
+  },
+  "mixed": {
+   "cubic": 0.04049377632008769,
+   "oldBound": 0.11093864302449391,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 3.3379121834823104,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.5791672784136439,
+    0.3402619350420979,
+    -0.7408016463104948
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 8.560860353945543e-16,
+   "transportedAxes": [
+    4.634294694812217e-16,
+    2.843356111225937e-16,
+    2.9796100385143596e-16
+   ],
+   "lower": 2.6940116716674727e-16,
+   "upper": 9.520768197628894e-16,
+   "accepted": true,
+   "signedError": 8.881784197001252e-16,
+   "discardedEncodingMass": 1.8600572471161314e-15,
+   "encodingRowError": 9.11380346191315e-16
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 0.7,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.27261096926442296,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.7409116506992558,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.1102230246251565e-15
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.040511100063816814,
+   "oldBound": 0.3638455450187755,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.2055018837078755,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    3.600913077549475e-17,
+    3.600913077549475e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.881784197001252e-16,
+   "discardedEncodingMass": 1.148115890553525e-15,
+   "encodingRowError": 4.787836793695988e-16
+  },
+  "mixed": {
+   "cubic": 0.03321629452009013,
+   "oldBound": 0.14341542853878134,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.39508893953983,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.4082129673947887,
+    -0.9076385126223947,
+    -0.09774714141778276
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 4.801714581503802e-15,
+   "transportedAxes": [
+    1.7751834245517628e-16,
+    2.1972115274268195e-16,
+    1.1363742509571977e-16
+   ],
+   "lower": 1.0429767872302248e-15,
+   "upper": 4.935583433747165e-15,
+   "accepted": true,
+   "signedError": 8.881784197001252e-16,
+   "discardedEncodingMass": 2.0016540508427383e-15,
+   "encodingRowError": 7.78023478975598e-16
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 0.8,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.21537975482738902,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.8406331758110765,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.881784197001252e-16
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.048417345200418724,
+   "oldBound": 0.3073020510144801,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.212344958882114,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    5.30812971879046e-17,
+    5.30812971879046e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.881784197001252e-16,
+   "discardedEncodingMass": 8.851426536171658e-16,
+   "encodingRowError": 4.458239333260394e-16
+  },
+  "mixed": {
+   "cubic": 0.03334376571203492,
+   "oldBound": 0.17386666708039014,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.2571119451388024,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296739478646,
+    -0.9076385126223963,
+    -0.09774714141777954
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.3158558404290375e-15,
+   "transportedAxes": [
+    1.955301181477525e-16,
+    2.1542291351368395e-16,
+    6.384858375950277e-17
+   ],
+   "lower": 4.800678024801658e-16,
+   "upper": 2.22008555921812e-15,
+   "accepted": true,
+   "signedError": 1.3322676295501878e-15,
+   "discardedEncodingMass": 1.6886448836461732e-15,
+   "encodingRowError": 5.9761223747401e-16
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 0.9,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.17420496906483707,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.693351104581138,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.5543122344752192e-15
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.16643070083725967,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.1446202592040817,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.99580362521297e-17,
+    2.99580362521297e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.661338147750939e-16,
+   "discardedEncodingMass": 8.15252271073319e-16,
+   "encodingRowError": 4.787836793695988e-16
+  },
+  "mixed": {
+   "cubic": 0.04383919060418122,
+   "oldBound": 0.06700356635630841,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.6482386578701058,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    -0.40821296739478574,
+    -0.9076385126223969,
+    -0.097747141417778
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.0321604682062002e-15,
+   "transportedAxes": [
+    1.6371584323900616e-16,
+    1.5330701601017876e-16,
+    7.786288301725782e-17
+   ],
+   "lower": 2.667204005335644e-16,
+   "upper": 1.0636803675702693e-15,
+   "accepted": true,
+   "signedError": 1.3322676295501878e-15,
+   "discardedEncodingMass": 1.3625274580743741e-15,
+   "encodingRowError": 6.197299617927143e-16
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 1.0,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.14252134847552944,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.744349473667323,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.661338147750939e-16
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.1786722538577868,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.2288110336280715,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    3.205627940052126e-17,
+    3.205627940052126e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 2.220446049250313e-15,
+   "discardedEncodingMass": 9.818399348757167e-16,
+   "encodingRowError": 5.551115123125783e-16
+  },
+  "mixed": {
+   "cubic": 0.03495559284829852,
+   "oldBound": 0.23251606377529316,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.2860227108223707,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296739478435,
+    -0.9076385126223971,
+    -0.09774714141777748
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.8275992658421956e-16,
+   "transportedAxes": [
+    1.9724570368204995e-16,
+    1.4019100185363206e-16,
+    5.4399314623823475e-17
+   ],
+   "lower": 5.66228307935214e-17,
+   "upper": 1.9562739809300892e-16,
+   "accepted": true,
+   "signedError": 1.9984014443252818e-15,
+   "discardedEncodingMass": 1.6987821739589126e-15,
+   "encodingRowError": 6.687358999890591e-16
+  },
+  "broken": {
+   "cubic": 0.0,
+   "oldBound": 6.82839828522207e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.7446507886361139,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 33,
+   "globalLower": 9.417280850642609e-07,
+   "accepted": false
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 1.2,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.09614878270834404,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 1.7584969599650644,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.881784197001252e-16
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.2031424430885284,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 1.3971037476475385,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.4472049643396134e-17,
+    2.4472049643396134e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.661338147750939e-16,
+   "discardedEncodingMass": 9.82666639032237e-16,
+   "encodingRowError": 4.371503159461554e-16
+  },
+  "mixed": {
+   "cubic": 0.03844197335080725,
+   "oldBound": 0.27708856387105973,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.4549223787604717,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.4082129673947862,
+    -0.9076385126223968,
+    -0.09774714141777772
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.5178830414797062e-15,
+   "transportedAxes": [
+    1.7353168556841604e-16,
+    1.467484391949997e-16,
+    5.317766950634525e-17
+   ],
+   "lower": 4.784874661399218e-16,
+   "upper": 1.5658742482747572e-15,
+   "accepted": true,
+   "signedError": 8.881784197001252e-16,
+   "discardedEncodingMass": 1.613563883201552e-15,
+   "encodingRowError": 5.759281940243e-16
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 1.5,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.055343241050676006,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 1.9539008007430507,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 2.4424906541753444e-15
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.07411738068937479,
+   "oldBound": 0.2881118268509601,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.632879483879091,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.5533879725921473e-17,
+    2.5533879725921473e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.5543122344752192e-15,
+   "discardedEncodingMass": 9.045227674503442e-16,
+   "encodingRowError": 4.510281037539698e-16
+  },
+  "mixed": {
+   "cubic": 0.04393735221715825,
+   "oldBound": 0.36533257581199624,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.7307754499829793,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.4082129673947848,
+    -0.9076385126223977,
+    -0.0977471414177774
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.8406096919120216e-16,
+   "transportedAxes": [
+    1.7623412986003234e-16,
+    1.0741015534939945e-16,
+    7.658466323262189e-17
+   ],
+   "lower": 3.857421132457463e-17,
+   "upper": 1.9560519612903036e-16,
+   "accepted": true,
+   "signedError": 1.1102230246251565e-15,
+   "discardedEncodingMass": 1.49104903771069e-15,
+   "encodingRowError": 6.227657278756737e-16
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 2.0,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.03130994641852447,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 2.1071155999887154,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.661338147750939e-16
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.07688249746989659,
+   "oldBound": 0.33102336517700814,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.866320101692173,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    3.861254827391127e-17,
+    3.861254827391127e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.1102230246251565e-15,
+   "discardedEncodingMass": 1.1064147644943012e-15,
+   "encodingRowError": 4.371503159461554e-16
+  },
+  "mixed": {
+   "cubic": 0.048785543513518374,
+   "oldBound": 0.4222874121509175,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.9940941040240157,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296739478574,
+    -0.9076385126223968,
+    -0.09774714141777781
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.0779818837857178e-15,
+   "transportedAxes": [
+    1.7422069314614615e-16,
+    1.4524018378028445e-16,
+    6.64131629996042e-17
+   ],
+   "lower": 6.085074098095605e-16,
+   "upper": 2.0189155249220456e-15,
+   "accepted": true,
+   "signedError": 8.881784197001252e-16,
+   "discardedEncodingMass": 1.905500352978088e-15,
+   "encodingRowError": 5.676882575134101e-16
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 2.5,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.02434658279632229,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 2.1770668246366145,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.661338147750939e-16
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.07864535391593935,
+   "oldBound": 0.3495545603452339,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 2.983144334405993,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.336740169478076e-17,
+    2.336740169478076e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.3322676295501878e-15,
+   "discardedEncodingMass": 5.422586873105007e-16,
+   "encodingRowError": 4.475586568020162e-16
+  },
+  "mixed": {
+   "cubic": 0.050829754642424924,
+   "oldBound": 0.3406380817585288,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 3.1105278718355107,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.4082129673947854,
+    -0.9076385126223963,
+    -0.09774714141777786
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.3548329085298914e-15,
+   "transportedAxes": [
+    1.7732964964130677e-16,
+    1.5312504964106953e-16,
+    5.2198981682401756e-17
+   ],
+   "lower": 6.168195295755951e-16,
+   "upper": 2.2595381998517426e-15,
+   "accepted": true,
+   "signedError": 1.3322676295501878e-15,
+   "discardedEncodingMass": 1.1978797578015398e-15,
+   "encodingRowError": 4.49293380277993e-16
+  }
+ },
+ {
+  "name": "H4_singlet_D4h",
+  "scale": 3.0,
+  "active": [
+   1,
+   2,
+   3
+  ],
+  "chosen": [
+   2,
+   3
+  ],
+  "gap": 0.0204137398123303,
+  "pointGroup": {
+   "groupname": "D2h",
+   "topgroup": "D4h"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 2.2209931581188322,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.3322676295501878e-15
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.079824707238481,
+   "oldBound": 0.36108569947470337,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 3.0571274289933554,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    2.0476316371863476e-17,
+    2.0476316371863476e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 6.661338147750939e-16,
+   "discardedEncodingMass": 9.800213658913097e-16,
+   "encodingRowError": 3.95516952522712e-16
+  },
+  "mixed": {
+   "cubic": 0.05208624757044254,
+   "oldBound": 0.35962977741328,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 3.1826984948255927,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.40821296739478885,
+    -0.9076385126223953,
+    -0.09774714141777739
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 6.956512189210118e-15,
+   "transportedAxes": [
+    1.700331839024109e-16,
+    1.705445827059089e-16,
+    5.42703649174374e-17
+   ],
+   "lower": 2.6353681750574602e-15,
+   "upper": 6.960590984583735e-15,
+   "accepted": true,
+   "signedError": 1.5543122344752192e-15,
+   "discardedEncodingMass": 1.70770832399634e-15,
+   "encodingRowError": 5.811323644522304e-16
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 0.5,
+  "active": [
+   6,
+   7,
+   8
+  ],
+  "chosen": [
+   7,
+   8
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 3.162153079066294e-15,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 6.171650492246629e-15,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    9.724243584654235e-16,
+    9.724243584654235e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14,
+   "discardedEncodingMass": 7.21064572450634e-15,
+   "encodingRowError": 6.954563651616689e-15
+  },
+  "mixed": {
+   "cubic": 0.004667329191018902,
+   "oldBound": 9.528943414249737e-13,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 4.647855028516813,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.5791672784136419,
+    -0.34026193504210134,
+    0.7408016463104952
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.708182206794362e-14,
+   "transportedAxes": [
+    3.5626716539906293e-16,
+    4.885881006417733e-16,
+    3.7480270489673564e-16
+   ],
+   "lower": 1.8901175795118257e-15,
+   "upper": 1.0443192947378182e-14,
+   "accepted": true,
+   "signedError": 1.2789769243681803e-13,
+   "discardedEncodingMass": 2.0579783537033602e-15,
+   "encodingRowError": 4.137315490204685e-16
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 0.7,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 1.548364611129013e-15,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.7053025658242404e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 9.476570368850792e-15,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 7.724337416921586e-14,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 9.476570368850792e-15,
+   "transportedAxes": [
+    1.0477416837170922e-16,
+    1.0477416837170922e-16,
+    0.0
+   ],
+   "lower": 4.740019907901373e-15,
+   "upper": 9.476570368850792e-15,
+   "accepted": true,
+   "signedError": 1.8474111129762605e-13,
+   "discardedEncodingMass": 7.725039152834759e-16,
+   "encodingRowError": 1.9081958235744878e-16
+  },
+  "mixed": {
+   "cubic": 0.0007097575871880339,
+   "oldBound": 1.4971024256964716e-13,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 1.6029680262579726,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.6769731088843437,
+    -0.04309766328993114,
+    0.7347448545355144
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.6671559965875105e-14,
+   "transportedAxes": [
+    1.509581906374514e-15,
+    1.0404204202289874e-15,
+    1.0202601201903704e-15
+   ],
+   "lower": 5.406029100231267e-15,
+   "upper": 1.5725035366439718e-14,
+   "accepted": true,
+   "signedError": 1.7053025658242404e-13,
+   "discardedEncodingMass": 3.814738238835935e-15,
+   "encodingRowError": 1.448927783309628e-14
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 0.8,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   3,
+   4
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 5.451988067355679e-16,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 5.684341886080802e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 4.6669017856564615e-15,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    7.353314936805676e-16,
+    7.353314936805676e-16,
+    0.0
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 5.9058803506541585e-15,
+   "encodingRowError": 5.517206529181555e-15
+  },
+  "mixed": {
+   "cubic": 0.0019052866624433315,
+   "oldBound": 1.161735270230338e-13,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 1.0048381656608634,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.24262205405178813,
+    -0.9650253478034161,
+    0.09930063939667008
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.7604220992349937e-14,
+   "transportedAxes": [
+    6.989111919411499e-16,
+    6.256597617942868e-16,
+    4.3214786174466595e-16
+   ],
+   "lower": 6.0702083700672875e-15,
+   "upper": 2.875804180547834e-14,
+   "accepted": true,
+   "signedError": 2.842170943040401e-14,
+   "discardedEncodingMass": 3.315498925548382e-15,
+   "encodingRowError": 1.4741269711387962e-14
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 0.9,
+  "active": [
+   3,
+   4,
+   5
+  ],
+  "chosen": [
+   4,
+   5
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 2.944073556372067e-15,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 2.5608284537702582e-14,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 2.0873152399470945e-13,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    4.937832703947889e-17,
+    4.937832703947889e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 9.947598300641403e-14,
+   "discardedEncodingMass": 5.079486950105476e-16,
+   "encodingRowError": 2.1489620972812386e-16
+  },
+  "mixed": {
+   "cubic": 0.004259420363824176,
+   "oldBound": 9.416795382045987e-14,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.44502229985667235,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.39489737153886184,
+    -0.9120917670748628,
+    -0.11020287830157549
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.0443035325380379e-14,
+   "transportedAxes": [
+    1.2016890699637426e-15,
+    7.99732862095528e-16,
+    8.139275744252673e-16
+   ],
+   "lower": 2.7723242020883516e-15,
+   "upper": 1.3319287307780446e-14,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 3.599788381877106e-15,
+   "encodingRowError": 1.452799740318117e-14
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 1.0,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   4,
+   5
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 5.451988067355679e-16,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 7.3928958193343e-15,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    1.1964404882373474e-15,
+    1.1964404882373474e-15,
+    0.0
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14,
+   "discardedEncodingMass": 8.5602842745735e-15,
+   "encodingRowError": 8.112607599144946e-15
+  },
+  "mixed": {
+   "cubic": 0.001421440451307561,
+   "oldBound": 0.10957309336602646,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.47071822654948414,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.6026801775173952,
+    -0.2850325902121819,
+    0.7453408791583457
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.515280956265741e-14,
+   "transportedAxes": [
+    7.201572191124371e-16,
+    6.959976769424709e-16,
+    3.122935007295904e-16
+   ],
+   "lower": 5.811614289527654e-15,
+   "upper": 1.3607021957482625e-14,
+   "accepted": true,
+   "signedError": 1.2789769243681803e-13,
+   "discardedEncodingMass": 3.1704782028907363e-15,
+   "encodingRowError": 1.44504633953213e-14
+  },
+  "broken": {
+   "cubic": 0.0,
+   "oldBound": 9.142955152547074e-05,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.000798840840729616,
+   "pair": [
+    0,
+    1
+   ],
+   "axis": null,
+   "method": "fallback",
+   "checks": 33,
+   "globalLower": 5.620989139637836e-11,
+   "accepted": false
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 1.2,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 3.5110803153770576e-15,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 1.4107318248218775e-14,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 1.1521242288773633e-13,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    3.510587262572099e-17,
+    3.510587262572099e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14,
+   "discardedEncodingMass": 5.482209870054007e-16,
+   "encodingRowError": 1.2945679253807992e-16
+  },
+  "mixed": {
+   "cubic": 0.0005812986067969501,
+   "oldBound": 0.027906991853682058,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.12258398175072222,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.5791672784135431,
+    -0.3402619350420172,
+    0.7408016463106109
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.408920723144913e-14,
+   "transportedAxes": [
+    4.405920296249606e-16,
+    4.4359063096371484e-16,
+    2.1062264883765872e-16
+   ],
+   "lower": 4.453374032556018e-15,
+   "upper": 1.352752647792427e-14,
+   "accepted": true,
+   "signedError": 7.105427357601002e-14,
+   "discardedEncodingMass": 2.9499514810071847e-15,
+   "encodingRowError": 1.440888424200648e-14
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 1.5,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 2.3552588450976536e-15,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 8.526512829121202e-14
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 3.016455819854492e-14,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 2.1537872185980122e-13,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    1.0139613224068045e-16,
+    1.0139613224068045e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 9.947598300641403e-14,
+   "discardedEncodingMass": 6.577471832342838e-16,
+   "encodingRowError": 1.4865927004789773e-16
+  },
+  "mixed": {
+   "cubic": 0.00024148163011472582,
+   "oldBound": 3.0335967290971206e-13,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.49546721065964816,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.579167278413636,
+    -0.3402619350420961,
+    0.7408016463105018
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 7.578139504804682e-15,
+   "transportedAxes": [
+    8.614185700554767e-16,
+    8.121874382104286e-16,
+    4.092424370381403e-16
+   ],
+   "lower": 1.4874939757246895e-15,
+   "upper": 3.3575699952843392e-15,
+   "accepted": true,
+   "signedError": 9.947598300641403e-14,
+   "discardedEncodingMass": 2.5453475590263286e-15,
+   "encodingRowError": 1.4508305581223402e-14
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 2.0,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 3.162153079066294e-15,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.1368683772161603e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 1.1042485805928353e-14,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 9.01133194414037e-14,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    4.7764405835573514e-17,
+    4.7764405835573514e-17
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.7053025658242404e-13,
+   "discardedEncodingMass": 3.9315086115348186e-16,
+   "encodingRowError": 1.0227555462015772e-16
+  },
+  "mixed": {
+   "cubic": 7.146946452162775e-05,
+   "oldBound": 1.2540560311597617e-12,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 0.40008631561769925,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.5791672784136888,
+    0.3402619350421089,
+    -0.740801646310455
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.0219069474247675e-14,
+   "transportedAxes": [
+    8.992155265981764e-16,
+    8.419101932705906e-16,
+    4.888270553307567e-16
+   ],
+   "lower": 6.703249831477178e-15,
+   "upper": 1.6211175800458856e-14,
+   "accepted": true,
+   "signedError": 1.9895196601282805e-13,
+   "discardedEncodingMass": 2.470478316818521e-15,
+   "encodingRowError": 4.545382082873917e-16
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 2.5,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 2.4424906541753444e-15,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.2789769243681803e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 4.011843271075485e-15,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 3.631672831968377e-14,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    1.317131259581081e-15,
+    1.317131259581081e-15
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 1.5631940186722204e-13,
+   "discardedEncodingMass": 4.6798778811879474e-15,
+   "encodingRowError": 4.052906753091501e-15
+  },
+  "mixed": {
+   "cubic": 4.9006853640618246e-05,
+   "oldBound": 0.046354609528381475,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.19448321574233532,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    -0.5791672784136777,
+    0.34026193504212343,
+    -0.7408016463104572
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 1.2459000844899926e-14,
+   "transportedAxes": [
+    5.69032790563562e-16,
+    4.747038084577125e-16,
+    2.646758448837444e-16
+   ],
+   "lower": 2.8790305474854614e-15,
+   "upper": 8.432646974943291e-15,
+   "accepted": true,
+   "signedError": 1.8474111129762605e-13,
+   "discardedEncodingMass": 2.0323454426535506e-15,
+   "encodingRowError": 1.4591762043450474e-14
+  }
+ },
+ {
+  "name": "N2_singlet_Dooh",
+  "scale": 3.0,
+  "active": [
+   4,
+   5,
+   6
+  ],
+  "chosen": [
+   5,
+   6
+  ],
+  "gap": 0.0,
+  "pointGroup": {
+   "groupname": "Dooh",
+   "topgroup": "Dooh"
+  },
+  "raw": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 3.3366166972216756e-15,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 3.268496584496461e-13
+  },
+  "coordinateAxes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pair": {
+   "cubic": 0.0,
+   "oldBound": 0.0,
+   "oldAccepted": true,
+   "samePlaneAllAngles": 4.5142461197705025e-15,
+   "pair": [
+    1,
+    2
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "method": "coordinate",
+   "checks": 1,
+   "score": 0.0,
+   "transportedAxes": [
+    0.0,
+    7.191768281455489e-16,
+    7.191768281455489e-16
+   ],
+   "lower": 0.0,
+   "upper": 0.0,
+   "accepted": true,
+   "signedError": 3.268496584496461e-13,
+   "discardedEncodingMass": 5.438062610239787e-15,
+   "encodingRowError": 5.0943490967347704e-15
+  },
+  "mixed": {
+   "cubic": 1.8594147708744787e-05,
+   "oldBound": 0.02143159477568946,
+   "oldAccepted": false,
+   "samePlaneAllAngles": 0.08985208759865157,
+   "pair": [
+    0,
+    2
+   ],
+   "axis": [
+    0.5791672784138899,
+    -0.34026193504220714,
+    0.7408016463102527
+   ],
+   "method": "eigen0",
+   "checks": 4,
+   "score": 2.798998012532028e-14,
+   "transportedAxes": [
+    5.364625103777331e-16,
+    5.808704499307172e-16,
+    4.04930493779767e-16
+   ],
+   "lower": 8.863321481742152e-15,
+   "upper": 2.287236631950851e-14,
+   "accepted": true,
+   "signedError": 3.268496584496461e-13,
+   "discardedEncodingMass": 1.8071051941767656e-15,
+   "encodingRowError": 1.45127796092508e-14
+  }
+ }
+]

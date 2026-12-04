@@ -1,0 +1,12 @@
+{
+  "stage": "after-discovery-before-holdout",
+  "sources": {
+    "routes.py": "e8726a8c82781c26d1e602b5a5472e10cce761259c1a434c96be5d286b80d1cc",
+    "corpus.py": "ad46e1a5c081d63785720a6b087fd63e12bf3d348e9fcb91306080a047a41329",
+    "frozen-worker.mjs": "967c155159485d41011a4b7472a846bec52e2111a4271b172dbd346244069e3d",
+    "frozen-gram.mjs": "3f87e80dc0731fdd1813b9f3a528f6e2e9c4d60bbfb4a3dfb818ec97715cff8e"
+  },
+  "domain_fallback": "Wave: orthogonality flag or native polyphase. Chemistry: real symmetric dense ED below 64 rows, otherwise use floating Walsh synthesis, roundoff-scale connected components and block ED.",
+  "controls": "Recover a row-permuted bank, reject one broken row, disallow zeroing a coupling on the strict path, bound the effect of dropping a small coupling, and check all sorted singular values under all 16 gain pairs.",
+  "repair_scope": "Two coefficient planes only. No claim for arbitrary independent Pauli or tap updates."
+}

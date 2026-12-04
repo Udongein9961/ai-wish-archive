@@ -1,0 +1,146 @@
+{
+  "numpy": "2.3.5",
+  "python": "3.12.14",
+  "lapack": {
+    "name": "scipy-openblas",
+    "found": true,
+    "version": "0.3.30",
+    "detection method": "pkgconfig",
+    "include directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-q7k2ejt3/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include",
+    "lib directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-q7k2ejt3/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib",
+    "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+    "pc file directory": "D:/a/numpy-release/numpy-release/.openblas"
+  },
+  "threadRequest": 1,
+  "comparisons": [
+    {
+      "seed": 71,
+      "size": 16,
+      "buildMs": 0.3364000003784895,
+      "svdMedianMs": 0.01920000067912042,
+      "samplesMs": [
+        0.04779999653692357,
+        0.01920000067912042,
+        0.014999997802078724
+      ],
+      "maxAbsoluteSquaredError": 8.526512829121202e-14,
+      "normalizedError": 5.26327952414889e-16
+    },
+    {
+      "seed": 71,
+      "size": 256,
+      "buildMs": 27.010300000256393,
+      "svdMedianMs": 3.7067000012029894,
+      "samplesMs": [
+        3.712199999426957,
+        3.6545000002661254,
+        3.7067000012029894
+      ],
+      "maxAbsoluteSquaredError": 6.821210263296962e-12,
+      "normalizedError": 3.3718290970326058e-15
+    },
+    {
+      "seed": 71,
+      "size": 1024,
+      "buildMs": 1323.7048000009963,
+      "svdMedianMs": 155.6921000010334,
+      "samplesMs": [
+        155.05210000264924,
+        155.6921000010334,
+        156.6646999999648
+      ],
+      "maxAbsoluteSquaredError": 7.639755494892597e-11,
+      "normalizedError": 3.750677743086355e-15
+    },
+    {
+      "seed": 331,
+      "size": 16,
+      "buildMs": 0.44519999937620014,
+      "svdMedianMs": 0.015699999494245276,
+      "samplesMs": [
+        0.021500000002561137,
+        0.015699999494245276,
+        0.014199998986441642
+      ],
+      "maxAbsoluteSquaredError": 8.526512829121202e-14,
+      "normalizedError": 4.736951571734001e-16
+    },
+    {
+      "seed": 331,
+      "size": 256,
+      "buildMs": 28.154300001915544,
+      "svdMedianMs": 3.6557999992510304,
+      "samplesMs": [
+        3.6559000000124797,
+        3.538799999660114,
+        3.6557999992510304
+      ],
+      "maxAbsoluteSquaredError": 6.821210263296962e-12,
+      "normalizedError": 2.9644546993902486e-15
+    },
+    {
+      "seed": 331,
+      "size": 1024,
+      "buildMs": 1389.3796999982442,
+      "svdMedianMs": 154.05989999999292,
+      "samplesMs": [
+        156.08419999989565,
+        153.99400000023888,
+        154.05989999999292
+      ],
+      "maxAbsoluteSquaredError": 1.4915713109076023e-10,
+      "normalizedError": 3.714997038375099e-15
+    },
+    {
+      "seed": 991,
+      "size": 16,
+      "buildMs": 0.48489999971934594,
+      "svdMedianMs": 0.014799999917158857,
+      "samplesMs": [
+        0.02220000169472769,
+        0.014799999917158857,
+        0.012600001355167478
+      ],
+      "maxAbsoluteSquaredError": 1.9895196601282805e-13,
+      "normalizedError": 1.1703056824284003e-15
+    },
+    {
+      "seed": 991,
+      "size": 256,
+      "buildMs": 24.85510000042268,
+      "svdMedianMs": 3.449299998464994,
+      "samplesMs": [
+        3.4754000007524155,
+        3.449299998464994,
+        3.420099998038495
+      ],
+      "maxAbsoluteSquaredError": 1.318767317570746e-11,
+      "normalizedError": 3.8890218742870716e-15
+    },
+    {
+      "seed": 991,
+      "size": 1024,
+      "buildMs": 1342.694200000551,
+      "svdMedianMs": 156.33639999941806,
+      "samplesMs": [
+        156.99490000042715,
+        156.33639999941806,
+        154.73109999948065
+      ],
+      "maxAbsoluteSquaredError": 1.418811734765768e-10,
+      "normalizedError": 1.1445722287558633e-14
+    }
+  ],
+  "h2SingularValues": [
+    0.4527991241236442,
+    0.7056,
+    0.888,
+    1.145599124123644
+  ],
+  "alamoutiVerified": true,
+  "complexPhaseCounterexample": true,
+  "maxSingularValueErrorsAfterDeletion": {
+    "hiddenFilter": 3.999586100923402,
+    "h2": 0.020999124123644197
+  }
+}

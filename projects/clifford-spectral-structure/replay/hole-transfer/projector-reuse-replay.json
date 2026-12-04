@@ -1,0 +1,32 @@
+{
+  "ReCirq_H8_bond_distance_2.1@shift": {
+    "interval": 8,
+    "observed": 3.687504260398246e-09,
+    "choleskyError": 8.366428671413537e-16
+  },
+  "ReCirq_H8_bond_distance_2.5@shift": {
+    "interval": 17,
+    "observed": 5.669166603102693e-09,
+    "choleskyError": 7.667759342724504e-16
+  },
+  "ReCirq_H8_bond_distance_2.1@half": {
+    "interval": 63,
+    "observed": 4.485723549684654e-09,
+    "choleskyError": 7.939328845412813e-16
+  },
+  "ReCirq_H8_bond_distance_2.5@half": {
+    "interval": 12,
+    "observed": 4.994483426689691e-09,
+    "choleskyError": 7.583486498560161e-16
+  },
+  "ReCirq_H8_bond_distance_2.1@three-quarter": {
+    "interval": 59,
+    "observed": 4.661481423144241e-09,
+    "choleskyError": 9.711953303368426e-16
+  },
+  "ReCirq_H8_bond_distance_2.5@three-quarter": {
+    "interval": 15,
+    "observed": 5.641389488657165e-09,
+    "choleskyError": 6.867544870036491e-16
+  }
+}

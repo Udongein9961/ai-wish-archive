@@ -1,0 +1,270 @@
+{
+ "medians": {
+  "crossingPairs": 261.1089,
+  "recomputed": 466.5301,
+  "cached": 277.9848,
+  "unsmoothed": 185.71339999999998
+ },
+ "records": [
+  {
+   "rep": 0,
+   "method": "crossingPairs",
+   "ms": 190.28699999999998,
+   "accepted": true,
+   "bound": 9.581035259446081e-10,
+   "calls": [
+    5,
+    12,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 0,
+   "method": "unsmoothed",
+   "ms": 150.6559,
+   "accepted": false,
+   "bound": 3.804417010341956e-09,
+   "calls": [
+    5,
+    9,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 0,
+   "method": "recomputed",
+   "ms": 346.40889999999996,
+   "accepted": true,
+   "bound": 9.64716126638101e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 0,
+   "method": "cached",
+   "ms": 194.64409999999998,
+   "accepted": true,
+   "bound": 9.644782403795533e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 1,
+   "method": "crossingPairs",
+   "ms": 186.2096,
+   "accepted": true,
+   "bound": 9.581035259446081e-10,
+   "calls": [
+    5,
+    12,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 1,
+   "method": "unsmoothed",
+   "ms": 146.708,
+   "accepted": false,
+   "bound": 3.804417010341956e-09,
+   "calls": [
+    5,
+    9,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 1,
+   "method": "recomputed",
+   "ms": 427.1799,
+   "accepted": true,
+   "bound": 9.64716126638101e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 1,
+   "method": "cached",
+   "ms": 294.5987,
+   "accepted": true,
+   "bound": 9.644782403795533e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 2,
+   "method": "unsmoothed",
+   "ms": 205.50039999999998,
+   "accepted": false,
+   "bound": 3.804417010341956e-09,
+   "calls": [
+    5,
+    9,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 2,
+   "method": "recomputed",
+   "ms": 470.4378,
+   "accepted": true,
+   "bound": 9.64716126638101e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 2,
+   "method": "cached",
+   "ms": 277.9848,
+   "accepted": true,
+   "bound": 9.644782403795533e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 2,
+   "method": "crossingPairs",
+   "ms": 261.1089,
+   "accepted": true,
+   "bound": 9.581035259446081e-10,
+   "calls": [
+    5,
+    12,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 3,
+   "method": "cached",
+   "ms": 280.0799,
+   "accepted": true,
+   "bound": 9.644782403795533e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 3,
+   "method": "recomputed",
+   "ms": 466.5301,
+   "accepted": true,
+   "bound": 9.64716126638101e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 3,
+   "method": "crossingPairs",
+   "ms": 262.13079999999997,
+   "accepted": true,
+   "bound": 9.581035259446081e-10,
+   "calls": [
+    5,
+    12,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 3,
+   "method": "unsmoothed",
+   "ms": 209.3543,
+   "accepted": false,
+   "bound": 3.804417010341956e-09,
+   "calls": [
+    5,
+    9,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 4,
+   "method": "crossingPairs",
+   "ms": 267.1751,
+   "accepted": true,
+   "bound": 9.581035259446081e-10,
+   "calls": [
+    5,
+    12,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 4,
+   "method": "recomputed",
+   "ms": 470.4765,
+   "accepted": true,
+   "bound": 9.64716126638101e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 4,
+   "method": "cached",
+   "ms": 255.5075,
+   "accepted": true,
+   "bound": 9.644782403795533e-10,
+   "calls": [
+    5,
+    15,
+    2,
+    0
+   ]
+  },
+  {
+   "rep": 4,
+   "method": "unsmoothed",
+   "ms": 185.71339999999998,
+   "accepted": false,
+   "bound": 3.804417010341956e-09,
+   "calls": [
+    5,
+    9,
+    2,
+    0
+   ]
+  }
+ ]
+}

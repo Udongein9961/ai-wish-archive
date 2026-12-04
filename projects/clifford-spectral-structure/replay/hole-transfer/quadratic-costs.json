@@ -1,0 +1,738 @@
+{
+  "cases": {
+    "fe2s2_chan30e20o_historical_rhf_cas6e6o_point0": {
+      "prefix": [
+        1,
+        33,
+        129,
+        513,
+        2049
+      ],
+      "ms": {
+        "audited": [
+          139.1299,
+          139.252,
+          139.5984,
+          140.97160000000002,
+          146.4042999999998
+        ],
+        "fineLinear": [
+          21.283399999999997,
+          21.383899999999997,
+          21.6728,
+          22.825599999999984,
+          27.638600000000075
+        ],
+        "hole": [
+          0.22899999999999998,
+          1.4673,
+          5.1374,
+          19.828000000000035,
+          78.45659999999954
+        ],
+        "linear65": [
+          10.6853,
+          11.8827,
+          15.490700000000004,
+          29.854399999999956,
+          87.18280000000026
+        ],
+        "selected": [
+          3.13,
+          3.2463999999999995,
+          3.5890999999999997,
+          4.949200000000009,
+          10.365299999999763
+        ],
+        "subspace": [
+          3.3762,
+          3.4942,
+          3.8425000000000002,
+          5.216400000000011,
+          10.723099999999757
+        ],
+        "subspaceLinear": [
+          11.669899999999998,
+          12.886099999999999,
+          16.612000000000002,
+          31.014799999999976,
+          88.34680000000046
+        ]
+      },
+      "pairs": {
+        "audited": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "fineLinear": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "hole": {
+          "sustained": 84,
+          "winsFinal": 7
+        },
+        "linear65": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "subspace": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "subspaceLinear": {
+          "sustained": 1,
+          "winsFinal": 7
+        }
+      },
+      "prep": {
+        "selected": 3.1197999999999997,
+        "linear65": 10.6382,
+        "hole": 0.14379999999999998,
+        "subspace": 3.3655,
+        "subspaceLinear": 11.622399999999999,
+        "fineLinear": 21.272499999999997,
+        "audited": 139.101
+      },
+      "coverage": {
+        "selected": {
+          "leaves": 8,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 17
+        },
+        "subspace": {
+          "leaves": 8,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 17
+        },
+        "linear65": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "subspaceLinear": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "fineLinear": {
+          "leaves": 128,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 129
+        }
+      }
+    },
+    "u2_sfx2c_anorccmb_cas6e6o_r2p4000": {
+      "prefix": [
+        1,
+        33,
+        129,
+        513,
+        2049
+      ],
+      "ms": {
+        "audited": [
+          377.3664,
+          377.49519999999995,
+          377.84599999999995,
+          379.28249999999997,
+          384.84319999999974
+        ],
+        "fineLinear": [
+          28.0036,
+          28.1101,
+          28.4108,
+          29.604300000000006,
+          34.343299999999935
+        ],
+        "hole": [
+          0.26399999999999996,
+          1.5571,
+          5.498600000000002,
+          21.133300000000013,
+          83.87079999999995
+        ],
+        "linear65": [
+          11.213599999999998,
+          12.491,
+          16.2068,
+          31.07299999999998,
+          90.92800000000014
+        ],
+        "selected": [
+          7.8245,
+          7.945399999999999,
+          8.294099999999998,
+          9.685000000000015,
+          15.283400000000002
+        ],
+        "subspace": [
+          8.5001,
+          8.623800000000001,
+          8.9779,
+          10.382600000000016,
+          16.04839999999991
+        ],
+        "subspaceLinear": [
+          11.9202,
+          13.3042,
+          17.0467,
+          32.18020000000007,
+          92.55930000000035
+        ]
+      },
+      "pairs": {
+        "audited": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "fineLinear": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "hole": {
+          "sustained": 201,
+          "winsFinal": 7
+        },
+        "linear65": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "subspace": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "subspaceLinear": {
+          "sustained": 1,
+          "winsFinal": 7
+        }
+      },
+      "prep": {
+        "selected": 7.8111,
+        "linear65": 11.157599999999999,
+        "hole": 0.18189999999999998,
+        "subspace": 8.4884,
+        "subspaceLinear": 11.865699999999999,
+        "fineLinear": 27.991,
+        "audited": 377.3443
+      },
+      "coverage": {
+        "selected": {
+          "leaves": 22,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 45
+        },
+        "subspace": {
+          "leaves": 22,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 45
+        },
+        "linear65": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "subspaceLinear": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "fineLinear": {
+          "leaves": 164,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 165
+        }
+      }
+    },
+    "u2_sfx2c_anorccmb_cas6e6o_r2p4800": {
+      "prefix": [
+        1,
+        33,
+        129,
+        513,
+        2049
+      ],
+      "ms": {
+        "audited": [
+          273.8214,
+          273.94489999999996,
+          274.2887,
+          275.6674,
+          281.1628999999997
+        ],
+        "fineLinear": [
+          42.998599999999996,
+          43.103699999999996,
+          43.4085,
+          44.64010000000001,
+          49.42259999999992
+        ],
+        "hole": [
+          0.2569,
+          1.5628000000000002,
+          5.420499999999998,
+          20.628600000000038,
+          81.53909999999946
+        ],
+        "linear65": [
+          10.861199999999998,
+          12.1007,
+          15.8793,
+          30.797900000000034,
+          90.39870000000086
+        ],
+        "selected": [
+          5.993099999999999,
+          6.1129999999999995,
+          6.462099999999999,
+          7.878100000000011,
+          13.559799999999829
+        ],
+        "subspace": [
+          6.2736,
+          6.396,
+          6.7371,
+          8.127400000000016,
+          13.704599999999807
+        ],
+        "subspaceLinear": [
+          12.226099999999999,
+          13.498399999999998,
+          17.230700000000002,
+          32.19409999999999,
+          91.86500000000025
+        ]
+      },
+      "pairs": {
+        "audited": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "fineLinear": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "hole": {
+          "sustained": 158,
+          "winsFinal": 7
+        },
+        "linear65": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "subspace": {
+          "sustained": 1,
+          "winsFinal": 5
+        },
+        "subspaceLinear": {
+          "sustained": 1,
+          "winsFinal": 7
+        }
+      },
+      "prep": {
+        "selected": 5.979699999999999,
+        "linear65": 10.810599999999999,
+        "hole": 0.173,
+        "subspace": 6.2614,
+        "subspaceLinear": 12.171,
+        "fineLinear": 42.9856,
+        "audited": 273.8017
+      },
+      "coverage": {
+        "selected": {
+          "leaves": 16,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 33
+        },
+        "subspace": {
+          "leaves": 16,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 33
+        },
+        "linear65": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "subspaceLinear": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "fineLinear": {
+          "leaves": 256,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 257
+        }
+      }
+    },
+    "fes_anorccmb_cas6e6o_r1p8260": {
+      "prefix": [
+        1,
+        33,
+        129,
+        513,
+        2049
+      ],
+      "ms": {
+        "audited": [
+          357.76980000000003,
+          358.0835,
+          358.44,
+          361.91,
+          373.9548999999997
+        ],
+        "fineLinear": [
+          84.7224,
+          84.8334,
+          85.1387,
+          86.52179999999998,
+          91.67710000000012
+        ],
+        "hole": [
+          0.24879999999999997,
+          1.5023,
+          5.151299999999999,
+          19.912400000000016,
+          78.66579999999993
+        ],
+        "linear65": [
+          10.6816,
+          11.9226,
+          15.6147,
+          30.074200000000005,
+          88.34280000000044
+        ],
+        "selected": [
+          8.0589,
+          8.3393,
+          8.6855,
+          12.124400000000001,
+          24.246899999999837
+        ],
+        "subspace": [
+          8.7548,
+          9.023,
+          9.3735,
+          12.838700000000003,
+          24.89829999999977
+        ],
+        "subspaceLinear": [
+          11.479299999999999,
+          12.6932,
+          16.322400000000002,
+          30.781999999999982,
+          88.65860000000028
+        ]
+      },
+      "pairs": {
+        "audited": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "fineLinear": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "hole": {
+          "sustained": 230,
+          "winsFinal": 7
+        },
+        "linear65": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "subspace": {
+          "sustained": 1,
+          "winsFinal": 7
+        },
+        "subspaceLinear": {
+          "sustained": 1,
+          "winsFinal": 7
+        }
+      },
+      "prep": {
+        "selected": 8.0474,
+        "linear65": 10.6329,
+        "hole": 0.18159999999999998,
+        "subspace": 8.7442,
+        "subspaceLinear": 11.4279,
+        "fineLinear": 84.7088,
+        "audited": 357.7495
+      },
+      "coverage": {
+        "selected": {
+          "leaves": 24,
+          "fallback": 4,
+          "fraction": 0.875,
+          "nodes": 49
+        },
+        "subspace": {
+          "leaves": 24,
+          "fallback": 4,
+          "fraction": 0.875,
+          "nodes": 49
+        },
+        "linear65": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "subspaceLinear": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "fineLinear": {
+          "leaves": 523,
+          "fallback": 11,
+          "fraction": 0.9892578124999999,
+          "nodes": 524
+        }
+      }
+    },
+    "molvqe21_n2_equi_cc_pvtz_0": {
+      "prefix": [
+        1,
+        33,
+        129,
+        513,
+        2049
+      ],
+      "ms": {
+        "auditedSubspace": [
+          20.7845,
+          20.9014,
+          21.242900000000002,
+          22.59890000000001,
+          28.0436999999998
+        ],
+        "hole": [
+          0.1996,
+          1.4042999999999999,
+          4.956100000000001,
+          19.12749999999998,
+          75.6812000000001
+        ],
+        "linear65": [
+          10.2462,
+          11.440299999999999,
+          14.956599999999998,
+          28.901299999999992,
+          84.65229999999983
+        ],
+        "selected": [
+          10.2499,
+          11.466399999999998,
+          14.930799999999998,
+          28.976900000000004,
+          84.51030000000007
+        ],
+        "subspace": [
+          1.2351,
+          1.3496000000000001,
+          1.6848000000000003,
+          3.0329000000000077,
+          8.503299999999754
+        ],
+        "subspaceLinear": [
+          16.967599999999997,
+          17.068299999999997,
+          17.359799999999996,
+          18.507199999999983,
+          23.107900000000107
+        ]
+      },
+      "pairs": {
+        "auditedSubspace": {
+          "sustained": null,
+          "winsFinal": 0
+        },
+        "hole": {
+          "sustained": null,
+          "winsFinal": 0
+        },
+        "linear65": {
+          "sustained": 1363,
+          "winsFinal": 5
+        },
+        "subspace": {
+          "sustained": null,
+          "winsFinal": 0
+        },
+        "subspaceLinear": {
+          "sustained": null,
+          "winsFinal": 0
+        }
+      },
+      "prep": {
+        "selected": 10.203,
+        "linear65": 10.2006,
+        "hole": 0.1224,
+        "subspace": 1.2256,
+        "subspaceLinear": 16.956799999999998,
+        "auditedSubspace": 20.7711
+      },
+      "coverage": {
+        "selected": {
+          "leaves": 32,
+          "fallback": 32,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "subspace": {
+          "leaves": 1,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 3
+        },
+        "linear65": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "subspaceLinear": {
+          "leaves": 32,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 33
+        }
+      }
+    },
+    "n2_ccpvdz_cas6e6o_fixed_size_asf_r1p0000": {
+      "prefix": [
+        1,
+        33,
+        129,
+        513,
+        2049
+      ],
+      "ms": {
+        "auditedSubspace": [
+          20.603299999999997,
+          20.7228,
+          21.072799999999997,
+          22.45390000000001,
+          27.947799999999756
+        ],
+        "hole": [
+          0.1885,
+          1.3646000000000005,
+          4.854899999999998,
+          18.852700000000016,
+          74.76989999999975
+        ],
+        "linear65": [
+          9.9637,
+          11.1788,
+          14.617800000000003,
+          28.3512,
+          83.23769999999999
+        ],
+        "selected": [
+          9.9638,
+          11.1795,
+          14.619000000000002,
+          28.37709999999998,
+          83.17549999999983
+        ],
+        "subspace": [
+          1.3226999999999998,
+          1.4385999999999999,
+          1.776,
+          3.153100000000011,
+          8.636999999999736
+        ],
+        "subspaceLinear": [
+          20.540499999999998,
+          20.6601,
+          20.9461,
+          22.082599999999985,
+          26.74280000000011
+        ]
+      },
+      "pairs": {
+        "auditedSubspace": {
+          "sustained": null,
+          "winsFinal": 0
+        },
+        "hole": {
+          "sustained": null,
+          "winsFinal": 0
+        },
+        "linear65": {
+          "sustained": 1740,
+          "winsFinal": 5
+        },
+        "subspace": {
+          "sustained": null,
+          "winsFinal": 0
+        },
+        "subspaceLinear": {
+          "sustained": null,
+          "winsFinal": 0
+        }
+      },
+      "prep": {
+        "selected": 9.9175,
+        "linear65": 9.919599999999999,
+        "hole": 0.1273,
+        "subspace": 1.3118999999999998,
+        "subspaceLinear": 20.5291,
+        "auditedSubspace": 20.5889
+      },
+      "coverage": {
+        "selected": {
+          "leaves": 32,
+          "fallback": 32,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "subspace": {
+          "leaves": 1,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 3
+        },
+        "linear65": {
+          "leaves": 64,
+          "fallback": 64,
+          "fraction": 0.0,
+          "nodes": 65
+        },
+        "subspaceLinear": {
+          "leaves": 32,
+          "fallback": 0,
+          "fraction": 1.0,
+          "nodes": 33
+        }
+      }
+    }
+  },
+  "runtime": [
+    "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "3.12.14",
+    "2.3.5",
+    "1.15.3",
+    "2.15.1",
+    1
+  ]
+}

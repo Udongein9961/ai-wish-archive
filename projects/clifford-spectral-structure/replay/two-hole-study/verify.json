@@ -1,0 +1,299 @@
+{
+ "total": 90,
+ "openShell": 32,
+ "cases": [
+  {
+   "id": "molvqe21_ch2o_equi_cc_pvtz_2",
+   "m": 6,
+   "b": 2,
+   "dim": 225,
+   "minimum": -113.82914720544129,
+   "publisher": -113.82914720544098,
+   "publisherDelta": -3.126388037344441e-13,
+   "errors": {
+    "holes": {
+     "matrix": 5.329070518200751e-15,
+     "spectrum": 4.263256414560601e-14
+    },
+    "native": {
+     "matrix": 0.0,
+     "spectrum": 0.0
+    },
+    "electronMaps": {
+     "matrix": 3.552713678800501e-15,
+     "spectrum": 4.263256414560601e-14
+    }
+   },
+   "blocks": [
+    225
+   ],
+   "bound": 0.0,
+   "blockError": 0.0,
+   "spinBlocks": {
+    "2": 189,
+    "4": 35,
+    "6": 1
+   },
+   "spinError": 4.263256414560601e-14,
+   "rotatedBlocks": 1
+  },
+  {
+   "id": "molvqe21_co_equi_cc_pvtz_2",
+   "m": 6,
+   "b": 2,
+   "dim": 225,
+   "minimum": -112.65639016965989,
+   "publisher": -112.65639016965865,
+   "publisherDelta": -1.2363443602225743e-12,
+   "errors": {
+    "holes": {
+     "matrix": 5.329070518200751e-15,
+     "spectrum": 5.684341886080802e-14
+    },
+    "native": {
+     "matrix": 0.0,
+     "spectrum": 0.0
+    },
+    "electronMaps": {
+     "matrix": 7.105427357601002e-15,
+     "spectrum": 5.684341886080802e-14
+    }
+   },
+   "blocks": [
+    225
+   ],
+   "bound": 0.0,
+   "blockError": 0.0,
+   "spinBlocks": {
+    "2": 189,
+    "4": 35,
+    "6": 1
+   },
+   "spinError": 5.684341886080802e-14,
+   "rotatedBlocks": 1
+  },
+  {
+   "id": "molvqe21_feno_2plus",
+   "m": 9,
+   "b": 4,
+   "dim": 4536,
+   "minimum": -1398.4787643626512,
+   "publisher": -1398.4787643620946,
+   "publisherDelta": -5.566107574850321e-10,
+   "errors": {
+    "holes": {
+     "matrix": 3.552713678800501e-14,
+     "spectrum": 6.821210263296962e-13
+    },
+    "native": {
+     "matrix": 0.0,
+     "spectrum": 0.0
+    },
+    "electronMaps": {
+     "matrix": 4.263256414560601e-14,
+     "spectrum": 6.821210263296962e-13
+    }
+   },
+   "blocks": [
+    4536
+   ],
+   "bound": 0.0,
+   "blockError": 0.0,
+   "spinBlocks": {
+    "3": 3780,
+    "5": 720,
+    "7": 36
+   },
+   "spinError": 6.821210263296962e-13,
+   "rotatedBlocks": 1
+  },
+  {
+   "id": "molvqe21_h5_near_equi_sto3g_1",
+   "m": 5,
+   "b": 2,
+   "dim": 100,
+   "minimum": -2.6545169682170418,
+   "publisher": -2.654516968217046,
+   "publisherDelta": 4.440892098500626e-15,
+   "errors": {
+    "holes": {
+     "matrix": 2.6645352591003757e-15,
+     "spectrum": 1.3322676295501878e-14
+    },
+    "native": {
+     "matrix": 0.0,
+     "spectrum": 0.0
+    },
+    "electronMaps": {
+     "matrix": 1.7763568394002505e-15,
+     "spectrum": 1.509903313490213e-14
+    }
+   },
+   "blocks": [
+    52,
+    48
+   ],
+   "bound": 1.5815211188260287e-13,
+   "blockError": 9.769962616701378e-15,
+   "spinBlocks": {
+    "1": 75,
+    "3": 24,
+    "5": 1
+   },
+   "spinError": 9.769962616701378e-15,
+   "rotatedBlocks": 1
+  },
+  {
+   "id": "molvqe21_h6_near_equi_cc_pvtz_2",
+   "m": 6,
+   "b": 2,
+   "dim": 225,
+   "minimum": -3.1849788447000105,
+   "publisher": -3.1849788446982403,
+   "publisherDelta": -1.7701395904623496e-12,
+   "errors": {
+    "holes": {
+     "matrix": 2.6645352591003757e-15,
+     "spectrum": 3.197442310920451e-14
+    },
+    "native": {
+     "matrix": 0.0,
+     "spectrum": 0.0
+    },
+    "electronMaps": {
+     "matrix": 1.7763568394002505e-15,
+     "spectrum": 3.197442310920451e-14
+    }
+   },
+   "blocks": [
+    108,
+    117
+   ],
+   "bound": 1.018268462514042e-12,
+   "blockError": 2.6645352591003757e-14,
+   "spinBlocks": {
+    "2": 189,
+    "4": 35,
+    "6": 1
+   },
+   "spinError": 2.1316282072803006e-14,
+   "rotatedBlocks": 1
+  },
+  {
+   "id": "molvqe21_hexatriene_equi_cc_pvtz_2",
+   "m": 6,
+   "b": 2,
+   "dim": 225,
+   "minimum": -231.8656321126999,
+   "publisher": -231.86563211268842,
+   "publisherDelta": -1.1482370609883219e-11,
+   "errors": {
+    "holes": {
+     "matrix": 2.6645352591003757e-15,
+     "spectrum": 2.842170943040401e-14
+    },
+    "native": {
+     "matrix": 0.0,
+     "spectrum": 0.0
+    },
+    "electronMaps": {
+     "matrix": 2.6645352591003757e-15,
+     "spectrum": 2.842170943040401e-14
+    }
+   },
+   "blocks": [
+    225
+   ],
+   "bound": 0.0,
+   "blockError": 0.0,
+   "spinBlocks": {
+    "2": 189,
+    "4": 35,
+    "6": 1
+   },
+   "spinError": 2.842170943040401e-14,
+   "rotatedBlocks": 1
+  },
+  {
+   "id": "molvqe21_m_benzyne_equi_cc_pvtz_2",
+   "m": 6,
+   "b": 2,
+   "dim": 225,
+   "minimum": -229.36969501815312,
+   "publisher": -229.36969501815025,
+   "publisherDelta": -2.8705926524708048e-12,
+   "errors": {
+    "holes": {
+     "matrix": 4.440892098500626e-15,
+     "spectrum": 2.842170943040401e-14
+    },
+    "native": {
+     "matrix": 0.0,
+     "spectrum": 0.0
+    },
+    "electronMaps": {
+     "matrix": 2.6645352591003757e-15,
+     "spectrum": 2.842170943040401e-14
+    }
+   },
+   "blocks": [
+    225
+   ],
+   "bound": 0.0,
+   "blockError": 0.0,
+   "spinBlocks": {
+    "2": 189,
+    "4": 35,
+    "6": 1
+   },
+   "spinError": 2.842170943040401e-14,
+   "rotatedBlocks": 1
+  },
+  {
+   "id": "molvqe21_n2_equi_cc_pvtz_2",
+   "m": 6,
+   "b": 2,
+   "dim": 225,
+   "minimum": -108.8715258001256,
+   "publisher": -108.87152580012282,
+   "publisherDelta": -2.7711166694643907e-12,
+   "errors": {
+    "holes": {
+     "matrix": 5.329070518200751e-15,
+     "spectrum": 4.263256414560601e-14
+    },
+    "native": {
+     "matrix": 0.0,
+     "spectrum": 0.0
+    },
+    "electronMaps": {
+     "matrix": 7.105427357601002e-15,
+     "spectrum": 4.263256414560601e-14
+    }
+   },
+   "blocks": [
+    57,
+    56,
+    56,
+    56
+   ],
+   "bound": 5.368905448267523e-11,
+   "blockError": 2.842170943040401e-14,
+   "spinBlocks": {
+    "2": 189,
+    "4": 35,
+    "6": 1
+   },
+   "spinError": 4.263256414560601e-14,
+   "rotatedBlocks": 1
+  }
+ ],
+ "runtime": {
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.15.3",
+  "pyscf": "2.15.1",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "threads": 1
+ }
+}

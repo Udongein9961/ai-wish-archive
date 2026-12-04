@@ -1,0 +1,430 @@
+{
+  "N2": {
+    "cases": 24,
+    "best": [
+      "local",
+      "local",
+      "local",
+      "local",
+      "local",
+      "fixed",
+      "local",
+      "local",
+      "local",
+      "local",
+      "local",
+      "local",
+      "fixed",
+      "local",
+      "local",
+      "local",
+      "local",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed"
+    ],
+    "metrics": {
+      "old": {
+        "first": 244.7644,
+        "end": 940.4033999999882,
+        "overhead": 79.31920000000196,
+        "winsOverPieces": 0,
+        "correct": 120
+      },
+      "nodes": {
+        "first": 238.242,
+        "end": 935.0647999999862,
+        "overhead": 74.22270000000026,
+        "winsOverPieces": 0,
+        "correct": 120
+      },
+      "local": {
+        "first": 301.6895,
+        "end": 948.6074999999885,
+        "overhead": 87.33360000000346,
+        "winsOverPieces": 0,
+        "correct": 75
+      },
+      "fixed": {
+        "first": 15.2826,
+        "end": 1190.6245999999962,
+        "overhead": 329.26100000001065,
+        "winsOverPieces": 0,
+        "correct": 45
+      },
+      "hole": {
+        "first": 4.3276,
+        "end": 1845.6868000000015,
+        "overhead": 984.3959000000162,
+        "winsOverPieces": 0,
+        "correct": 0
+      },
+      "pieces": {
+        "first": 221.2162,
+        "end": 918.1448999999872,
+        "overhead": 56.89440000000093,
+        "winsOverPieces": 0,
+        "correct": 120
+      },
+      "none": {
+        "first": 244.16819999999998,
+        "end": 940.3646999999876,
+        "overhead": 78.88250000000164,
+        "winsOverPieces": 0,
+        "correct": 120
+      }
+    },
+    "controlledBuild": {
+      "all": {
+        "none": {
+          "eigh": 394,
+          "buildMs": 291.4176,
+          "savedMs": 0.0
+        },
+        "nodes": {
+          "eigh": 310,
+          "buildMs": 283.8506,
+          "savedMs": 7.736400000000003
+        },
+        "pieces": {
+          "eigh": 310,
+          "buildMs": 254.04829999999998,
+          "savedMs": 37.229900000000015
+        }
+      },
+      "localWinners": {
+        "none": {
+          "eigh": 211,
+          "buildMs": 153.72199999999998,
+          "savedMs": 0.0
+        },
+        "nodes": {
+          "eigh": 161,
+          "buildMs": 148.8653,
+          "savedMs": 4.743300000000005
+        },
+        "pieces": {
+          "eigh": 161,
+          "buildMs": 132.43019999999999,
+          "savedMs": 21.066000000000003
+        }
+      }
+    },
+    "cachedMinusGlobal": -21.518700000001218,
+    "allApprox": 23,
+    "worstSample": 9.970335668185726e-11
+  },
+  "H6": {
+    "cases": 12,
+    "best": [
+      "local",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed"
+    ],
+    "metrics": {
+      "fixed": {
+        "first": 8.2275,
+        "end": 758.6490999999992,
+        "overhead": 12.715599999998062,
+        "winsOverPieces": 5,
+        "correct": 55
+      },
+      "pieces": {
+        "first": 44.885,
+        "end": 760.0980000000008,
+        "overhead": 14.583699999998657,
+        "winsOverPieces": 0,
+        "correct": 60
+      },
+      "hole": {
+        "first": 2.3101,
+        "end": 972.8489000000001,
+        "overhead": 226.80169999999816,
+        "winsOverPieces": 0,
+        "correct": 0
+      },
+      "none": {
+        "first": 50.82379999999999,
+        "end": 765.7379999999999,
+        "overhead": 20.190399999998817,
+        "winsOverPieces": 0,
+        "correct": 60
+      },
+      "old": {
+        "first": 50.6415,
+        "end": 765.7220999999997,
+        "overhead": 19.86289999999849,
+        "winsOverPieces": 0,
+        "correct": 60
+      },
+      "nodes": {
+        "first": 46.2008,
+        "end": 761.5071000000015,
+        "overhead": 16.40679999999952,
+        "winsOverPieces": 0,
+        "correct": 60
+      },
+      "local": {
+        "first": 256.7736,
+        "end": 1128.2593000000031,
+        "overhead": 382.2121000000012,
+        "winsOverPieces": 0,
+        "correct": 5
+      }
+    },
+    "controlledBuild": {
+      "all": {
+        "none": {
+          "eigh": 762,
+          "buildMs": 247.4776,
+          "savedMs": 0.0
+        },
+        "nodes": {
+          "eigh": 702,
+          "buildMs": 242.61599999999999,
+          "savedMs": 4.991300000000024
+        },
+        "pieces": {
+          "eigh": 702,
+          "buildMs": 234.64309999999998,
+          "savedMs": 13.077400000000011
+        }
+      },
+      "localWinners": {
+        "none": {
+          "eigh": 47,
+          "buildMs": 22.2073,
+          "savedMs": 0.0
+        },
+        "nodes": {
+          "eigh": 42,
+          "buildMs": 21.8436,
+          "savedMs": 0.2939000000000007
+        },
+        "pieces": {
+          "eigh": 42,
+          "buildMs": 20.086399999999998,
+          "savedMs": 2.0051999999999985
+        }
+      }
+    },
+    "cachedMinusGlobal": -5.48979999999824,
+    "allApprox": 1,
+    "worstSample": 1.071178701295139e-10
+  },
+  "H6center": {
+    "cases": 6,
+    "best": [
+      "local",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed"
+    ],
+    "metrics": {
+      "fixed": {
+        "first": 4.009799999999999,
+        "end": 267.93569999999977,
+        "overhead": 12.715599999998005,
+        "winsOverPieces": 0,
+        "correct": 25
+      },
+      "pieces": {
+        "first": 33.120799999999996,
+        "end": 262.3353000000013,
+        "overhead": 7.2870999999992705,
+        "winsOverPieces": 0,
+        "correct": 30
+      },
+      "hole": {
+        "first": 1.1341999999999999,
+        "end": 492.60739999999987,
+        "overhead": 237.41129999999774,
+        "winsOverPieces": 0,
+        "correct": 0
+      },
+      "none": {
+        "first": 36.931,
+        "end": 265.83780000000024,
+        "overhead": 10.596799999998183,
+        "winsOverPieces": 0,
+        "correct": 30
+      },
+      "old": {
+        "first": 36.7253,
+        "end": 265.78449999999987,
+        "overhead": 10.567299999998113,
+        "winsOverPieces": 0,
+        "correct": 30
+      },
+      "nodes": {
+        "first": 34.461,
+        "end": 263.82920000000144,
+        "overhead": 9.017799999999227,
+        "winsOverPieces": 0,
+        "correct": 30
+      },
+      "local": {
+        "first": 126.2675,
+        "end": 534.554000000002,
+        "overhead": 279.14740000000006,
+        "winsOverPieces": 0,
+        "correct": 5
+      }
+    },
+    "controlledBuild": {
+      "all": {
+        "none": {
+          "eigh": 372,
+          "buildMs": 121.91479999999999,
+          "savedMs": 0.0
+        },
+        "nodes": {
+          "eigh": 342,
+          "buildMs": 119.29419999999999,
+          "savedMs": 2.5878000000000156
+        },
+        "pieces": {
+          "eigh": 342,
+          "buildMs": 115.30879999999999,
+          "savedMs": 6.675900000000013
+        }
+      },
+      "localWinners": {
+        "none": {
+          "eigh": 47,
+          "buildMs": 22.2073,
+          "savedMs": 0.0
+        },
+        "nodes": {
+          "eigh": 42,
+          "buildMs": 21.8436,
+          "savedMs": 0.2939000000000007
+        },
+        "pieces": {
+          "eigh": 42,
+          "buildMs": 20.086399999999998,
+          "savedMs": 2.0051999999999985
+        }
+      }
+    },
+    "cachedMinusGlobal": -3.4205999999991263,
+    "allApprox": 1,
+    "worstSample": 9.908163178806717e-11
+  },
+  "H6shift": {
+    "cases": 6,
+    "best": [
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed",
+      "fixed"
+    ],
+    "metrics": {
+      "none": {
+        "first": 13.9238,
+        "end": 500.0094999999997,
+        "overhead": 9.627900000000182,
+        "winsOverPieces": 0,
+        "correct": 30
+      },
+      "old": {
+        "first": 13.9911,
+        "end": 499.93469999999985,
+        "overhead": 9.409899999999652,
+        "winsOverPieces": 0,
+        "correct": 30
+      },
+      "pieces": {
+        "first": 11.8748,
+        "end": 498.15110000000004,
+        "overhead": 7.536300000000438,
+        "winsOverPieces": 0,
+        "correct": 30
+      },
+      "fixed": {
+        "first": 4.1911,
+        "end": 490.6032999999998,
+        "overhead": 0.0,
+        "winsOverPieces": 5,
+        "correct": 30
+      },
+      "local": {
+        "first": 130.5061,
+        "end": 593.8187000000012,
+        "overhead": 103.06470000000121,
+        "winsOverPieces": 0,
+        "correct": 0
+      },
+      "nodes": {
+        "first": 11.761,
+        "end": 498.2675000000005,
+        "overhead": 7.555900000000236,
+        "winsOverPieces": 2,
+        "correct": 30
+      },
+      "hole": {
+        "first": 1.1841,
+        "end": 480.2037000000005,
+        "overhead": -10.207699999999704,
+        "winsOverPieces": 5,
+        "correct": 0
+      }
+    },
+    "controlledBuild": {
+      "all": {
+        "none": {
+          "eigh": 390,
+          "buildMs": 125.7674,
+          "savedMs": 0.0
+        },
+        "nodes": {
+          "eigh": 360,
+          "buildMs": 123.1473,
+          "savedMs": 2.6936000000000035
+        },
+        "pieces": {
+          "eigh": 360,
+          "buildMs": 119.1738,
+          "savedMs": 6.679299999999998
+        }
+      },
+      "localWinners": {
+        "none": {
+          "eigh": 0,
+          "buildMs": 0,
+          "savedMs": 0
+        },
+        "nodes": {
+          "eigh": 0,
+          "buildMs": 0,
+          "savedMs": 0
+        },
+        "pieces": {
+          "eigh": 0,
+          "buildMs": 0,
+          "savedMs": 0
+        }
+      }
+    },
+    "cachedMinusGlobal": -2.091599999999744,
+    "allApprox": 0,
+    "worstSample": 1.071178701295139e-10
+  }
+}

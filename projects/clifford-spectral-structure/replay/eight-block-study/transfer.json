@@ -1,0 +1,156 @@
+[
+  {
+    "r": 0.8,
+    "source": "915a7dbb7a794f67f2336c5f9c2fc81b6a37e00ab158d38bb528048114f09e30",
+    "accepted": true,
+    "bound": 3.8752592132881255e-12,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 5.684341886080802e-14
+  },
+  {
+    "r": 1.0,
+    "source": "b401649a99f76c2f20ff6f2ba21bdad964947cc9e8dfda6296b8612fb3e09e97",
+    "accepted": true,
+    "bound": 3.301510679517577e-12,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 6.217248937900877e-14
+  },
+  {
+    "r": 1.4,
+    "source": "93c0a621f1bbacf029b0b94e28c3c9e4ed7dad95a081acd216865a97888f682a",
+    "accepted": false,
+    "bound": 1.1128144470527954e-09,
+    "routes": [
+      "rejected",
+      "rejected",
+      "covered",
+      "direct"
+    ],
+    "calls": 146,
+    "sampledMax": 9.592326932761353e-14
+  },
+  {
+    "r": 1.6,
+    "source": "c253ab561c0651d6649fe9b7f6e24e94cf1f5a524688dc798159fc894bdf3c44",
+    "accepted": true,
+    "bound": 3.947393802652287e-10,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 4.618527782440651e-14
+  },
+  {
+    "r": 1.8,
+    "source": "9e4b8b0b128ea6ba4ba257e2575d95fe0c37dc5cf5b8540f7ad397067b35cbe2",
+    "accepted": true,
+    "bound": 2.721985956872571e-12,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 4.796163466380676e-14
+  },
+  {
+    "r": 2.0,
+    "source": "bbfbe8548f9717146bf8472e0aadde29aa11edea610601e7338107ea2006580d",
+    "accepted": true,
+    "bound": 1.964731507118186e-12,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 3.907985046680551e-14
+  },
+  {
+    "r": 2.2,
+    "source": "430c8077863a0ca2600b292032a22348b4874c88983502e63d3e4e745af33e5a",
+    "accepted": true,
+    "bound": 2.9657532175408453e-12,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 4.796163466380676e-14
+  },
+  {
+    "r": 2.4,
+    "source": "abf3015499d23d214b064a6109de1329656e330b9d6cc54c54c5c1eb37b7653f",
+    "accepted": true,
+    "bound": 3.0336094818871835e-12,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 4.085620730620576e-14
+  },
+  {
+    "r": 2.5,
+    "source": "66a6a098bf4cd673a206f87dc0d67520e79d503db6f538f72906f22b6c4b48cf",
+    "accepted": true,
+    "bound": 2.8751957216966397e-12,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 3.552713678800501e-14
+  },
+  {
+    "r": 2.8,
+    "source": "80bf8219aec6a447a9d6446661feec3a11dd064d0b3ab1d459f35d16dc1a5036",
+    "accepted": true,
+    "bound": 3.337053776322895e-12,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 3.019806626980426e-14
+  },
+  {
+    "r": 3.0,
+    "source": "b8c8385ecce3576d2cb4b71b22ea93a107600ec9a842995c5269aea605401ae8",
+    "accepted": true,
+    "bound": 2.497475492733679e-12,
+    "routes": [
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "calls": 0,
+    "sampledMax": 3.2862601528904634e-14
+  }
+]

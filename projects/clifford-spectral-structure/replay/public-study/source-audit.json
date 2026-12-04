@@ -1,0 +1,191 @@
+{
+  "chemistrySHA": "3ee74fe85506f8a785186c84bcc95611b5364bc654893e33990a86b198fc7c5b",
+  "rows": [
+    {
+      "name": "Be1_STO-3G_singlet",
+      "decimalBlocks": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        7,
+        16
+      ],
+      "binaryBlocks": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        7,
+        16
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -14.403655108067708,
+      "ground": -14.403655108067689
+    },
+    {
+      "name": "H1-F1_STO-3G_singlet",
+      "decimalBlocks": [
+        40,
+        56,
+        56,
+        104
+      ],
+      "binaryBlocks": [
+        40,
+        56,
+        56,
+        104
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -103.58635295327075,
+      "ground": -103.5863529532706
+    },
+    {
+      "name": "H1-He1_3-21G_singlet_1+",
+      "decimalBlocks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "binaryBlocks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -4.259188160411326,
+      "ground": -4.25918816041132
+    },
+    {
+      "name": "H1-He1_STO-3G_singlet",
+      "decimalBlocks": [
+        4
+      ],
+      "binaryBlocks": [
+        4
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -4.001240607721688,
+      "ground": -4.001240607721687
+    },
+    {
+      "name": "H1-Li1_STO-3G_singlet",
+      "decimalBlocks": [
+        56,
+        56,
+        72,
+        72
+      ],
+      "binaryBlocks": [
+        56,
+        56,
+        72,
+        72
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -8.933276065676191,
+      "ground": -8.933276065676202
+    },
+    {
+      "name": "H1-O1_STO-3G_singlet",
+      "decimalBlocks": [
+        56,
+        56,
+        72,
+        72
+      ],
+      "binaryBlocks": [
+        56,
+        56,
+        72,
+        72
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -77.93166767280813,
+      "ground": -77.93166767280815
+    },
+    {
+      "name": "H2_3-21G_singlet",
+      "decimalBlocks": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "binaryBlocks": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -1.8678670760765037,
+      "ground": -1.8678670760764988
+    },
+    {
+      "name": "H2_6-31G_singlet",
+      "decimalBlocks": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "binaryBlocks": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -1.876460203598488,
+      "ground": -1.8764602035984892
+    },
+    {
+      "name": "H3_STO-3G_singlet_1+",
+      "decimalBlocks": [
+        1,
+        1,
+        1,
+        5
+      ],
+      "binaryBlocks": [
+        1,
+        1,
+        1,
+        5
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -2.916018490268454,
+      "ground": -2.9160184902684545
+    },
+    {
+      "name": "Ne1_STO-3G_singlet",
+      "decimalBlocks": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        7,
+        16
+      ],
+      "binaryBlocks": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        7,
+        16
+      ],
+      "differentMaskEntries": 0,
+      "authorGround": -126.60452499680498,
+      "ground": -126.6045249968049
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "c2_augccpvtz_cas8e8o_casci_natural_orbitals_r2p2000": {
+    "leaves": 4,
+    "centers": 1
+  },
+  "c2_cas8e8o_augccpvtz_equilibrium_r1p2430": {
+    "leaves": 2,
+    "centers": 1
+  },
+  "fe2s2_chan30e20o_vi66_rhf_nested_cas8e8o_point0": {
+    "leaves": 2,
+    "centers": 1
+  },
+  "molvqe21_h7_near_equi_sto3g_1": {
+    "leaves": 2,
+    "centers": 1
+  },
+  "molvqe21_h8_near_equi_sto3g_0": {
+    "leaves": 2,
+    "centers": 1
+  },
+  "ReCirq_H8_bond_distance_0.5@shift": {
+    "leaves": 2,
+    "centers": 1
+  },
+  "ReCirq_H8_bond_distance_0.9@shift": {
+    "leaves": 9,
+    "centers": 9
+  },
+  "ReCirq_H8_bond_distance_1.3@shift": {
+    "leaves": 9,
+    "centers": 9
+  },
+  "ReCirq_H8_bond_distance_1.7@shift": {
+    "leaves": 28,
+    "centers": 28
+  },
+  "ReCirq_H8_bond_distance_2.1@shift": {
+    "leaves": 80,
+    "centers": 80
+  },
+  "ReCirq_H8_bond_distance_2.5@shift": {
+    "leaves": 408,
+    "centers": 256
+  },
+  "karate_club_graph": {
+    "leaves": 70,
+    "centers": 44
+  },
+  "davis_southern_women_graph": {
+    "leaves": 43,
+    "centers": 30
+  },
+  "florentine_families_graph": {
+    "leaves": 52,
+    "centers": 41
+  },
+  "targeted": {
+    "t": 0.0008571925342932901,
+    "bracketWidth": 4.547473508864641e-16,
+    "gap": 2.7533531010703882e-14,
+    "jump": 1.0000000000000004,
+    "enlargedJump": 4.410373876235818e-15
+  }
+}

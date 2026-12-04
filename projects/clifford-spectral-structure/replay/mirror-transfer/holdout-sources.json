@@ -1,0 +1,52 @@
+[
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_0.5.json",
+    "sha": "f841b95e16b55fadb4da96dc2b8dc4b05a5be034",
+    "size": 687545
+  },
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_0.7.json",
+    "sha": "ac568c3752d5b5edebbf6736fe0f38ba56d65005",
+    "size": 696720
+  },
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_0.8.json",
+    "sha": "ff8ae2533082c6befe615ec632f8995185c3cf99",
+    "size": 689171
+  },
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_0.9.json",
+    "sha": "288844735dea67a30a12abf40bb352a5747861b7",
+    "size": 684066
+  },
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_1.0.json",
+    "sha": "262513f4aee898f0d54c69e67ffdb31dbde0ca81",
+    "size": 683221
+  },
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_1.2.json",
+    "sha": "eb1326240d6a37aa99a635b4b384d5d276bcc0a1",
+    "size": 675738
+  },
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_1.5.json",
+    "sha": "7ad2b9d063ac9f0a23b9bfb6f116e40074beacb7",
+    "size": 666256
+  },
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_2.0.json",
+    "sha": "fa899f68d2adb501bae2773f6c403b74a8af8c6b",
+    "size": 736290
+  },
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_2.5.json",
+    "sha": "29b997eed0ce0fdc6290f966fb4e7d39e09293b4",
+    "size": 671257
+  },
+  {
+    "path": "data/singlet/hamiltonians/AlH3_singlet_D3h/AlH3_singlet_D3h_sto-3g_3.0.json",
+    "sha": "c01eb8cb3734de6c389282cc6330264229177f2a",
+    "size": 617420
+  }
+]

@@ -1,0 +1,191 @@
+{
+  "fes_anorccmb_cas6e6o_r1p8260": {
+    "mask": 6,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 7.66413025039414e-06,
+    "bound": 3.28129357675866e-08,
+    "discardError": 1.867647370090708e-09
+  },
+  "fes_anorccmb_cas6e6o_r2p0000": {
+    "mask": 12,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.005905969827722285,
+    "bound": 0.00030849772533769943,
+    "discardError": 2.3522566834799363e-05
+  },
+  "fes_anorccmb_cas6e6o_r2p2000": {
+    "mask": 12,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.0004883757525932684,
+    "bound": 0.0001185763589050404,
+    "discardError": 7.335231202887371e-06
+  },
+  "fes_anorccmb_cas6e6o_r2p4000": {
+    "mask": 26,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.0005736372526284362,
+    "bound": 1.5855149861665347e-05,
+    "discardError": 4.306250502850162e-07
+  },
+  "fes_anorccmb_cas6e6o_r2p6000": {
+    "mask": 26,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 7.136567952091422e-05,
+    "bound": 8.644318494483966e-08,
+    "discardError": 4.035427991766483e-09
+  },
+  "fes_anorccmb_cas6e6o_r2p8000": {
+    "mask": 26,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 4.407222557130485e-05,
+    "bound": 9.967520856549964e-08,
+    "discardError": 1.5788828022778034e-09
+  },
+  "fes_anorccmb_cas6e6o_r3p0000": {
+    "mask": 26,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 7.61412429425933e-05,
+    "bound": 1.0520155909008293e-06,
+    "discardError": 2.5493363864370622e-08
+  },
+  "fes_anorccmb_cas6e6o_r3p2000": {
+    "mask": 26,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.000238390932070921,
+    "bound": 1.1485384769313533e-06,
+    "discardError": 2.674960342119448e-08
+  },
+  "fes_anorccmb_cas6e6o_r3p6000": {
+    "mask": 26,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.004494320220407552,
+    "bound": 0.00010613242782219005,
+    "discardError": 9.16293470254459e-06
+  },
+  "fes_anorccmb_cas6e6o_r3p7000": {
+    "mask": 12,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.0006769122508038527,
+    "bound": 1.499319727696448e-05,
+    "discardError": 2.8482420475484105e-06
+  },
+  "fes_anorccmb_cas6e6o_r4p0000": {
+    "mask": 12,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.0001627886607201306,
+    "bound": 3.107177620994077e-07,
+    "discardError": 4.820685717277229e-08
+  },
+  "fes_anorccmb_cas6e6o_r4p2000": {
+    "mask": 6,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.0004189453962395066,
+    "bound": 3.452282330658049e-07,
+    "discardError": 8.420738595305011e-08
+  },
+  "fes_anorccmb_cas6e6o_r4p5000": {
+    "mask": 2,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.028291399405149433,
+    "bound": 0.1157119746177049,
+    "discardError": 0.007058163257852357
+  },
+  "fes_anorccmb_cas6e6o_r4p8000": {
+    "mask": 12,
+    "dim": 36,
+    "family": "FeS",
+    "route": "whole",
+    "direct": 0.0075930286526425675,
+    "bound": 0.00044636088359700196,
+    "discardError": 3.082196053583175e-05
+  },
+  "molvqe21_ch2o_equi_cc_pvtz_2": {
+    "mask": 5,
+    "dim": 225,
+    "family": "MolVQE-21",
+    "route": "first",
+    "direct": 2.0881666645320953e-11,
+    "bound": 2.0881666645320953e-11,
+    "discardError": 4.263256414560601e-14
+  },
+  "molvqe21_co_equi_cc_pvtz_2": {
+    "mask": 18,
+    "dim": 225,
+    "family": "MolVQE-21",
+    "route": "gap",
+    "direct": 1.0361307310340267e-07,
+    "bound": 2.098308985220645e-12,
+    "discardError": 1.1368683772161603e-13
+  },
+  "molvqe21_h5_near_equi_sto3g_1": {
+    "mask": 10,
+    "dim": 100,
+    "family": "MolVQE-21",
+    "route": "first",
+    "direct": 1.094696539753968e-14,
+    "bound": 1.094696539753968e-14,
+    "discardError": 9.769962616701378e-15
+  },
+  "molvqe21_h6_near_equi_cc_pvtz_2": {
+    "mask": 21,
+    "dim": 225,
+    "family": "MolVQE-21",
+    "route": "first",
+    "direct": 5.2113238646935156e-14,
+    "bound": 5.2113238646935156e-14,
+    "discardError": 2.6645352591003757e-14
+  },
+  "molvqe21_hexatriene_equi_cc_pvtz_2": {
+    "mask": 21,
+    "dim": 225,
+    "family": "MolVQE-21",
+    "route": "whole",
+    "direct": 2.1478351772217045e-05,
+    "bound": 2.26578878854297e-06,
+    "discardError": 3.7543856024058186e-08
+  },
+  "molvqe21_m_benzyne_equi_cc_pvtz_2": {
+    "mask": 27,
+    "dim": 225,
+    "family": "MolVQE-21",
+    "route": "whole",
+    "direct": 5.513754713516639e-05,
+    "bound": 1.195756064064399e-07,
+    "discardError": 4.87943907501176e-10
+  },
+  "molvqe21_n2_equi_cc_pvtz_2": {
+    "mask": 18,
+    "dim": 225,
+    "family": "MolVQE-21",
+    "route": "first",
+    "direct": 4.036423291773316e-14,
+    "bound": 4.036423291773316e-14,
+    "discardError": 4.263256414560601e-14
+  }
+}

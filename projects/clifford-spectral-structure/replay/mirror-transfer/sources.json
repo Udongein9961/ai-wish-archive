@@ -1,0 +1,352 @@
+[
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_0.5.json",
+  "sha": "cb3b8e1ae7fc6112748a0369eec8a771dc191e4e",
+  "size": 158579
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_0.7.json",
+  "sha": "07867c4523ba4a07917a24a90639a83669acde8a",
+  "size": 165187
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_0.8.json",
+  "sha": "69dec369ce241be764667383b5e8b332d935777e",
+  "size": 167159
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_0.9.json",
+  "sha": "2ff53a268132367ed8168ac390cf4b3485378e55",
+  "size": 163657
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_1.0.json",
+  "sha": "64f51bf2712ed813cc283c53e613ae9697f3e17a",
+  "size": 161818
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_1.2.json",
+  "sha": "01500c5e0da11d1bb1eb87087eef36d7a0abe6d2",
+  "size": 161514
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_1.5.json",
+  "sha": "911c6109c870f7343c22e0f8734426ecf0b46b12",
+  "size": 160934
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_2.0.json",
+  "sha": "9613c3529a2afaddf33039b7d89f3dd987c97ee6",
+  "size": 158347
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_2.5.json",
+  "sha": "4806fde0ff1f963e9842c78b5c91865d33b004ab",
+  "size": 158780
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3+_singlet_D3h/CH3+_singlet_D3h_sto-3g_3.0.json",
+  "sha": "2f1baab35d5aaf315219400a88e97fb290f5bd65",
+  "size": 160111
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_0.5.json",
+  "sha": "a0412d1fd670a7dbb64220936acee6dc759642d9",
+  "size": 159856
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_0.7.json",
+  "sha": "996a4c6a1f2dcc4b31c85effcd5fd8d7725c7348",
+  "size": 163163
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_0.8.json",
+  "sha": "360cbda3db00b7d0bfa86e0f49f6135f4546ed0e",
+  "size": 162094
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_0.9.json",
+  "sha": "2f425fa1c0d606ee95e740e96b027a330dd80ed3",
+  "size": 158972
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_1.0.json",
+  "sha": "4f054b74bb4cd18bea22cd175a7e9147532e2d0c",
+  "size": 158894
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_1.2.json",
+  "sha": "c2c993957bd010bb387acd8b33ea6c7d91a79060",
+  "size": 159973
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_1.5.json",
+  "sha": "97d783f15e79237ae424ad2b6837be3a0d958158",
+  "size": 159615
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_2.0.json",
+  "sha": "63887ae7810e128e714c6cb8b1b21ad548d0d688",
+  "size": 153004
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_2.5.json",
+  "sha": "57e61712690405e0fc331d440ab3378f1196802b",
+  "size": 154738
+ },
+ {
+  "path": "data/singlet/hamiltonians/CH3-_singlet_D3h/CH3-_singlet_D3h_sto-3g_3.0.json",
+  "sha": "1bade53199eac3d1f7e77b98fb2488fb4c5260a2",
+  "size": 195899
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_0.5.json",
+  "sha": "ae39ec6dfd873da3fe971361892e3947c708a3f9",
+  "size": 86033
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_0.7.json",
+  "sha": "1fb70e4c122125d9579844007f72d6ed97183053",
+  "size": 85962
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_0.8.json",
+  "sha": "f9f16ac7088a82a5ff17d8449c85332f71aec180",
+  "size": 85933
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_0.9.json",
+  "sha": "c312e8aac8ce39afe492d0cdfeb6915024d5861a",
+  "size": 86013
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_1.0.json",
+  "sha": "3f167e6cb818d3d8bfd1043d07b58023b49311d0",
+  "size": 85931
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_1.2.json",
+  "sha": "d6184b8ecef5d0f265fb3b7c333f2d1b8ec825fb",
+  "size": 86044
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_1.5.json",
+  "sha": "f61ec576d0af516388fa1bfebf1961de44c1970a",
+  "size": 86088
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_2.0.json",
+  "sha": "d7718c5d1d01fb652f00311c80395cce10068808",
+  "size": 86138
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_2.5.json",
+  "sha": "8d7e8ee49ac38be0a5a75465b0a48b722843672e",
+  "size": 86262
+ },
+ {
+  "path": "data/singlet/hamiltonians/H2O_singlet_C2v/H2O_singlet_C2v_sto-3g_3.0.json",
+  "sha": "86bb73466e4e6b11f7383606b3248519f81aef7e",
+  "size": 86421
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_0.5.json",
+  "sha": "4d8ab1d94f1819dc5bf867b82826d693a46785a8",
+  "size": 228639
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_0.7.json",
+  "sha": "66b1a3ceba7f940f9411b2e191e7441f0052c78f",
+  "size": 228107
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_0.8.json",
+  "sha": "25dcfe2ed9de5c2e1193622d9e2e3f19a937fe67",
+  "size": 228880
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_0.9.json",
+  "sha": "8d5b96b981c8e33c444b0bd64c23e4e51a23b87e",
+  "size": 228873
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_1.0.json",
+  "sha": "61de3af8745c7ba22755c66fd34ff950c0ec8919",
+  "size": 228561
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_1.2.json",
+  "sha": "c0cc0e9860caa1677e08ae48b7577ac2216ebfb9",
+  "size": 229164
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_1.5.json",
+  "sha": "673c2fbe1bf8fb240dbe947ab01daafcf6f11665",
+  "size": 230314
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_2.0.json",
+  "sha": "fe91aec406c7cba724ca07cae194ce308eb70474",
+  "size": 232364
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_2.5.json",
+  "sha": "47b7cf80482f3e47a69455c25c73b2a48eb90d42",
+  "size": 225185
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3N_singlet_C3v/H3N_singlet_C3v_sto-3g_3.0.json",
+  "sha": "8703151a6c7d0daa64a7f7d77c7410cced2d8795",
+  "size": 233637
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_0.5.json",
+  "sha": "088314f29d4e07d8e3993be727ca847315f23c0e",
+  "size": 204563
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_0.7.json",
+  "sha": "c187c0bfdafe0d8202b6bf964078856c5d07c8b8",
+  "size": 199572
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_0.8.json",
+  "sha": "82249d573e62870024f800ef87089e1c2061ed76",
+  "size": 200168
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_0.9.json",
+  "sha": "675574107718d5ab666a1fc0e2ad9b2fbd51e807",
+  "size": 200700
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_1.0.json",
+  "sha": "36e2ec209ebaa375c0028d5a898526c23e714862",
+  "size": 196629
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_1.2.json",
+  "sha": "be66d62f811c806df8a80085c8ad9418aa954318",
+  "size": 190174
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_1.5.json",
+  "sha": "dadbf422f4ceddcb819d33a2b7e1b2074a0cdcaa",
+  "size": 190476
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_2.0.json",
+  "sha": "a66956e96a3f23e59e636d79a53eff535cb0dfb2",
+  "size": 191928
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_2.5.json",
+  "sha": "2ad80baebe6874bfd66432e50e58a55e88859d29",
+  "size": 190400
+ },
+ {
+  "path": "data/singlet/hamiltonians/H3O+_singlet_C3v/H3O+_singlet_C3v_sto-3g_3.0.json",
+  "sha": "2b6ecddf618fbec207214bd9c4eb6ee8e30d044e",
+  "size": 213118
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_0.5.json",
+  "sha": "4769f87c75940d8f78293582f2678b3dc7f45f40",
+  "size": 12138
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_0.7.json",
+  "sha": "5fbf50986995096014b563450ec114d75b830c10",
+  "size": 12166
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_0.8.json",
+  "sha": "6a36529641c0b7604eefa7093a8c06008cca53ac",
+  "size": 12130
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_0.9.json",
+  "sha": "1cf8d38094b033fb06ca9816ec144aaf315dc28f",
+  "size": 12167
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_1.0.json",
+  "sha": "dff126a5785d732766036d08ef74445bd3166240",
+  "size": 12164
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_1.2.json",
+  "sha": "75389d863bb26f2cef125a71e552122439b27256",
+  "size": 12185
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_1.5.json",
+  "sha": "22fcef6c4dac24ba01c20acdc69f68334c1eb2bb",
+  "size": 11952
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_2.0.json",
+  "sha": "d78e8f66f5731c2ad8a1016806037823f3f1f930",
+  "size": 11596
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_2.5.json",
+  "sha": "72a8be9e3c8f3f66148f81297d4c41128b3ee2fb",
+  "size": 8190
+ },
+ {
+  "path": "data/singlet/hamiltonians/H4_singlet_D4h/H4_singlet_D4h_sto-3g_3.0.json",
+  "sha": "d531de5fa4247f73ce2d4e836be52c2d067172f5",
+  "size": 8221
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_0.5.json",
+  "sha": "712632e09ede38871eebe323eeab5c826d00c962",
+  "size": 196959
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_0.7.json",
+  "sha": "93944f157b1e7a1908215db3a1ed631f616c764e",
+  "size": 196967
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_0.8.json",
+  "sha": "5a1cf43e8824bec44e2897b1cf0a4cb064b21063",
+  "size": 196807
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_0.9.json",
+  "sha": "87c842785cb59986b323d137826ec8a1fc3d63b9",
+  "size": 196892
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_1.0.json",
+  "sha": "682125185d8abe27d6a9f8f8218dc6e92f199d66",
+  "size": 197016
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_1.2.json",
+  "sha": "180a719545156249c3df1520e189bf74fbda8604",
+  "size": 196924
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_1.5.json",
+  "sha": "eef95b386f525999a0e35f0b977f954a53ac8675",
+  "size": 196747
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_2.0.json",
+  "sha": "83e26ae1045aed5b42a8bacfbe47d5e4cc5928cc",
+  "size": 220260
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_2.5.json",
+  "sha": "b623afb4439145133861dec2fc0c788820982e6e",
+  "size": 197617
+ },
+ {
+  "path": "data/singlet/hamiltonians/N2_singlet_Dooh/N2_singlet_Dooh_sto-3g_3.0.json",
+  "sha": "995038ffd622898ac0068686c5d652f1dd0436c9",
+  "size": 198372
+ }
+]

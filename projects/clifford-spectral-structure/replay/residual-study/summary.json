@@ -1,0 +1,149 @@
+{
+  "counts": {
+    "frozen": {
+      "full": [
+        "molvqe21_beh2_equi_cc_pvtz_0",
+        "molvqe21_beh2_equi_cc_pvtz_2",
+        "molvqe21_ch2o_equi_cc_pvtz_0",
+        "molvqe21_ch2o_equi_cc_pvtz_2",
+        "molvqe21_co_equi_cc_pvtz_0",
+        "molvqe21_co_equi_cc_pvtz_2",
+        "molvqe21_cyclobutadiene_ceo",
+        "molvqe21_h4_near_equi_sto3g_0",
+        "molvqe21_h5_near_equi_sto3g_1",
+        "molvqe21_h6_near_equi_cc_pvtz_0",
+        "molvqe21_h6_near_equi_cc_pvtz_2",
+        "molvqe21_h6_near_equi_sto3g_0",
+        "molvqe21_magnesium_porphyrin_ceo"
+      ],
+      "any": [
+        "molvqe21_beh2_equi_cc_pvtz_0",
+        "molvqe21_beh2_equi_cc_pvtz_2",
+        "molvqe21_ch2o_equi_cc_pvtz_0",
+        "molvqe21_ch2o_equi_cc_pvtz_2",
+        "molvqe21_co_equi_cc_pvtz_0",
+        "molvqe21_co_equi_cc_pvtz_2",
+        "molvqe21_cyclobutadiene_ceo",
+        "molvqe21_h4_near_equi_sto3g_0",
+        "molvqe21_h5_near_equi_sto3g_1",
+        "molvqe21_h6_near_equi_cc_pvtz_0",
+        "molvqe21_h6_near_equi_cc_pvtz_2",
+        "molvqe21_h6_near_equi_sto3g_0",
+        "molvqe21_hexatriene_equi_cc_pvtz_0",
+        "molvqe21_hexatriene_equi_cc_pvtz_2",
+        "molvqe21_m_benzyne_equi_cc_pvtz_2",
+        "molvqe21_magnesium_porphyrin_ceo"
+      ]
+    },
+    "corrected": {
+      "full": [
+        "molvqe21_beh2_equi_cc_pvtz_0",
+        "molvqe21_beh2_equi_cc_pvtz_2",
+        "molvqe21_ch2o_equi_cc_pvtz_0",
+        "molvqe21_ch2o_equi_cc_pvtz_2",
+        "molvqe21_co_equi_cc_pvtz_0",
+        "molvqe21_co_equi_cc_pvtz_2",
+        "molvqe21_cyclobutadiene_ceo",
+        "molvqe21_h4_near_equi_sto3g_0",
+        "molvqe21_h5_near_equi_sto3g_1",
+        "molvqe21_h6_near_equi_cc_pvtz_0",
+        "molvqe21_h6_near_equi_cc_pvtz_2",
+        "molvqe21_h6_near_equi_sto3g_0",
+        "molvqe21_m_benzyne_equi_cc_pvtz_2",
+        "molvqe21_magnesium_porphyrin_ceo"
+      ],
+      "any": [
+        "molvqe21_beh2_equi_cc_pvtz_0",
+        "molvqe21_beh2_equi_cc_pvtz_2",
+        "molvqe21_ch2o_equi_cc_pvtz_0",
+        "molvqe21_ch2o_equi_cc_pvtz_2",
+        "molvqe21_co_equi_cc_pvtz_0",
+        "molvqe21_co_equi_cc_pvtz_2",
+        "molvqe21_cyclobutadiene_ceo",
+        "molvqe21_h4_near_equi_sto3g_0",
+        "molvqe21_h5_near_equi_sto3g_1",
+        "molvqe21_h6_near_equi_cc_pvtz_0",
+        "molvqe21_h6_near_equi_cc_pvtz_2",
+        "molvqe21_h6_near_equi_sto3g_0",
+        "molvqe21_hexatriene_equi_cc_pvtz_0",
+        "molvqe21_hexatriene_equi_cc_pvtz_2",
+        "molvqe21_m_benzyne_equi_cc_pvtz_0",
+        "molvqe21_m_benzyne_equi_cc_pvtz_2",
+        "molvqe21_magnesium_porphyrin_ceo"
+      ]
+    }
+  },
+  "suiteFirst33": {
+    "corrected": [
+      519.2084,
+      800.0234999999999
+    ],
+    "frozen": [
+      633.4487,
+      939.3792
+    ],
+    "all-parities": [
+      114.7234,
+      461.12530000000004
+    ],
+    "spin": [
+      107.5401,
+      566.5912
+    ],
+    "dense": [
+      73.0416,
+      1241.0115999999998
+    ]
+  },
+  "targetFirst33_129_513": {
+    "corrected": [
+      23.6866,
+      36.7542,
+      75.6326,
+      231.1604000000001
+    ],
+    "frozen": [
+      81.96459999999999,
+      107.82209999999999,
+      184.8577,
+      493.2839
+    ],
+    "all-parities": [
+      5.3725000000000005,
+      31.812400000000004,
+      110.29110000000006,
+      425.35190000000046
+    ],
+    "spin": [
+      5.430899999999999,
+      31.7697,
+      110.14229999999996,
+      424.83320000000003
+    ],
+    "dense": [
+      2.9381,
+      40.0891,
+      150.95020000000002,
+      594.7923999999998
+    ]
+  },
+  "targetPaired": {
+    "frozen": {
+      "sustainedMedianWinFrom": 1,
+      "winsAt513": 7
+    },
+    "all-parities": {
+      "sustainedMedianWinFrom": 45,
+      "winsAt513": 7
+    },
+    "spin": {
+      "sustainedMedianWinFrom": 45,
+      "winsAt513": 7
+    },
+    "dense": {
+      "sustainedMedianWinFrom": 29,
+      "winsAt513": 7
+    }
+  },
+  "maxCheckedError": 6.430127541534603e-10
+}

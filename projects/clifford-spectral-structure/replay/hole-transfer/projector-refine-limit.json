@@ -1,0 +1,388 @@
+{
+  "ReCirq_H8_bond_distance_2.5@seven-eighths": {
+    "stages": [
+      {
+        "level": 0,
+        "nodes": 17,
+        "remain2049": 1026,
+        "remain16385": 8194
+      },
+      {
+        "level": 1,
+        "nodes": 8,
+        "remain2049": 708,
+        "remain16385": 5636
+      },
+      {
+        "level": 2,
+        "nodes": 12,
+        "remain2049": 513,
+        "remain16385": 4097
+      },
+      {
+        "level": 3,
+        "nodes": 16,
+        "remain2049": 386,
+        "remain16385": 3074
+      },
+      {
+        "level": 4,
+        "nodes": 25,
+        "remain2049": 213,
+        "remain16385": 1711
+      },
+      {
+        "level": 5,
+        "nodes": 28,
+        "remain2049": 111,
+        "remain16385": 867
+      },
+      {
+        "level": 6,
+        "nodes": 29,
+        "remain2049": 62,
+        "remain16385": 498
+      },
+      {
+        "level": 7,
+        "nodes": 33,
+        "remain2049": 28,
+        "remain16385": 234
+      },
+      {
+        "level": 8,
+        "nodes": 32,
+        "remain2049": 9,
+        "remain16385": 94
+      },
+      {
+        "level": 9,
+        "nodes": 28,
+        "remain2049": 6,
+        "remain16385": 46
+      },
+      {
+        "level": 10,
+        "nodes": 26,
+        "remain2049": 5,
+        "remain16385": 23
+      },
+      {
+        "level": 11,
+        "nodes": 26,
+        "remain2049": 3,
+        "remain16385": 12
+      },
+      {
+        "level": 12,
+        "nodes": 32,
+        "remain2049": 2,
+        "remain16385": 8
+      }
+    ],
+    "remaining": [
+      {
+        "index": 647,
+        "t": -0.0008251953125000001,
+        "gaps": [
+          0.0012930906570556289,
+          2.0901829286046336e-05
+        ],
+        "forcedError": [
+          7.01256590456779e-13,
+          4.6323410336554356e-12,
+          7.563123304715758e-16
+        ],
+        "floatCaps": [
+          3.738623117082681e-09,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 2003,
+        "t": 0.0009404296875000001,
+        "gaps": [
+          0.056531308609232056,
+          0.00011689931032243805
+        ],
+        "forcedError": [
+          6.7892950345356325e-15,
+          8.514485129973877e-13,
+          2.6020852139652106e-18
+        ],
+        "floatCaps": [
+          4.494770107992128e-11,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 4308,
+        "t": 0.0009406738281249999,
+        "gaps": [
+          0.05653717270266423,
+          0.00016278457236840183
+        ],
+        "forcedError": [
+          8.304459725254344e-15,
+          7.180868726298309e-12,
+          1.470178145890344e-16
+        ],
+        "floatCaps": [
+          4.4954175784618115e-11,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 4952,
+        "t": 0.000816162109375,
+        "gaps": [
+          0.0013487081842447068,
+          8.924180554537031e-05
+        ],
+        "forcedError": [
+          8.019540934201249e-13,
+          1.7255197945490168e-11,
+          4.607913443172018e-15
+        ],
+        "floatCaps": [
+          1.996864833560291e-09,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 7702,
+        "t": -0.000884521484375,
+        "gaps": [
+          0.042751665197396704,
+          0.00015139035149225322
+        ],
+        "forcedError": [
+          2.4158970053532297e-14,
+          4.533801728916979e-12,
+          6.525379195321257e-15
+        ],
+        "floatCaps": [
+          1.1492628707997311e-10,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 8923,
+        "t": 0.0009405517578125,
+        "gaps": [
+          0.05653424105867888,
+          0.00012148551511614869
+        ],
+        "forcedError": [
+          8.73393594043947e-15,
+          1.2238384128728563e-11,
+          3.157196726277789e-16
+        ],
+        "floatCaps": [
+          4.496077039861081e-11,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 11839,
+        "t": -0.0008846435546875,
+        "gaps": [
+          0.04285134849653183,
+          0.0001544299884788103
+        ],
+        "forcedError": [
+          6.858967843957645e-14,
+          1.5806122065074695e-11,
+          2.363018634932157e-14
+        ],
+        "floatCaps": [
+          1.1469829478504094e-10,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 15389,
+        "t": 0.0009403076171874999,
+        "gaps": [
+          0.056528375352706384,
+          0.0001534632890356491
+        ],
+        "forcedError": [
+          1.0069245768158056e-14,
+          1.2087940641113656e-11,
+          1.971079549578647e-16
+        ],
+        "floatCaps": [
+          4.4942001047397643e-11,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      }
+    ],
+    "uncoveredIntervals": 21
+  },
+  "ReCirq_H8_bond_distance_2.5@thirteen-sixteenths": {
+    "stages": [
+      {
+        "level": 0,
+        "nodes": 17,
+        "remain2049": 1026,
+        "remain16385": 8194
+      },
+      {
+        "level": 1,
+        "nodes": 8,
+        "remain2049": 642,
+        "remain16385": 5122
+      },
+      {
+        "level": 2,
+        "nodes": 10,
+        "remain2049": 466,
+        "remain16385": 3714
+      },
+      {
+        "level": 3,
+        "nodes": 15,
+        "remain2049": 376,
+        "remain16385": 3008
+      },
+      {
+        "level": 4,
+        "nodes": 24,
+        "remain2049": 218,
+        "remain16385": 1716
+      },
+      {
+        "level": 5,
+        "nodes": 28,
+        "remain2049": 113,
+        "remain16385": 883
+      },
+      {
+        "level": 6,
+        "nodes": 30,
+        "remain2049": 63,
+        "remain16385": 496
+      },
+      {
+        "level": 7,
+        "nodes": 32,
+        "remain2049": 29,
+        "remain16385": 240
+      },
+      {
+        "level": 8,
+        "nodes": 32,
+        "remain2049": 10,
+        "remain16385": 91
+      },
+      {
+        "level": 9,
+        "nodes": 26,
+        "remain2049": 6,
+        "remain16385": 42
+      },
+      {
+        "level": 10,
+        "nodes": 26,
+        "remain2049": 3,
+        "remain16385": 24
+      },
+      {
+        "level": 11,
+        "nodes": 27,
+        "remain2049": 2,
+        "remain16385": 13
+      },
+      {
+        "level": 12,
+        "nodes": 30,
+        "remain2049": 1,
+        "remain16385": 4
+      }
+    ],
+    "remaining": [
+      {
+        "index": 579,
+        "t": -0.0009130859375,
+        "gaps": [
+          0.04537411444415973,
+          0.00017005808301817638
+        ],
+        "forcedError": [
+          4.484660920036837e-14,
+          4.014270582526931e-12,
+          5.880278902692382e-15
+        ],
+        "floatCaps": [
+          1.0865591165903991e-10,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 5564,
+        "t": 0.000964111328125,
+        "gaps": [
+          0.05843684932442894,
+          0.0001238491591948332
+        ],
+        "forcedError": [
+          1.1808643215564004e-14,
+          3.858157804796733e-12,
+          8.218252467440124e-17
+        ],
+        "floatCaps": [
+          4.333871078633052e-11,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 9780,
+        "t": 0.0009639892578124998,
+        "gaps": [
+          0.05843339754896881,
+          0.0001402603527642654
+        ],
+        "forcedError": [
+          3.151422578601432e-15,
+          6.452635131265872e-12,
+          1.233822072288504e-16
+        ],
+        "floatCaps": [
+          4.3340500118253547e-11,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      },
+      {
+        "index": 16141,
+        "t": -0.0008487548828125,
+        "gaps": [
+          0.001298916266517125,
+          1.4834216010228829e-05
+        ],
+        "forcedError": [
+          4.2129004692251703e-13,
+          1.2187707426904709e-10,
+          4.102488205919019e-14
+        ],
+        "floatCaps": [
+          3.730327599124922e-09,
+          1.000000000014552
+        ],
+        "exactReason": "nonpositive separation or frame floor"
+      }
+    ],
+    "uncoveredIntervals": 19
+  }
+}
